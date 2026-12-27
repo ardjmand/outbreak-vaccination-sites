@@ -1,0 +1,17 @@
+policy,teams,share_percent
+phase-aware planning,1,1.9416
+phase-aware planning,3,4.813
+phase-aware planning,6,8.0572
+phase-aware planning,12,12.7038
+plain planning,1,1.5269
+plain planning,3,3.9185
+plain planning,6,6.7906
+plain planning,12,11.1607
+expected-cases rule,1,1.5803
+expected-cases rule,3,4.11
+expected-cases rule,6,7.0611
+expected-cases rule,12,11.6726
+follow the cases,1,1.648
+follow the cases,3,4.1861
+follow the cases,6,7.1462
+follow the cases,12,11.5354

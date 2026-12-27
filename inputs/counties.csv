@@ -1,0 +1,3135 @@
+state,county,fips,area,people_2025,lat,lon
+Alabama,Autauga,01001,Autauga,61920,32.500194,-86.487813
+Alabama,Baldwin,01003,Baldwin,267761,30.537396,-87.761478
+Alabama,Barbour,01005,Barbour,24607,31.843981,-85.301306
+Alabama,Bibb,01007,Bibb,22262,33.032236,-87.136826
+Alabama,Blount,01009,Blount,60156,33.954604,-86.592667
+Alabama,Bullock,01011,Bullock,9780,32.115838,-85.702354
+Alabama,Butler,01013,Butler,18100,31.776019,-86.6524
+Alabama,Calhoun,01015,Calhoun,115834,33.727215,-85.817974
+Alabama,Chambers,01017,Chambers,34253,32.85644,-85.25964
+Alabama,Cherokee,01019,Cherokee,26413,34.180501,-85.629887
+Alabama,Chilton,01021,Chilton,47708,32.879146,-86.688861
+Alabama,Choctaw,01023,Choctaw,11904,32.016121,-88.262482
+Alabama,Clarke,01025,Clarke,22014,31.683493,-87.815868
+Alabama,Clay,01027,Clay,14207,33.274342,-85.817245
+Alabama,Cleburne,01029,Cleburne,15970,33.625217,-85.495748
+Alabama,Coffee,01031,Coffee,56953,31.353217,-85.899556
+Alabama,Colbert,01033,North,59474,34.724339,-87.681892
+Alabama,Conecuh,01035,Conecuh,10899,31.41643,-86.997537
+Alabama,Coosa,01037,Coosa,10161,32.976884,-86.156212
+Alabama,Covington,01039,Covington,37947,31.284146,-86.409203
+Alabama,Crenshaw,01041,Crenshaw,13175,31.747324,-86.296787
+Alabama,Cullman,01043,North,94009,34.162652,-86.83269
+Alabama,Dale,01045,Dale,49912,31.383858,-85.63771
+Alabama,Dallas,01047,Dallas,35140,32.411818,-87.035342
+Alabama,DeKalb,01049,DeKalb,74085,34.452725,-85.817465
+Alabama,Elmore,01051,Elmore,91577,32.558527,-86.225332
+Alabama,Escambia,01053,Escambia,36665,31.085439,-87.280078
+Alabama,Etowah,01055,Etowah,103886,34.012182,-86.025892
+Alabama,Fayette,01057,Fayette,15872,33.726912,-87.76749
+Alabama,Franklin,01059,North,32449,34.463509,-87.793592
+Alabama,Geneva,01061,Geneva,27554,31.094511,-85.781426
+Alabama,Greene,01063,Greene,7067,32.833838,-87.924522
+Alabama,Hale,01065,Hale,15194,32.783251,-87.627964
+Alabama,Henry,01067,Henry,18394,31.469275,-85.271132
+Alabama,Houston,01069,Houston,110318,31.204793,-85.39632
+Alabama,Jackson,01071,North,54281,34.727289,-85.943552
+Alabama,Jefferson,01073,Jefferson,665742,33.517206,-86.811606
+Alabama,Lamar,01075,Lamar,13587,33.761275,-88.108771
+Alabama,Lauderdale,01077,North,97135,34.865524,-87.608858
+Alabama,Lawrence,01079,North,33843,34.540863,-87.27158
+Alabama,Lee,01081,Lee,189881,32.592265,-85.359778
+Alabama,Limestone,01083,North,122928,34.803982,-86.922366
+Alabama,Lowndes,01085,Lowndes,9359,32.164241,-86.615186
+Alabama,Macon,01087,Macon,18132,32.429073,-85.711764
+Alabama,Madison,01089,North,433516,34.742996,-86.61533
+Alabama,Marengo,01091,Marengo,18311,32.342372,-87.803475
+Alabama,Marion,01093,North,29097,34.110448,-87.876476
+Alabama,Marshall,01095,North,103537,34.311249,-86.291329
+Alabama,Mobile,01097,Mobile,411658,30.684049,-88.175178
+Alabama,Monroe,01099,Monroe,18965,31.4988,-87.364576
+Alabama,Montgomery,01101,Montgomery,225891,32.346473,-86.233787
+Alabama,Morgan,01103,North,126483,34.513887,-86.931981
+Alabama,Perry,01105,Perry,7425,32.584881,-87.369738
+Alabama,Pickens,01107,Pickens,18221,33.284667,-88.074381
+Alabama,Pike,01109,Pike,33688,31.786041,-85.946994
+Alabama,Randolph,01111,Randolph,23163,33.264692,-85.427378
+Alabama,Russell,01113,Russell,58898,32.414904,-85.054594
+Alabama,St. Clair,01115,St. Clair,98206,33.660943,-86.374875
+Alabama,Shelby,01117,Shelby,238552,33.290336,-86.73899
+Alabama,Sumter,01119,Sumter,11588,32.571003,-88.230925
+Alabama,Talladega,01121,Talladega,81603,33.376936,-86.165876
+Alabama,Tallapoosa,01123,Tallapoosa,40953,32.851728,-85.864016
+Alabama,Tuscaloosa,01125,Tuscaloosa,241368,33.214817,-87.518474
+Alabama,Walker,01127,Walker,65140,33.834217,-87.250515
+Alabama,Washington,01129,Washington,14822,31.413666,-88.195263
+Alabama,Wilcox,01131,Wilcox,9666,32.007448,-87.376912
+Alabama,Winston,01133,North,23829,34.164369,-87.415624
+Alaska,Aleutians East Borough,02013,Aleutians East Borough,3479,54.672887,-163.763729
+Alaska,Aleutians West Census Area,02016,Aleutians West Census Area,5240,54.024627,-168.148047
+Alaska,Anchorage Municipality,02020,Anchorage Municipality,287155,61.191547,-149.792287
+Alaska,Bethel Census Area,02050,Bethel Census Area,18391,60.667568,-162.178288
+Alaska,Bristol Bay Borough,02060,Bristol Bay Borough,847,58.733456,-156.833611
+Alaska,Chugach Census Area,02063,Chugach Census Area,6553,60.881369,-146.199156
+Alaska,Copper River Census Area,02066,Copper River Census Area,2666,62.060769,-145.032939
+Alaska,Denali Borough,02068,Denali Borough,1616,63.86431,-149.027498
+Alaska,Dillingham Census Area,02070,Dillingham Census Area,4483,59.128804,-158.75132
+Alaska,Fairbanks North Star Borough,02090,Fairbanks North Star Borough,93972,64.831239,-147.623249
+Alaska,Haines Borough,02100,Haines Borough,2068,59.234185,-135.497336
+Alaska,Hoonah-Angoon Census Area,02105,Hoonah-Angoon Census Area,2271,58.123876,-135.423534
+Alaska,Juneau City and Borough,02110,Juneau City and Borough,31609,58.360173,-134.533023
+Alaska,Kenai Peninsula Borough,02122,Kenai Peninsula Borough,61951,60.283998,-151.068103
+Alaska,Ketchikan Gateway Borough,02130,Ketchikan Gateway Borough,13549,55.369105,-131.678418
+Alaska,Kodiak Island Borough,02150,Kodiak Island Borough,12387,57.774607,-152.454785
+Alaska,Kusilvak Census Area,02158,Kusilvak Census Area,7932,62.076819,-164.34049
+Alaska,Lake and Peninsula Borough,02164,Lake and Peninsula Borough,1357,58.617154,-156.27339
+Alaska,Matanuska-Susitna Borough,02170,Matanuska-Susitna Borough,118666,61.607247,-149.432649
+Alaska,Nome Census Area,02180,Nome Census Area,9830,64.431631,-165.269108
+Alaska,North Slope Borough,02185,North Slope Borough,10582,70.480816,-155.295377
+Alaska,Northwest Arctic Borough,02188,Northwest Arctic Borough,7095,66.897051,-161.582978
+Alaska,Petersburg Borough,02195,Petersburg Borough,3394,56.79507,-132.943575
+Alaska,Prince of Wales-Hyder Census Area,02198,Prince of Wales-Hyder Census Area,5777,55.59077,-132.668824
+Alaska,Sitka City and Borough,02220,Sitka City and Borough,8319,57.062777,-135.335988
+Alaska,Skagway Municipality,02230,Skagway Municipality,1104,59.465893,-135.310551
+Alaska,Southeast Fairbanks Census Area,02240,Southeast Fairbanks Census Area,7270,63.861551,-144.698751
+Alaska,Wrangell City and Borough,02275,Wrangell City and Borough,2007,56.426145,-132.355422
+Alaska,Yakutat City and Borough,02282,Yakutat City and Borough,672,59.545059,-139.714907
+Alaska,Yukon-Koyukuk Census Area,02290,Yukon-Koyukuk Census Area,5028,64.966051,-152.827744
+Arizona,Apache,04001,Apache,64445,35.543654,-109.419015
+Arizona,Cochise,04003,Cochise,126332,31.603486,-110.072835
+Arizona,Coconino,04005,Coconino,144368,35.476113,-111.601825
+Arizona,Gila,04007,Gila,53801,33.844439,-111.015003
+Arizona,Graham,04009,Graham,40157,32.867145,-109.808107
+Arizona,Greenlee,04011,Greenlee,9312,32.985155,-109.259546
+Arizona,La Paz,04012,La Paz,16711,33.954185,-114.183775
+Arizona,Maricopa,04013,Maricopa,4689558,33.490147,-112.044016
+Arizona,Mohave,04015,Mohave,228102,35.034511,-114.262415
+Arizona,Navajo,04017,Navajo,109946,34.862151,-110.205157
+Arizona,Pima,04019,Pima,1074685,32.216427,-110.95803
+Arizona,Pinal,04021,Pinal,539380,33.069323,-111.602135
+Arizona,Santa Cruz,04023,Santa Cruz,50020,31.439234,-110.945948
+Arizona,Yavapai,04025,Yavapai,252552,34.628734,-112.273841
+Arizona,Yuma,04027,Yuma,224449,32.641391,-114.605444
+Arkansas,Arkansas,05001,Arkansas,15836,34.403488,-91.460834
+Arkansas,Ashley,05003,Ashley,17831,33.17959,-91.877908
+Arkansas,Baxter,05005,Baxter,42982,36.331791,-92.383935
+Arkansas,Benton,05007,Benton,332554,36.335056,-94.230342
+Arkansas,Boone,05009,Boone,38628,36.266608,-93.098769
+Arkansas,Bradley,05011,Bradley,9828,33.574422,-92.101277
+Arkansas,Calhoun,05013,Calhoun,4632,33.585989,-92.500683
+Arkansas,Carroll,05015,Carroll,29263,36.375744,-93.574712
+Arkansas,Chicot,05017,Chicot,9107,33.325951,-91.318357
+Arkansas,Clark,05019,Clark,20938,34.099325,-93.123962
+Arkansas,Clay,05021,Clay,14052,36.370287,-90.366417
+Arkansas,Cleburne,05023,Cleburne,25672,35.507218,-92.037753
+Arkansas,Cleveland,05025,Cleveland,7224,33.912967,-92.136375
+Arkansas,Columbia,05027,Columbia,21894,33.258766,-93.247178
+Arkansas,Conway,05029,Conway,21393,35.21299,-92.705923
+Arkansas,Craighead,05031,Craighead,116957,35.835762,-90.669235
+Arkansas,Crawford,05033,Crawford,62657,35.494096,-94.285922
+Arkansas,Crittenden,05035,Crittenden,46210,35.176704,-90.213521
+Arkansas,Cross,05037,Cross,16186,35.251667,-90.777424
+Arkansas,Dallas,05039,Dallas,6011,33.864882,-92.525216
+Arkansas,Desha,05041,Desha,9984,33.768029,-91.415165
+Arkansas,Drew,05043,Drew,17054,33.627329,-91.784085
+Arkansas,Faulkner,05045,Faulkner,133979,35.105697,-92.406071
+Arkansas,Franklin,05047,Franklin,17725,35.442155,-93.891039
+Arkansas,Fulton,05049,Fulton,12492,36.375654,-91.766807
+Arkansas,Garland,05051,Garland,99695,34.505767,-93.080729
+Arkansas,Grant,05053,Grant,18756,34.311672,-92.412583
+Arkansas,Greene,05055,Greene,47411,36.071536,-90.522562
+Arkansas,Hempstead,05057,Hempstead,19080,33.698177,-93.620782
+Arkansas,Hot Spring,05059,Hot Spring,33451,34.353569,-92.895511
+Arkansas,Howard,05061,Howard,12306,33.981466,-93.908938
+Arkansas,Independence,05063,Independence,38785,35.750729,-91.607338
+Arkansas,Izard,05065,Izard,14405,36.1215,-91.911716
+Arkansas,Jackson,05067,Jackson,16741,35.623062,-91.246504
+Arkansas,Jefferson,05069,Jefferson,62987,34.234814,-92.045118
+Arkansas,Johnson,05071,Johnson,26225,35.476548,-93.473125
+Arkansas,Lafayette,05073,Lafayette,5888,33.278875,-93.557713
+Arkansas,Lawrence,05075,Lawrence,16273,36.070844,-91.064441
+Arkansas,Lee,05077,Lee,8029,34.787429,-90.769631
+Arkansas,Lincoln,05079,Lincoln,12764,33.973433,-91.745899
+Arkansas,Little River,05081,Little River,11763,33.700349,-94.198663
+Arkansas,Logan,05083,Logan,21633,35.227664,-93.768311
+Arkansas,Lonoke,05085,Lonoke,76664,34.916983,-91.973917
+Arkansas,Madison,05087,Madison,18410,36.062896,-93.757685
+Arkansas,Marion,05089,Marion,17593,36.284395,-92.660219
+Arkansas,Miller,05091,Miller,42357,33.402394,-93.987198
+Arkansas,Mississippi,05093,Mississippi,37828,35.843368,-90.001606
+Arkansas,Monroe,05095,Monroe,6244,34.777063,-91.221516
+Arkansas,Montgomery,05097,Montgomery,8579,34.514568,-93.622447
+Arkansas,Nevada,05099,Nevada,7942,33.725543,-93.359433
+Arkansas,Newton,05101,Newton,7026,35.982591,-93.165658
+Arkansas,Ouachita,05103,Ouachita,21731,33.573847,-92.838686
+Arkansas,Perry,05105,Perry,10309,34.998711,-92.777667
+Arkansas,Phillips,05107,Phillips,14255,34.530919,-90.703802
+Arkansas,Pike,05109,Pike,9964,34.186355,-93.626194
+Arkansas,Poinsett,05111,Poinsett,22483,35.604751,-90.558401
+Arkansas,Polk,05113,Polk,19486,34.522847,-94.25793
+Arkansas,Pope,05115,Pope,64976,35.309054,-93.096833
+Arkansas,Prairie,05117,Prairie,7923,34.863817,-91.540516
+Arkansas,Pulaski,05119,Pulaski,404611,34.775246,-92.315081
+Arkansas,Randolph,05121,Randolph,18876,36.302137,-90.989599
+Arkansas,St. Francis,05123,St. Francis,21800,35.016355,-90.774948
+Arkansas,Saline,05125,Saline,133288,34.596991,-92.546119
+Arkansas,Scott,05127,Scott,9965,34.904224,-94.097007
+Arkansas,Searcy,05129,Searcy,7848,35.923072,-92.660663
+Arkansas,Sebastian,05131,Sebastian,130641,35.318718,-94.354788
+Arkansas,Sevier,05133,Sevier,15758,34.015316,-94.30378
+Arkansas,Sharp,05135,Sharp,18122,36.178093,-91.51953
+Arkansas,Stone,05137,Stone,12703,35.855715,-92.133812
+Arkansas,Union,05139,Union,36926,33.207421,-92.65198
+Arkansas,Van Buren,05141,Van Buren,16238,35.568095,-92.42013
+Arkansas,Washington,05143,Washington,271213,36.09592,-94.172336
+Arkansas,White,05145,White,80085,35.239408,-91.773595
+Arkansas,Woodruff,05147,Woodruff,5710,35.233161,-91.251021
+Arkansas,Yell,05149,Yell,19956,35.127752,-93.28293
+California,Alameda,06001,Alameda,1636630,37.706599,-122.098766
+California,Alpine,06003,Alpine,1043,38.728485,-119.847822
+California,Amador,06005,Amador,41876,38.395906,-120.778038
+California,Butte,06007,Butte,209211,39.658926,-121.72651
+California,Calaveras,06009,Calaveras,46605,38.157342,-120.645222
+California,Colusa,06011,Colusa,21836,39.153446,-122.083801
+California,Contra Costa,06013,Contra Costa,1170070,37.93501,-122.024961
+California,Del Norte,06015,Del Norte,26410,41.790833,-124.164236
+California,El Dorado,06017,El Dorado,192323,38.741021,-120.761446
+California,Fresno,06019,Fresno,1035456,36.743848,-119.765291
+California,Glenn,06021,Glenn,28141,39.665777,-122.179287
+California,Humboldt,06023,Humboldt,131647,40.757636,-124.088127
+California,Imperial,06025,Imperial,181411,32.841599,-115.540049
+California,Inyo,06027,Inyo,18158,37.171422,-118.268567
+California,Kern,06029,Kern,927068,35.369809,-118.941786
+California,Kings,06031,Kings,154327,36.252657,-119.726922
+California,Lake,06033,Lake,67772,38.976233,-122.732922
+California,Lassen,06035,Lassen,28117,40.393749,-120.584467
+California,Los Angeles,06037,Los Angeles,9694934,34.067886,-118.24599
+California,Madera,06039,Madera,167927,37.037074,-120.009796
+California,Marin,06041,Marin,253694,37.986474,-122.546657
+California,Mariposa,06043,Mariposa,16918,37.532076,-119.971401
+California,Mendocino,06045,Mendocino,88122,39.285646,-123.394154
+California,Merced,06047,Merced,297260,37.274812,-120.628944
+California,Modoc,06049,Modoc,8426,41.521665,-120.631201
+California,Mono,06051,Mono,12505,37.773016,-118.970627
+California,Monterey,06053,Monterey,433729,36.614681,-121.646692
+California,Napa,06055,Napa,132949,38.325108,-122.319983
+California,Nevada,06057,Nevada,101911,39.220021,-120.915206
+California,Orange,06059,Orange,3149507,33.732683,-117.858773
+California,Placer,06061,Placer,442081,38.839708,-121.198379
+California,Plumas,06063,Plumas,18583,39.981152,-120.821957
+California,Riverside,06065,Riverside,2544916,33.799274,-117.076969
+California,Sacramento,06067,Sacramento,1618460,38.568337,-121.381235
+California,San Benito,06069,San Benito,70082,36.843074,-121.402614
+California,San Bernardino,06071,San Bernardino,2224091,34.190969,-117.359766
+California,San Diego,06073,San Diego,3282248,32.884418,-117.112348
+California,San Francisco,06075,San Francisco,826079,37.760569,-122.436499
+California,San Joaquin,06077,San Joaquin,823815,37.924541,-121.302289
+California,San Luis Obispo,06079,San Luis Obispo,282367,35.341822,-120.665804
+California,San Mateo,06081,San Mateo,743568,37.563575,-122.339869
+California,Santa Barbara,06083,Santa Barbara,442065,34.645128,-120.1029
+California,Santa Clara,06085,Santa Clara,1914391,37.315518,-121.91109
+California,Santa Cruz,06087,Santa Cruz,258852,36.986338,-121.938739
+California,Shasta,06089,Shasta,181648,40.578348,-122.300147
+California,Sierra,06091,Sierra,3098,39.607184,-120.421856
+California,Siskiyou,06093,Siskiyou,42013,41.572743,-122.493725
+California,Solano,06095,Solano,455376,38.236295,-122.067272
+California,Sonoma,06097,Sonoma,486444,38.412281,-122.720368
+California,Stanislaus,06099,Stanislaus,557719,37.618447,-120.955882
+California,Sutter,06101,Sutter,98787,39.137197,-121.643973
+California,Tehama,06103,Tehama,64665,40.114795,-122.219057
+California,Trinity,06105,Trinity,15720,40.629982,-123.096608
+California,Tulare,06107,Tulare,485146,36.254134,-119.23454
+California,Tuolumne,06109,Tuolumne,53160,37.972006,-120.325224
+California,Ventura,06111,Ventura,830851,34.242809,-119.025486
+California,Yolo,06113,Yolo,224410,38.598163,-121.718874
+California,Yuba,06115,Yuba,88691,39.131905,-121.510607
+Colorado,Adams,08001,Adams,554668,39.876949,-104.920943
+Colorado,Alamosa,08003,Alamosa,16688,37.481888,-105.877629
+Colorado,Arapahoe,08005,Arapahoe,673820,39.646582,-104.838574
+Colorado,Archuleta,08007,Archuleta,14306,37.240274,-107.089808
+Colorado,Baca,08009,Baca,3347,37.368105,-102.53204
+Colorado,Bent,08011,Bent,5716,38.072919,-103.166006
+Colorado,Boulder,08013,Boulder,328560,40.062992,-105.180215
+Colorado,Broomfield,08014,Broomfield,79174,39.939871,-105.058131
+Colorado,Chaffee,08015,Chaffee,20831,38.676811,-106.085131
+Colorado,Cheyenne,08017,Cheyenne,1713,38.817655,-102.470052
+Colorado,Clear Creek,08019,Clear Creek,8994,39.713458,-105.532527
+Colorado,Conejos,08021,Conejos,7529,37.199613,-105.987323
+Colorado,Costilla,08023,Costilla,3679,37.29223,-105.444296
+Colorado,Crowley,08025,Crowley,5677,38.193783,-103.856387
+Colorado,Custer,08027,Custer,5590,38.133198,-105.382527
+Colorado,Delta,08029,Delta,32178,38.798198,-107.913769
+Colorado,Denver,08031,Denver,740613,39.72486,-104.950033
+Colorado,Dolores,08033,Dolores,2466,37.746934,-108.758724
+Colorado,Douglas,08035,Douglas,399396,39.482023,-104.87357
+Colorado,Eagle,08037,Eagle,54291,39.600516,-106.733421
+Colorado,Elbert,08039,Elbert,30534,39.388552,-104.52311
+Colorado,El Paso,08041,El Paso,757040,38.877314,-104.75212
+Colorado,Fremont,08043,Fremont,50039,38.426941,-105.214303
+Colorado,Garfield,08045,Garfield,63474,39.507103,-107.549019
+Colorado,Gilpin,08047,Gilpin,6073,39.856062,-105.483217
+Colorado,Grand,08049,Grand,16496,40.051143,-105.978501
+Colorado,Gunnison,08051,Gunnison,17439,38.660002,-106.944384
+Colorado,Hinsdale,08053,Hinsdale,753,38.002552,-107.29875
+Colorado,Huerfano,08055,Huerfano,7011,37.612538,-104.887584
+Colorado,Jackson,08057,Jackson,1211,40.690192,-106.295485
+Colorado,Jefferson,08059,Jefferson,580451,39.72369,-105.130309
+Colorado,Kiowa,08061,Kiowa,1412,38.470085,-102.700966
+Colorado,Kit Carson,08063,Kit Carson,7069,39.310418,-102.462031
+Colorado,Lake,08065,Lake,7552,39.244814,-106.30747
+Colorado,La Plata,08067,La Plata,56898,37.266021,-107.803947
+Colorado,Larimer,08069,Larimer,377292,40.504402,-105.089155
+Colorado,Las Animas,08071,Las Animas,14391,37.192053,-104.501324
+Colorado,Lincoln,08073,Lincoln,5645,39.180049,-103.614219
+Colorado,Logan,08075,Logan,20654,40.64034,-103.185977
+Colorado,Mesa,08077,Mesa,162845,39.092942,-108.546673
+Colorado,Mineral,08079,Mineral,910,37.779142,-106.942063
+Colorado,Moffat,08081,Moffat,13122,40.51606,-107.613977
+Colorado,Montezuma,08083,Montezuma,26678,37.371913,-108.554458
+Colorado,Montrose,08085,Montrose,44591,38.481301,-107.922349
+Colorado,Morgan,08087,Morgan,30306,40.254229,-103.789071
+Colorado,Otero,08089,Otero,17683,38.023236,-103.655776
+Colorado,Ouray,08091,Ouray,5265,38.146044,-107.751894
+Colorado,Park,08093,Park,18314,39.305737,-105.625362
+Colorado,Phillips,08095,Phillips,4420,40.599356,-102.385877
+Colorado,Pitkin,08097,Pitkin,16625,39.231757,-106.908716
+Colorado,Prowers,08099,Prowers,11884,38.083029,-102.548624
+Colorado,Pueblo,08101,Pueblo,169277,38.265773,-104.646976
+Colorado,Rio Blanco,08103,Rio Blanco,6683,40.05108,-108.268744
+Colorado,Rio Grande,08105,Rio Grande,11087,37.61185,-106.242067
+Colorado,Routt,08107,Routt,25329,40.455504,-106.89741
+Colorado,Saguache,08109,Saguache,6732,37.925349,-106.006105
+Colorado,San Juan,08111,San Juan,813,37.801877,-107.673598
+Colorado,San Miguel,08113,San Miguel,7753,37.971818,-107.958108
+Colorado,Sedgwick,08115,Sedgwick,2247,40.962161,-102.325673
+Colorado,Summit,08117,Summit,31517,39.572383,-106.055673
+Colorado,Teller,08119,Teller,24756,38.944782,-105.139899
+Colorado,Washington,08121,Washington,4732,40.098312,-103.157119
+Colorado,Weld,08123,Weld,378426,40.322426,-104.807009
+Colorado,Yuma,08125,Yuma,9896,40.065848,-102.480825
+Delaware,Kent,10001,Kent,194786,39.127081,-75.55913
+Delaware,New Castle,10003,New Castle,588026,39.678852,-75.63529
+Delaware,Sussex,10005,Sussex,277140,38.661794,-75.331473
+Florida,Alachua,12001,Alachua,290028,29.664721,-82.391582
+Florida,Baker,12003,Baker,29737,30.286374,-82.184536
+Florida,Bay,12005,Bay,204479,30.21282,-85.670601
+Florida,Bradford,12007,Bradford,28307,29.949896,-82.128265
+Florida,Brevard,12009,Brevard,663982,28.225111,-80.690892
+Florida,Broward,12011,Broward,2013317,26.135399,-80.226976
+Florida,Calhoun,12013,Calhoun,13289,30.464333,-85.125841
+Florida,Charlotte,12015,Charlotte,217212,26.953831,-82.117344
+Florida,Citrus,12017,Citrus,171666,28.865585,-82.455213
+Florida,Clay,12019,Clay,239593,30.087758,-81.800487
+Florida,Collier,12021,Collier,417131,26.203653,-81.69257
+Florida,Columbia,12023,Columbia,74094,30.122022,-82.664496
+Florida,DeSoto,12027,DeSoto,37078,27.1868,-81.87051
+Florida,Dixie,12029,Dixie,18038,29.634593,-83.058664
+Florida,Duval,12031,Duval,1062963,30.298646,-81.620436
+Florida,Escambia,12033,Escambia,333834,30.485666,-87.277106
+Florida,Flagler,12035,Flagler,140360,29.521471,-81.222102
+Florida,Franklin,12037,Franklin,13029,29.785968,-84.813247
+Florida,Gadsden,12039,Gadsden,44298,30.593632,-84.571737
+Florida,Gilchrist,12041,Gilchrist,20488,29.705263,-82.808104
+Florida,Glades,12043,Glades,13270,26.897019,-81.189563
+Florida,Gulf,12045,Gulf,15943,29.955584,-85.259724
+Florida,Hamilton,12047,Hamilton,14180,30.501436,-82.999025
+Florida,Hardee,12049,Hardee,25932,27.548142,-81.816969
+Florida,Hendry,12051,Hendry,48276,26.726562,-81.216144
+Florida,Hernando,12053,Hernando,221701,28.504446,-82.497025
+Florida,Highlands,12055,Highlands,111122,27.462632,-81.444816
+Florida,Hillsborough,12057,Hillsborough,1574115,27.967264,-82.39857
+Florida,Holmes,12059,Holmes,20119,30.847037,-85.754664
+Florida,Indian River,12061,Indian River,172799,27.671332,-80.440738
+Florida,Jackson,12063,Jackson,49629,30.797248,-85.218988
+Florida,Jefferson,12065,Jefferson,16007,30.502892,-83.89133
+Florida,Lafayette,12067,Lafayette,8792,30.063591,-83.176369
+Florida,Lake,12069,Lake,456068,28.716853,-81.750668
+Florida,Lee,12071,Lee,875607,26.576019,-81.851845
+Florida,Leon,12073,Leon,299048,30.466102,-84.269682
+Florida,Levy,12075,Levy,48520,29.380119,-82.662921
+Florida,Liberty,12077,Liberty,8035,30.399108,-84.907135
+Florida,Madison,12079,Madison,18759,30.472359,-83.425943
+Florida,Manatee,12081,Manatee,468200,27.478313,-82.520478
+Florida,Marion,12083,Marion,442660,29.135817,-82.126125
+Florida,Martin,12085,Martin,166272,27.145869,-80.245706
+Florida,Miami-Dade,12086,Miami-Dade,2802029,25.769326,-80.30118
+Florida,Monroe,12087,Monroe,80406,24.747427,-81.244796
+Florida,Nassau,12089,Nassau,106879,30.608318,-81.63434
+Florida,Okaloosa,12091,Okaloosa,221810,30.551645,-86.565567
+Florida,Okeechobee,12093,Okeechobee,42608,27.271934,-80.824315
+Florida,Orange,12095,Orange,1528002,28.526077,-81.388371
+Florida,Osceola,12097,Osceola,481718,28.269056,-81.39037
+Florida,Palm Beach,12099,Palm Beach,1575726,26.616523,-80.143701
+Florida,Pasco,12101,Pasco,674516,28.258217,-82.51024
+Florida,Pinellas,12103,Pinellas,948563,27.900189,-82.727015
+Florida,Polk,12105,Polk,874790,28.042479,-81.786864
+Florida,Putnam,12107,Putnam,77734,29.60923,-81.721195
+Florida,St. Johns,12109,St. Johns,346328,29.991793,-81.434924
+Florida,St. Lucie,12111,St. Lucie,402449,27.333592,-80.357144
+Florida,Santa Rosa,12113,Santa Rosa,211115,30.547226,-87.035767
+Florida,Sarasota,12115,Sarasota,479958,27.201139,-82.416033
+Florida,Seminole,12117,Seminole,491884,28.699171,-81.310073
+Florida,Sumter,12119,Sumter,157772,28.83348,-82.024754
+Florida,Suwannee,12121,Suwannee,48149,30.213664,-82.985113
+Florida,Taylor,12123,Taylor,21210,30.056859,-83.590349
+Florida,Union,12125,Union,16250,30.011442,-82.35769
+Florida,Volusia,12127,Volusia,606573,29.072351,-81.126278
+Florida,Wakulla,12129,Wakulla,38089,30.187394,-84.332906
+Florida,Walton,12131,Walton,93288,30.543793,-86.19019
+Florida,Washington,12133,Washington,26695,30.649403,-85.62387
+Georgia,Appling,13001,Appling,19100,31.770708,-82.338755
+Georgia,Atkinson,13003,Atkinson,8454,31.317495,-82.878111
+Georgia,Bacon,13005,Bacon,11070,31.547,-82.46609
+Georgia,Baker,13007,Baker,2725,31.31096,-84.433608
+Georgia,Baldwin,13009,Baldwin,44029,33.085482,-83.243621
+Georgia,Banks,13011,Banks,21273,34.349158,-83.507471
+Georgia,Barrow,13013,Barrow,99773,33.992491,-83.728597
+Georgia,Bartow,13015,Bartow,120800,34.208535,-84.829148
+Georgia,Ben Hill,13017,Ben Hill,17099,31.727139,-83.24814
+Georgia,Berrien,13019,Berrien,18932,31.233472,-83.251763
+Georgia,Bibb,13021,Bibb,157556,32.834626,-83.690072
+Georgia,Bleckley,13023,Bleckley,12866,32.401506,-83.332183
+Georgia,Brantley,13025,Brantley,18936,31.217234,-81.970017
+Georgia,Brooks,13027,Brooks,16101,30.841118,-83.54227
+Georgia,Bryan,13029,Coastal Health District,52062,31.958731,-81.353407
+Georgia,Bulloch,13031,Bulloch,86949,32.415313,-81.762378
+Georgia,Burke,13033,Burke,24408,33.103215,-82.002339
+Georgia,Butts,13035,Butts,27218,33.294854,-83.972919
+Georgia,Calhoun,13037,Calhoun,5413,31.526143,-84.662951
+Georgia,Camden,13039,Coastal Health District,60143,30.812543,-81.631375
+Georgia,Candler,13043,Candler,11275,32.399154,-82.060428
+Georgia,Carroll,13045,Carroll,131036,33.623974,-85.043815
+Georgia,Catoosa,13047,Catoosa,69628,34.928524,-85.172189
+Georgia,Charlton,13049,Charlton,13121,30.786554,-82.024244
+Georgia,Chatham,13051,Coastal Health District,311855,32.043151,-81.136643
+Georgia,Chattahoochee,13053,Chattahoochee,8465,32.342797,-84.896374
+Georgia,Chattooga,13055,Chattooga,25300,34.496004,-85.344042
+Georgia,Cherokee,13057,Cherokee,299273,34.170504,-84.494745
+Georgia,Clarke,13059,Clarke,129921,33.950374,-83.381417
+Georgia,Clay,13061,Clay,2815,31.634951,-85.014589
+Georgia,Clayton,13063,Clayton,297471,33.551579,-84.361187
+Georgia,Clinch,13065,Clinch,6847,31.021262,-82.744401
+Georgia,Cobb,13067,Cobb,793345,33.941801,-84.557976
+Georgia,Coffee,13069,Coffee,44407,31.515718,-82.838428
+Georgia,Colquitt,13071,Colquitt,47438,31.179661,-83.767871
+Georgia,Columbia,13073,Columbia,169189,33.514668,-82.175338
+Georgia,Cook,13075,Cook,18232,31.148353,-83.423804
+Georgia,Coweta,13077,Coweta,160240,33.377998,-84.73346
+Georgia,Crawford,13079,Crawford,12206,32.706715,-83.930196
+Georgia,Crisp,13081,Crisp,19237,31.949314,-83.778048
+Georgia,Dade,13083,Dade,16154,34.881193,-85.497925
+Georgia,Dawson,13085,Dawson,35365,34.400246,-84.102212
+Georgia,Decatur,13087,Decatur,29432,30.889772,-84.569999
+Georgia,DeKalb,13089,DeKalb,774394,33.790223,-84.247613
+Georgia,Dodge,13091,Dodge,19663,32.212397,-83.173704
+Georgia,Dooly,13093,Dooly,11156,32.170176,-83.78074
+Georgia,Dougherty,13095,Dougherty,82616,31.574147,-84.171202
+Georgia,Douglas,13097,Douglas,154293,33.724594,-84.735518
+Georgia,Early,13099,Early,10455,31.335623,-84.919905
+Georgia,Echols,13101,Echols,3685,30.712259,-83.050326
+Georgia,Effingham,13103,Coastal Health District,74397,32.287329,-81.299809
+Georgia,Elbert,13105,Elbert,20072,34.128394,-82.880506
+Georgia,Emanuel,13107,Emanuel,23147,32.586625,-82.306411
+Georgia,Evans,13109,Evans,11028,32.168708,-81.906627
+Georgia,Fannin,13111,Fannin,26111,34.902937,-84.312915
+Georgia,Fayette,13113,Fayette,125156,33.428121,-84.513188
+Georgia,Floyd,13115,Floyd,101378,34.256222,-85.183346
+Georgia,Forsyth,13117,Forsyth,282805,34.190488,-84.150182
+Georgia,Franklin,13119,Franklin,25948,34.378121,-83.186359
+Georgia,Fulton,13121,Fulton,1098791,33.832534,-84.396191
+Georgia,Gilmer,13123,Gilmer,33894,34.675112,-84.486082
+Georgia,Glascock,13125,Glascock,3141,33.236629,-82.60966
+Georgia,Glynn,13127,Coastal Health District,87599,31.202596,-81.486211
+Georgia,Gordon,13129,Gordon,61701,34.498248,-84.907765
+Georgia,Grady,13131,Grady,26590,30.881836,-84.212447
+Georgia,Greene,13133,Greene,21367,33.535248,-83.179388
+Georgia,Gwinnett,13135,Gwinnett,1018099,33.954137,-84.053177
+Georgia,Habersham,13137,Habersham,50416,34.565656,-83.541387
+Georgia,Hall,13139,Hall,226568,34.26936,-83.847644
+Georgia,Hancock,13141,Hancock,8682,33.254841,-83.01325
+Georgia,Haralson,13143,Haralson,33066,33.760719,-85.184723
+Georgia,Harris,13145,Harris,37280,32.69754,-84.894283
+Georgia,Hart,13147,Hart,28639,34.355547,-82.964995
+Georgia,Heard,13149,Heard,12149,33.307964,-85.116748
+Georgia,Henry,13151,Henry,264922,33.470292,-84.174632
+Georgia,Houston,13153,Houston,178214,32.565757,-83.663692
+Georgia,Irwin,13155,Irwin,9020,31.604345,-83.27986
+Georgia,Jackson,13157,Jackson,99265,34.129495,-83.599045
+Georgia,Jasper,13159,Jasper,17632,33.358288,-83.726512
+Georgia,Jeff Davis,13161,Jeff Davis,15219,31.847814,-82.600257
+Georgia,Jefferson,13163,Jefferson,15011,33.06898,-82.408116
+Georgia,Jenkins,13165,Jenkins,8843,32.789871,-81.947165
+Georgia,Johnson,13167,Johnson,9310,32.699439,-82.684511
+Georgia,Jones,13169,Jones,29171,32.961196,-83.550237
+Georgia,Lamar,13171,Lamar,20941,33.084155,-84.154394
+Georgia,Lanier,13173,Lanier,10623,31.037307,-83.097639
+Georgia,Laurens,13175,Laurens,51041,32.517494,-82.925405
+Georgia,Lee,13177,Lee,34179,31.680634,-84.177116
+Georgia,Liberty,13179,Coastal Health District,70313,31.828772,-81.5777
+Georgia,Lincoln,13181,Lincoln,8112,33.780601,-82.445454
+Georgia,Long,13183,Coastal Health District,21557,31.775868,-81.731661
+Georgia,Lowndes,13185,Lowndes,122867,30.860299,-83.281437
+Georgia,Lumpkin,13187,Lumpkin,36178,34.524477,-83.988151
+Georgia,McDuffie,13189,McDuffie,21640,33.459579,-82.468712
+Georgia,McIntosh,13191,Coastal Health District,11989,31.480147,-81.405656
+Georgia,Macon,13193,Macon,11756,32.324124,-84.039478
+Georgia,Madison,13195,Madison,32919,34.101336,-83.240303
+Georgia,Marion,13197,Marion,7676,32.382601,-84.524649
+Georgia,Meriwether,13199,Meriwether,21516,33.016626,-84.675396
+Georgia,Miller,13201,Miller,5812,31.160435,-84.738302
+Georgia,Mitchell,13205,Mitchell,20467,31.218188,-84.171176
+Georgia,Monroe,13207,Monroe,32023,33.037037,-83.909101
+Georgia,Montgomery,13209,Montgomery,8635,32.173336,-82.52948
+Georgia,Morgan,13211,Morgan,22095,33.600047,-83.485701
+Georgia,Murray,13213,Murray,41607,34.781729,-84.79164
+Georgia,Muscogee,13215,Muscogee,202171,32.495642,-84.928926
+Georgia,Newton,13217,Newton,125583,33.570575,-83.898026
+Georgia,Oconee,13219,Oconee,44893,33.876988,-83.464103
+Georgia,Oglethorpe,13221,Oglethorpe,16415,33.918851,-83.147433
+Georgia,Paulding,13223,Paulding,190996,33.913898,-84.814237
+Georgia,Peach,13225,Peach,29877,32.589118,-83.822766
+Georgia,Pickens,13227,Pickens,37167,34.455831,-84.436004
+Georgia,Pierce,13229,Pierce,20764,31.313022,-82.242367
+Georgia,Pike,13231,Pike,20932,33.10478,-84.366582
+Georgia,Polk,13233,Polk,45514,34.010871,-85.174625
+Georgia,Pulaski,13235,Pulaski,10172,32.273393,-83.478958
+Georgia,Putnam,13237,Putnam,23722,33.319719,-83.335457
+Georgia,Quitman,13239,Quitman,2254,31.859563,-85.078114
+Georgia,Rabun,13241,Rabun,17764,34.879707,-83.407047
+Georgia,Randolph,13243,Randolph,6156,31.758591,-84.758082
+Georgia,Richmond,13245,Richmond,206559,33.427932,-82.051886
+Georgia,Rockdale,13247,Rockdale,98416,33.642136,-84.019225
+Georgia,Schley,13249,Schley,4593,32.241832,-84.306635
+Georgia,Screven,13251,Screven,14408,32.722235,-81.629825
+Georgia,Seminole,13253,Seminole,9162,30.967903,-84.866698
+Georgia,Spalding,13255,Spalding,70775,33.258944,-84.271569
+Georgia,Stephens,13257,Stephens,27854,34.558402,-83.289701
+Georgia,Stewart,13259,Stewart,4631,32.068608,-84.758019
+Georgia,Sumter,13261,Sumter,28801,32.061409,-84.222402
+Georgia,Talbot,13263,Talbot,5709,32.700716,-84.58298
+Georgia,Taliaferro,13265,Taliaferro,1662,33.568965,-82.886099
+Georgia,Tattnall,13267,Tattnall,24376,32.036453,-82.058473
+Georgia,Taylor,13269,Taylor,7818,32.559079,-84.209743
+Georgia,Telfair,13271,Telfair,11195,32.019316,-82.894969
+Georgia,Terrell,13273,Terrell,8656,31.77202,-84.429026
+Georgia,Thomas,13275,Thomas,46368,30.86927,-83.947978
+Georgia,Tift,13277,Tift,42254,31.455071,-83.513873
+Georgia,Toombs,13279,Toombs,27545,32.185481,-82.368674
+Georgia,Towns,13281,Towns,13285,34.940026,-83.782885
+Georgia,Treutlen,13283,Treutlen,6466,32.387282,-82.589236
+Georgia,Troup,13285,Troup,72844,33.038124,-85.029721
+Georgia,Turner,13287,Turner,8983,31.70277,-83.638274
+Georgia,Twiggs,13289,Twiggs,7597,32.702269,-83.416707
+Georgia,Union,13291,Union,27859,34.87746,-84.004818
+Georgia,Upson,13293,Upson,28500,32.90722,-84.325253
+Georgia,Walker,13295,Walker,70250,34.838709,-85.293092
+Georgia,Walton,13297,Walton,112696,33.795968,-83.785302
+Georgia,Ware,13299,Ware,36906,31.226953,-82.383829
+Georgia,Warren,13301,Warren,5269,33.406673,-82.661562
+Georgia,Washington,13303,Washington,19453,32.964333,-82.775581
+Georgia,Wayne,13305,Wayne,32481,31.61057,-81.916558
+Georgia,Webster,13307,Webster,2369,32.05245,-84.561824
+Georgia,Wheeler,13309,Wheeler,7570,32.147523,-82.756158
+Georgia,White,13311,White,29802,34.599638,-83.743731
+Georgia,Whitfield,13313,Whitfield,106212,34.793647,-84.966305
+Georgia,Wilcox,13315,Wilcox,8797,31.975538,-83.409194
+Georgia,Wilkes,13317,Wilkes,9540,33.757224,-82.752748
+Georgia,Wilkinson,13319,Wilkinson,8650,32.843967,-83.239243
+Georgia,Worth,13321,Worth,20059,31.545333,-83.85916
+Hawaii,Hawaii,15001,Hawaii,210043,19.672735,-155.428067
+Hawaii,Honolulu,15003,Honolulu,988703,21.371521,-157.917219
+Hawaii,Kalawao,15005,Kalawao,82,21.189607,-156.982059
+Hawaii,Kauai,15007,Kauai,73400,22.019834,-159.438951
+Hawaii,Maui,15009,Maui,160592,20.862853,-156.491993
+Idaho,Ada,16001,Ada,546141,43.612091,-116.313143
+Idaho,Adams,16003,Adams,5013,44.843883,-116.383254
+Idaho,Bannock,16005,Bannock,91591,42.871117,-112.425092
+Idaho,Bear Lake,16007,Bear Lake,6727,42.307481,-111.34121
+Idaho,Benewah,16009,Benewah,10508,47.273057,-116.644633
+Idaho,Bingham,16011,Bingham,51153,43.223106,-112.346259
+Idaho,Blaine,16013,Blaine,25517,43.548124,-114.299016
+Idaho,Boise,16015,Boise,8545,43.90651,-115.985316
+Idaho,Bonner,16017,Bonner,54420,48.23649,-116.630197
+Idaho,Bonneville,16019,Bonneville,135771,43.494825,-111.994434
+Idaho,Boundary,16021,Boundary,13997,48.710599,-116.302645
+Idaho,Butte,16023,Butte,2783,43.697316,-113.30219
+Idaho,Camas,16025,Camas,1316,43.352907,-114.754454
+Idaho,Canyon,16027,Canyon,275123,43.612485,-116.625046
+Idaho,Caribou,16029,Caribou,7252,42.646162,-111.652123
+Idaho,Cassia,16031,Cassia,26397,42.487358,-113.747762
+Idaho,Clark,16033,Clark,783,44.194725,-112.262134
+Idaho,Clearwater,16035,Clearwater,9118,46.489093,-116.190755
+Idaho,Custer,16037,Custer,4636,44.280306,-114.096283
+Idaho,Elmore,16039,Elmore,29465,43.117658,-115.685056
+Idaho,Franklin,16041,Franklin,15889,42.098212,-111.871828
+Idaho,Fremont,16043,Fremont,14208,44.012878,-111.616883
+Idaho,Gem,16045,Gem,21773,43.883064,-116.507732
+Idaho,Gooding,16047,Gooding,16446,42.853491,-114.750399
+Idaho,Idaho,16049,Idaho,17874,45.972026,-116.105519
+Idaho,Jefferson,16051,Jefferson,35297,43.68709,-111.959043
+Idaho,Jerome,16053,Jerome,26362,42.699506,-114.464966
+Idaho,Kootenai,16055,Kootenai,191864,47.738595,-116.837402
+Idaho,Latah,16057,Latah,41842,46.742589,-116.934836
+Idaho,Lemhi,16059,Lemhi,8474,45.130443,-113.86099
+Idaho,Lewis,16061,Lewis,3704,46.237559,-116.264039
+Idaho,Lincoln,16063,Lincoln,5603,42.971703,-114.333319
+Idaho,Madison,16065,Madison,55172,43.819187,-111.793855
+Idaho,Minidoka,16067,Minidoka,22911,42.611171,-113.712634
+Idaho,Nez Perce,16069,Nez Perce,42905,46.393945,-116.952097
+Idaho,Oneida,16071,Oneida,5085,42.18223,-112.295487
+Idaho,Owyhee,16073,Owyhee,12661,43.393385,-116.704658
+Idaho,Payette,16075,Payette,27824,44.019562,-116.893339
+Idaho,Power,16077,Power,8246,42.774583,-112.827325
+Idaho,Shoshone,16079,Shoshone,14130,47.514916,-116.091781
+Idaho,Teton,16081,Teton,13254,43.692414,-111.122065
+Idaho,Twin Falls,16083,Twin Falls,97539,42.56026,-114.499626
+Idaho,Valley,16085,Valley,12831,44.766234,-116.074739
+Idaho,Washington,16087,Washington,11583,44.29827,-116.92098
+Illinois,Adams,17001,Adams,64267,39.943853,-91.327397
+Illinois,Alexander,17003,Alexander,4570,37.152943,-89.294878
+Illinois,Bond,17005,Metro East,16959,38.884765,-89.432041
+Illinois,Boone,17007,Boone,53568,42.294302,-88.852137
+Illinois,Brown,17009,Brown,6401,39.966021,-90.747509
+Illinois,Bureau,17011,Bureau,32510,41.382406,-89.420549
+Illinois,Calhoun,17013,Metro East,4300,39.122999,-90.638209
+Illinois,Carroll,17015,Carroll,15419,42.067256,-89.969163
+Illinois,Cass,17017,Cass,12463,39.98041,-90.320947
+Illinois,Champaign,17019,Champaign,209972,40.126856,-88.23646
+Illinois,Christian,17021,Metro East,33443,39.525376,-89.254079
+Illinois,Clark,17023,Clark,15114,39.351511,-87.796198
+Illinois,Clay,17025,Clay,12793,38.715726,-88.49181
+Illinois,Clinton,17027,Metro East,37128,38.588708,-89.485747
+Illinois,Coles,17029,Coles,46607,39.487996,-88.264625
+Illinois,Cook,17031,Cook,5194625,41.869515,-87.757998
+Illinois,Crawford,17033,Crawford,18648,39.004797,-87.750005
+Illinois,Cumberland,17035,Cumberland,10208,39.275024,-88.280686
+Illinois,DeKalb,17037,DeKalb,101835,41.927566,-88.726804
+Illinois,De Witt,17039,De Witt,15118,40.170876,-88.911355
+Illinois,Douglas,17041,Douglas,19880,39.766979,-88.280371
+Illinois,DuPage,17043,DuPage,934298,41.848928,-88.071268
+Illinois,Edgar,17045,Edgar,16323,39.636396,-87.713766
+Illinois,Edwards,17047,Edwards,5898,38.401606,-88.041233
+Illinois,Effingham,17049,Effingham,34519,39.095854,-88.573292
+Illinois,Fayette,17051,Fayette,20790,38.995881,-89.033955
+Illinois,Ford,17053,Ford,13216,40.521655,-88.219432
+Illinois,Franklin,17055,Franklin,36916,37.963987,-88.953694
+Illinois,Fulton,17057,Fulton,32901,40.524812,-90.116575
+Illinois,Gallatin,17059,Gallatin,4616,37.772903,-88.239193
+Illinois,Greene,17061,Metro East,11313,39.368918,-90.371192
+Illinois,Grundy,17063,Grundy,54052,41.34999,-88.344624
+Illinois,Hamilton,17065,Hamilton,7859,38.091614,-88.558979
+Illinois,Hancock,17067,Hancock,16803,40.425023,-91.202357
+Illinois,Hardin,17069,Hardin,3588,37.478271,-88.295955
+Illinois,Henderson,17071,Henderson,5984,40.824767,-90.944727
+Illinois,Henry,17073,Henry,48095,41.350891,-90.1358
+Illinois,Iroquois,17075,Iroquois,26150,40.762253,-87.838453
+Illinois,Jackson,17077,Jackson,52501,37.750199,-89.277101
+Illinois,Jasper,17079,Jasper,9032,39.003923,-88.162638
+Illinois,Jefferson,17081,Jefferson,36147,38.311195,-88.911598
+Illinois,Jersey,17083,Metro East,21160,39.075249,-90.319327
+Illinois,Jo Daviess,17085,Jo Daviess,21594,42.411305,-90.308466
+Illinois,Johnson,17087,Johnson,13363,37.470122,-88.876484
+Illinois,Kane,17089,Kane,525757,41.928443,-88.33542
+Illinois,Kankakee,17091,Kankakee,105525,41.150459,-87.851699
+Illinois,Kendall,17093,Kendall,145470,41.66076,-88.375603
+Illinois,Knox,17095,Knox,47767,40.937986,-90.327754
+Illinois,Lake,17097,Lake,719339,42.311645,-87.970527
+Illinois,LaSalle,17099,LaSalle,107773,41.354304,-88.895139
+Illinois,Lawrence,17101,Lawrence,13790,38.718154,-87.745966
+Illinois,Lee,17103,Lee,32914,41.812143,-89.401894
+Illinois,Livingston,17105,Livingston,35057,40.90184,-88.576241
+Illinois,Logan,17107,Logan,27182,40.141565,-89.361411
+Illinois,McDonough,17109,McDonough,25916,40.469965,-90.667814
+Illinois,McHenry,17111,McHenry,317751,42.270305,-88.351365
+Illinois,McLean,17113,McLean,171419,40.493799,-88.953797
+Illinois,Macon,17115,Macon,99300,39.850646,-88.946554
+Illinois,Macoupin,17117,Metro East,43748,39.191697,-89.877091
+Illinois,Madison,17119,Metro East,263110,38.801004,-90.012645
+Illinois,Marion,17121,Marion,36382,38.590624,-89.016141
+Illinois,Marshall,17123,Marshall,11473,41.043266,-89.316199
+Illinois,Mason,17125,Mason,12411,40.286175,-89.899393
+Illinois,Massac,17127,Massac,13502,37.18088,-88.717761
+Illinois,Menard,17129,Menard,11863,39.996935,-89.799159
+Illinois,Mercer,17131,Mercer,15229,41.214503,-90.686612
+Illinois,Monroe,17133,Metro East,34840,38.362245,-90.171982
+Illinois,Montgomery,17135,Metro East,28076,39.198374,-89.507428
+Illinois,Morgan,17137,Metro East,32515,39.717059,-90.22838
+Illinois,Moultrie,17139,Moultrie,14371,39.631716,-88.612657
+Illinois,Ogle,17141,Ogle,51399,42.028664,-89.25403
+Illinois,Peoria,17143,Peoria,178553,40.746692,-89.639949
+Illinois,Perry,17145,Perry,20160,38.057689,-89.3224
+Illinois,Piatt,17147,Piatt,16791,40.008986,-88.581901
+Illinois,Pike,17149,Metro East,14231,39.621897,-90.861323
+Illinois,Pope,17151,Pope,3672,37.400771,-88.555783
+Illinois,Pulaski,17153,Pulaski,4820,37.198544,-89.130564
+Illinois,Putnam,17155,Putnam,5619,41.230538,-89.2681
+Illinois,Randolph,17157,Metro East,29921,38.061445,-89.809741
+Illinois,Richland,17159,Richland,15219,38.725443,-88.08785
+Illinois,Rock Island,17161,Rock Island,141869,41.489119,-90.502512
+Illinois,St. Clair,17163,Metro East,250708,38.548186,-89.990225
+Illinois,Saline,17165,Saline,22772,37.753419,-88.538134
+Illinois,Sangamon,17167,Metro East,194170,39.771106,-89.654882
+Illinois,Schuyler,17169,Schuyler,6657,40.130099,-90.568789
+Illinois,Scott,17171,Metro East,4866,39.645952,-90.461992
+Illinois,Shelby,17173,Shelby,20576,39.399379,-88.800594
+Illinois,Stark,17175,Stark,5319,41.098391,-89.791981
+Illinois,Stephenson,17177,Stephenson,43220,42.324957,-89.643639
+Illinois,Tazewell,17179,Tazewell,130049,40.605153,-89.530221
+Illinois,Union,17181,Union,16656,37.469028,-89.234288
+Illinois,Vermilion,17183,Vermilion,71259,40.151056,-87.655499
+Illinois,Wabash,17185,Wabash,10907,38.431889,-87.788862
+Illinois,Warren,17187,Warren,16222,40.890671,-90.636753
+Illinois,Washington,17189,Metro East,13564,38.360726,-89.395405
+Illinois,Wayne,17191,Wayne,15882,38.408213,-88.421765
+Illinois,White,17193,White,13250,38.088921,-88.196465
+Illinois,Whiteside,17195,Whiteside,54121,41.781958,-89.82525
+Illinois,Will,17197,Will,712253,41.565502,-88.058558
+Illinois,Williamson,17199,Williamson,67225,37.754392,-88.976636
+Illinois,Winnebago,17201,Winnebago,283674,42.308321,-89.060442
+Illinois,Woodford,17203,Woodford,38111,40.76916,-89.29163
+Indiana,Adams,18001,Adams,36650,40.749532,-84.934318
+Indiana,Allen,18003,Allen,402329,41.100842,-85.125233
+Indiana,Bartholomew,18005,Bartholomew,85729,39.215015,-85.905294
+Indiana,Benton,18007,Benton,8883,40.576258,-87.291866
+Indiana,Blackford,18009,Blackford,11730,40.468109,-85.345621
+Indiana,Boone,18011,Boone,80689,40.004643,-86.383249
+Indiana,Brown,18013,Brown,15777,39.236665,-86.208688
+Indiana,Carroll,18015,Carroll,20655,40.579184,-86.601213
+Indiana,Cass,18017,Cass,37836,40.747129,-86.338974
+Indiana,Clark,18019,Clark,130451,38.373412,-85.732548
+Indiana,Clay,18021,Clay,26410,39.469332,-87.123964
+Indiana,Clinton,18023,Clinton,33322,40.297795,-86.513556
+Indiana,Crawford,18025,Crawford,10509,38.315739,-86.422116
+Indiana,Daviess,18027,Daviess,34209,38.697526,-87.096158
+Indiana,Dearborn,18029,Dearborn,51609,39.14676,-84.920533
+Indiana,Decatur,18031,Decatur,26576,39.320693,-85.493081
+Indiana,DeKalb,18033,DeKalb,44535,41.377157,-85.034535
+Indiana,Delaware,18035,Delaware,113106,40.20524,-85.402908
+Indiana,Dubois,18037,Dubois,44016,38.35868,-86.915674
+Indiana,Elkhart,18039,Elkhart,208774,41.637245,-85.905688
+Indiana,Fayette,18041,Fayette,23533,39.64037,-85.147252
+Indiana,Floyd,18043,Floyd,82153,38.32223,-85.857888
+Indiana,Fountain,18045,Fountain,17013,40.14941,-87.274375
+Indiana,Franklin,18047,Franklin,23286,39.398519,-85.070967
+Indiana,Fulton,18049,Fulton,20091,41.059339,-86.217151
+Indiana,Gibson,18051,Gibson,33091,38.305848,-87.549447
+Indiana,Grant,18053,Grant,66524,40.525256,-85.644184
+Indiana,Greene,18055,Greene,31165,39.052523,-86.994152
+Indiana,Hamilton,18057,Hamilton,387036,40.001506,-86.057612
+Indiana,Hancock,18059,Hancock,90969,39.815247,-85.829626
+Indiana,Harrison,18061,Harrison,40437,38.234174,-86.098168
+Indiana,Hendricks,18063,Hendricks,193510,39.773147,-86.41108
+Indiana,Henry,18065,Henry,49137,39.928844,-85.403738
+Indiana,Howard,18067,Howard,83904,40.470296,-86.133562
+Indiana,Huntington,18069,Huntington,37224,40.869855,-85.486182
+Indiana,Jackson,18071,Jackson,47370,38.928711,-85.936294
+Indiana,Jasper,18073,Jasper,33894,41.082454,-87.150606
+Indiana,Jay,18075,Jay,20118,40.430767,-85.028696
+Indiana,Jefferson,18077,Jefferson,33279,38.758699,-85.433151
+Indiana,Jennings,18079,Jennings,27622,39.005508,-85.649705
+Indiana,Johnson,18081,Johnson,174262,39.555913,-86.115187
+Indiana,Knox,18083,Knox,35652,38.699306,-87.454832
+Indiana,Kosciusko,18085,Kosciusko,80892,41.267835,-85.830509
+Indiana,LaGrange,18087,LaGrange,41305,41.632874,-85.467264
+Indiana,Lake,18089,Lake,504612,41.518998,-87.407505
+Indiana,LaPorte,18091,LaPorte,111294,41.632279,-86.791226
+Indiana,Lawrence,18093,Lawrence,45568,38.847818,-86.495942
+Indiana,Madison,18095,Madison,135088,40.113496,-85.7088
+Indiana,Marion,18097,Marion,992196,39.788896,-86.136268
+Indiana,Marshall,18099,Marshall,46599,41.347653,-86.272256
+Indiana,Martin,18101,Martin,9856,38.679659,-86.850513
+Indiana,Miami,18103,Miami,34487,40.729384,-86.076111
+Indiana,Monroe,18105,Monroe,143345,39.162275,-86.53857
+Indiana,Montgomery,18107,Montgomery,38954,40.034526,-86.90058
+Indiana,Morgan,18109,Morgan,74967,39.512934,-86.399124
+Indiana,Newton,18111,Newton,14188,40.999168,-87.38049
+Indiana,Noble,18113,Noble,47937,41.415849,-85.388959
+Indiana,Ohio,18115,Ohio,5994,38.954376,-84.909987
+Indiana,Orange,18117,Orange,19834,38.562253,-86.495955
+Indiana,Owen,18119,Owen,21886,39.314578,-86.798175
+Indiana,Parke,18121,Parke,16642,39.757908,-87.225163
+Indiana,Perry,18123,Perry,19389,38.008616,-86.705505
+Indiana,Pike,18125,Pike,12003,38.427019,-87.233088
+Indiana,Porter,18127,Porter,176049,41.513979,-87.104333
+Indiana,Posey,18129,Posey,24988,38.012717,-87.819868
+Indiana,Pulaski,18131,Pulaski,12463,41.051366,-86.684796
+Indiana,Putnam,18133,Putnam,37876,39.646449,-86.834304
+Indiana,Randolph,18135,Randolph,24438,40.169491,-84.996903
+Indiana,Ripley,18137,Ripley,29434,39.160663,-85.219308
+Indiana,Rush,18139,Rush,16767,39.62209,-85.475672
+Indiana,St. Joseph,18141,St. Joseph,272861,41.67642,-86.227079
+Indiana,Scott,18143,Scott,25053,38.697942,-85.764092
+Indiana,Shelby,18145,Shelby,45882,39.535011,-85.790065
+Indiana,Spencer,18147,Spencer,20061,38.019216,-87.009078
+Indiana,Starke,18149,Starke,23425,41.281734,-86.632742
+Indiana,Steuben,18151,Steuben,34799,41.650003,-85.010961
+Indiana,Sullivan,18153,Sullivan,20831,39.103793,-87.393185
+Indiana,Switzerland,18155,Switzerland,10037,38.816976,-85.023673
+Indiana,Tippecanoe,18157,Tippecanoe,190456,40.418699,-86.886959
+Indiana,Tipton,18159,Tipton,15319,40.307543,-86.051278
+Indiana,Union,18161,Union,6863,39.618364,-84.919464
+Indiana,Vanderburgh,18163,Vanderburgh,181995,37.998233,-87.549603
+Indiana,Vermillion,18165,Vermillion,15488,39.759924,-87.439022
+Indiana,Vigo,18167,Vigo,106512,39.460456,-87.386916
+Indiana,Wabash,18169,Wabash,30713,40.855768,-85.80421
+Indiana,Warren,18171,Warren,8474,40.312721,-87.325412
+Indiana,Warrick,18173,Warrick,66803,38.011051,-87.355616
+Indiana,Washington,18175,Washington,28383,38.573362,-86.084553
+Indiana,Wayne,18177,Wayne,66169,39.843304,-84.948672
+Indiana,Wells,18179,Wells,28883,40.770773,-85.192988
+Indiana,White,18181,White,25164,40.753581,-86.809953
+Indiana,Whitley,18183,Whitley,35046,41.16305,-85.478007
+Iowa,Adair,19001,HHS District 4,7403,41.347726,-94.478337
+Iowa,Adams,19003,HHS District 4,3617,41.007205,-94.708824
+Iowa,Allamakee,19005,HHS District 3,14238,43.252971,-91.42476
+Iowa,Appanoose,19007,HHS District 6,12077,40.741265,-92.864741
+Iowa,Audubon,19009,HHS District 4,5509,41.675888,-94.925428
+Iowa,Benton,19011,HHS District 6,26004,42.063318,-92.013283
+Iowa,Black Hawk,19013,HHS District 7,131532,42.490207,-92.37179
+Iowa,Boone,19015,HHS District 5,26799,42.026222,-93.892211
+Iowa,Bremer,19017,HHS District 3,25296,42.740346,-92.380697
+Iowa,Buchanan,19019,HHS District 7,20883,42.48513,-91.901131
+Iowa,Buena Vista,19021,HHS District 1,20449,42.676707,-95.184296
+Iowa,Butler,19023,HHS District 3,14049,42.701602,-92.758281
+Iowa,Calhoun,19025,HHS District 2,9562,42.39777,-94.623179
+Iowa,Carroll,19027,HHS District 1,20303,42.039462,-94.867701
+Iowa,Cass,19029,HHS District 4,12960,41.366511,-94.977692
+Iowa,Cedar,19031,HHS District 7,18359,41.756011,-91.140408
+Iowa,Cerro Gordo,19033,HHS District 3,42372,43.135216,-93.246108
+Iowa,Cherokee,19035,HHS District 1,11369,42.751225,-95.591928
+Iowa,Chickasaw,19037,HHS District 3,11663,43.038731,-92.342847
+Iowa,Clarke,19039,HHS District 5,9574,41.034767,-93.783479
+Iowa,Clay,19041,HHS District 2,16202,43.127358,-95.159344
+Iowa,Clayton,19043,HHS District 3,16845,42.860684,-91.321147
+Iowa,Clinton,19045,HHS District 7,46002,41.852141,-90.341168
+Iowa,Crawford,19047,HHS District 1,16237,42.026692,-95.357436
+Iowa,Dallas,19049,HHS District 5,118457,41.630722,-93.900543
+Iowa,Davis,19051,HHS District 6,9230,40.762546,-92.418316
+Iowa,Decatur,19053,HHS District 5,7655,40.7123,-93.817156
+Iowa,Delaware,19055,HHS District 7,17674,42.48163,-91.383936
+Iowa,Des Moines,19057,HHS District 7,38077,40.83528,-91.143256
+Iowa,Dickinson,19059,HHS District 2,18077,43.38895,-95.134559
+Iowa,Dubuque,19061,HHS District 7,99381,42.493173,-90.762214
+Iowa,Emmet,19063,HHS District 2,9107,43.395995,-94.75827
+Iowa,Fayette,19065,HHS District 3,19047,42.821543,-91.855739
+Iowa,Floyd,19067,HHS District 3,14901,43.075228,-92.751434
+Iowa,Franklin,19069,HHS District 3,9868,42.754609,-93.239282
+Iowa,Fremont,19071,HHS District 4,6522,40.753741,-95.616798
+Iowa,Greene,19073,HHS District 5,8658,42.029106,-94.379863
+Iowa,Grundy,19075,HHS District 3,12361,42.38048,-92.747282
+Iowa,Guthrie,19077,HHS District 4,10782,41.665841,-94.427696
+Iowa,Hamilton,19079,HHS District 5,14944,42.406603,-93.767427
+Iowa,Hancock,19081,HHS District 2,10528,43.092315,-93.702667
+Iowa,Hardin,19083,HHS District 3,16455,42.436346,-93.217038
+Iowa,Harrison,19085,HHS District 1,14623,41.662599,-95.804583
+Iowa,Henry,19087,HHS District 6,19349,40.977985,-91.536884
+Iowa,Howard,19089,HHS District 3,9415,43.361965,-92.229351
+Iowa,Humboldt,19091,HHS District 2,9409,42.746569,-94.216619
+Iowa,Ida,19093,HHS District 1,6777,42.393275,-95.505465
+Iowa,Iowa,19095,HHS District 6,16504,41.701018,-92.039155
+Iowa,Jackson,19097,HHS District 7,19288,42.141479,-90.567662
+Iowa,Jasper,19099,HHS District 5,38153,41.678059,-93.07144
+Iowa,Jefferson,19101,HHS District 6,15291,41.012603,-91.965861
+Iowa,Johnson,19103,HHS District 7,160044,41.683586,-91.561276
+Iowa,Jones,19105,HHS District 7,21253,42.138136,-91.200472
+Iowa,Keokuk,19107,HHS District 6,9797,41.324433,-92.175248
+Iowa,Kossuth,19109,HHS District 2,14322,43.143301,-94.221432
+Iowa,Lee,19111,HHS District 6,32306,40.560697,-91.397062
+Iowa,Linn,19113,HHS District 7,232028,42.008474,-91.648394
+Iowa,Louisa,19115,HHS District 7,10416,41.225335,-91.262686
+Iowa,Lucas,19117,HHS District 5,8847,41.022123,-93.312466
+Iowa,Lyon,19119,HHS District 1,12354,43.385476,-96.227291
+Iowa,Madison,19121,HHS District 5,17270,41.348667,-93.98679
+Iowa,Mahaska,19123,HHS District 6,21880,41.311761,-92.642105
+Iowa,Marion,19125,HHS District 5,34192,41.357267,-93.041728
+Iowa,Marshall,19127,HHS District 3,39890,42.030436,-92.938199
+Iowa,Mills,19129,HHS District 4,14793,41.050907,-95.693715
+Iowa,Mitchell,19131,HHS District 3,10650,43.334549,-92.806056
+Iowa,Monona,19133,HHS District 1,8539,42.062617,-95.988925
+Iowa,Monroe,19135,HHS District 6,7406,41.03376,-92.825189
+Iowa,Montgomery,19137,HHS District 4,10002,41.009252,-95.169693
+Iowa,Muscatine,19139,HHS District 7,41853,41.465515,-91.077753
+Iowa,O'Brien,19141,HHS District 1,14220,43.129233,-95.69531
+Iowa,Osceola,19143,HHS District 1,5980,43.387203,-95.680981
+Iowa,Page,19145,HHS District 4,14856,40.746972,-95.18734
+Iowa,Palo Alto,19147,HHS District 2,8899,43.101085,-94.688525
+Iowa,Plymouth,19149,HHS District 1,25697,42.748026,-96.20304
+Iowa,Pocahontas,19151,HHS District 2,6819,42.744041,-94.706993
+Iowa,Polk,19153,HHS District 5,516546,41.630968,-93.640165
+Iowa,Pottawattamie,19155,HHS District 4,92996,41.278446,-95.79385
+Iowa,Poweshiek,19157,HHS District 6,18368,41.712451,-92.624939
+Iowa,Ringgold,19159,HHS District 4,4642,40.737978,-94.237097
+Iowa,Sac,19161,HHS District 2,9525,42.37525,-95.089609
+Iowa,Scott,19163,HHS District 7,175259,41.5647,-90.562678
+Iowa,Shelby,19165,HHS District 4,11689,41.662625,-95.32328
+Iowa,Sioux,19167,HHS District 1,36774,43.080798,-96.167993
+Iowa,Story,19169,HHS District 5,101291,42.025132,-93.604948
+Iowa,Tama,19171,HHS District 3,16796,42.062414,-92.544134
+Iowa,Taylor,19173,HHS District 4,5835,40.753586,-94.679839
+Iowa,Union,19175,HHS District 4,11829,41.054759,-94.318334
+Iowa,Van Buren,19177,HHS District 6,7131,40.744224,-91.942474
+Iowa,Wapello,19179,HHS District 6,35210,41.01642,-92.418899
+Iowa,Warren,19181,HHS District 5,57331,41.40685,-93.595647
+Iowa,Washington,19183,HHS District 6,22667,41.365129,-91.69418
+Iowa,Wayne,19185,HHS District 5,6738,40.733313,-93.304108
+Iowa,Webster,19187,HHS District 2,36838,42.481229,-94.179496
+Iowa,Winnebago,19189,HHS District 2,10251,43.341507,-93.663913
+Iowa,Winneshiek,19191,HHS District 3,19733,43.281109,-91.813207
+Iowa,Woodbury,19193,HHS District 1,106649,42.483312,-96.345995
+Iowa,Worth,19195,HHS District 2,7338,43.369396,-93.250437
+Iowa,Wright,19197,HHS District 2,12801,42.732976,-93.756305
+Kansas,Allen,20001,Allen,12302,37.896944,-95.369306
+Kansas,Anderson,20003,Anderson,8018,38.251802,-95.263224
+Kansas,Atchison,20005,Atchison,16172,39.555375,-95.179193
+Kansas,Barber,20007,Barber,4083,37.211912,-98.557723
+Kansas,Barton,20009,Barton,24790,38.396456,-98.75829
+Kansas,Bourbon,20011,Bourbon,14319,37.845974,-94.749672
+Kansas,Brown,20013,Brown,9104,39.805025,-95.551801
+Kansas,Butler,20015,Butler,69484,37.725409,-96.99849
+Kansas,Chase,20017,Chase,2572,38.358225,-96.558338
+Kansas,Chautauqua,20019,Chautauqua,3321,37.115752,-96.228059
+Kansas,Cherokee,20021,Cherokee,19105,37.114832,-94.751725
+Kansas,Cheyenne,20023,Cheyenne,2604,39.769323,-101.738091
+Kansas,Clark,20025,Clark,1900,37.295814,-99.886429
+Kansas,Clay,20027,Clay,7990,39.354338,-97.122448
+Kansas,Cloud,20029,Cloud,8833,39.53486,-97.635801
+Kansas,Coffey,20031,Coffey,8467,38.249077,-95.741609
+Kansas,Comanche,20033,Comanche,1673,37.233664,-99.373213
+Kansas,Cowley,20035,Cowley,34382,37.17461,-96.99836
+Kansas,Crawford,20037,Crawford,39008,37.438265,-94.729385
+Kansas,Decatur,20039,Decatur,2716,39.804239,-100.484373
+Kansas,Dickinson,20041,Dickinson,18637,38.886002,-97.152074
+Kansas,Doniphan,20043,Doniphan,7594,39.787452,-95.071424
+Kansas,Douglas,20045,Douglas,120920,38.942493,-95.254186
+Kansas,Edwards,20047,Edwards,2640,37.913198,-99.352782
+Kansas,Elk,20049,Elk,2458,37.423675,-96.239085
+Kansas,Ellis,20051,Ellis,29075,38.882206,-99.330542
+Kansas,Ellsworth,20053,Ellsworth,6257,38.725437,-98.268058
+Kansas,Finney,20055,Finney,37505,37.977246,-100.863047
+Kansas,Ford,20057,Ford,33993,37.753005,-99.995523
+Kansas,Franklin,20059,Franklin,26299,38.603542,-95.260357
+Kansas,Geary,20061,Geary,36338,39.040483,-96.838824
+Kansas,Gove,20063,Gove,2631,39.047079,-100.377754
+Kansas,Graham,20065,Graham,2371,39.358244,-99.855627
+Kansas,Grant,20067,Grant,7028,37.580299,-101.351338
+Kansas,Gray,20069,Gray,5652,37.724149,-100.412286
+Kansas,Greeley,20071,Greeley,1182,38.483553,-101.758084
+Kansas,Greenwood,20073,Greenwood,5826,37.861919,-96.224613
+Kansas,Hamilton,20075,Hamilton,2500,37.98058,-101.760582
+Kansas,Harper,20077,Harper,5370,37.215327,-98.049879
+Kansas,Harvey,20079,Harvey,33580,38.046143,-97.385867
+Kansas,Haskell,20081,Haskell,3599,37.495004,-100.890211
+Kansas,Hodgeman,20083,Hodgeman,1619,38.085859,-99.860131
+Kansas,Jackson,20085,Jackson,13438,39.402317,-95.752834
+Kansas,Jefferson,20087,Jefferson,18296,39.210953,-95.397523
+Kansas,Jewell,20089,Jewell,2830,39.777617,-98.198892
+Kansas,Johnson,20091,Johnson,636906,38.924919,-94.740299
+Kansas,Kearny,20093,Kearny,3888,37.951539,-101.24168
+Kansas,Kingman,20095,Kingman,7029,37.610273,-98.098011
+Kansas,Kiowa,20097,Kiowa,2432,37.595999,-99.252339
+Kansas,Labette,20099,Labette,19685,37.259841,-95.262384
+Kansas,Lane,20101,Lane,1508,38.504038,-100.483419
+Kansas,Leavenworth,20103,Leavenworth,84590,39.23513,-94.959527
+Kansas,Lincoln,20105,Lincoln,2861,39.035019,-98.186201
+Kansas,Linn,20107,Linn,9950,38.239619,-94.800976
+Kansas,Logan,20109,Logan,2661,39.095504,-100.926327
+Kansas,Lyon,20111,Lyon,32266,38.416221,-96.17907
+Kansas,McPherson,20113,McPherson,30064,38.382645,-97.646719
+Kansas,Marion,20115,Marion,11634,38.324754,-97.127529
+Kansas,Marshall,20117,Marshall,9852,39.800328,-96.573926
+Kansas,Meade,20119,Meade,3852,37.292243,-100.396872
+Kansas,Miami,20121,Miami,36240,38.595195,-94.83105
+Kansas,Mitchell,20123,Mitchell,5590,39.45426,-98.175033
+Kansas,Montgomery,20125,Montgomery,30177,37.143443,-95.693873
+Kansas,Morris,20127,Morris,5348,38.694354,-96.58085
+Kansas,Morton,20129,Morton,2470,37.043232,-101.840026
+Kansas,Nemaha,20131,Nemaha,10054,39.829395,-95.96626
+Kansas,Neosho,20133,Neosho,15637,37.623786,-95.396134
+Kansas,Ness,20135,Ness,2617,38.488254,-99.897744
+Kansas,Norton,20137,Norton,5288,39.82351,-99.876765
+Kansas,Osage,20139,Osage,15693,38.699173,-95.713137
+Kansas,Osborne,20141,Osborne,3285,39.425897,-98.705316
+Kansas,Ottawa,20143,Ottawa,5744,39.096393,-97.682422
+Kansas,Pawnee,20145,Pawnee,5991,38.179763,-99.146958
+Kansas,Phillips,20147,Phillips,4728,39.759487,-99.348621
+Kansas,Pottawatomie,20149,Pottawatomie,27186,39.251723,-96.332282
+Kansas,Pratt,20151,Pratt,9117,37.6448,-98.730599
+Kansas,Rawlins,20153,Rawlins,2431,39.807173,-101.050348
+Kansas,Reno,20155,Reno,61539,38.051646,-97.931942
+Kansas,Republic,20157,Republic,4640,39.817924,-97.659071
+Kansas,Rice,20159,Rice,9266,38.320405,-98.199874
+Kansas,Riley,20161,Riley,72598,39.190165,-96.632706
+Kansas,Rooks,20163,Rooks,4646,39.321747,-99.314061
+Kansas,Rush,20165,Rush,2845,38.527826,-99.281206
+Kansas,Russell,20167,Russell,6581,38.904218,-98.830652
+Kansas,Saline,20169,Saline,53377,38.814764,-97.605554
+Kansas,Scott,20171,Scott,4815,38.481574,-100.913143
+Kansas,Sedgwick,20173,Sedgwick,538433,37.680269,-97.34439
+Kansas,Seward,20175,Seward,21073,37.051086,-100.918735
+Kansas,Shawnee,20177,Shawnee,178607,39.034789,-95.706417
+Kansas,Sheridan,20179,Sheridan,2427,39.368138,-100.463405
+Kansas,Sherman,20181,Sherman,5763,39.350878,-101.726045
+Kansas,Smith,20183,Smith,3566,39.770601,-98.805608
+Kansas,Stafford,20185,Stafford,4005,38.005058,-98.733831
+Kansas,Stanton,20187,Stanton,1986,37.565287,-101.757372
+Kansas,Stevens,20189,Stevens,4984,37.187133,-101.322543
+Kansas,Sumner,20191,Sumner,22312,37.303365,-97.406786
+Kansas,Thomas,20193,Thomas,7725,39.384656,-101.050191
+Kansas,Trego,20195,Trego,2740,39.003748,-99.881416
+Kansas,Wabaunsee,20197,Wabaunsee,7018,38.989695,-96.178582
+Kansas,Wallace,20199,Wallace,1441,38.885844,-101.761616
+Kansas,Washington,20201,Washington,5533,39.779332,-97.048861
+Kansas,Wichita,20203,Wichita,2031,38.494575,-101.349645
+Kansas,Wilson,20205,Wilson,8299,37.511463,-95.739717
+Kansas,Woodson,20207,Woodson,3118,37.876071,-95.735035
+Kansas,Wyandotte,20209,Wyandotte,170597,39.106038,-94.712818
+Kentucky,Adair,21001,Adair,19423,37.107461,-85.27965
+Kentucky,Allen,21003,Allen,22536,36.750241,-86.210149
+Kentucky,Anderson,21005,Anderson,25225,38.02799,-84.925693
+Kentucky,Ballard,21007,Ballard,7594,37.043623,-88.976992
+Kentucky,Barren,21009,Barren,45641,36.995285,-85.932182
+Kentucky,Bath,21011,Bath,13176,38.138475,-83.7406
+Kentucky,Bell,21013,Bell,22829,36.680825,-83.70439
+Kentucky,Boone,21015,Boone,145316,38.984893,-84.678985
+Kentucky,Bourbon,21017,Bourbon,20243,38.203999,-84.246703
+Kentucky,Boyd,21019,Boyd,47751,38.432179,-82.666251
+Kentucky,Boyle,21021,Boyle,31632,37.637853,-84.796823
+Kentucky,Bracken,21023,Bracken,8511,38.701217,-84.072685
+Kentucky,Breathitt,21025,Breathitt,12558,37.518699,-83.377385
+Kentucky,Breckinridge,21027,Breckinridge,21503,37.769799,-86.408122
+Kentucky,Bullitt,21029,Bullitt,86454,38.023787,-85.651771
+Kentucky,Butler,21031,Butler,12520,37.217537,-86.677714
+Kentucky,Caldwell,21033,Caldwell,12609,37.125484,-87.878812
+Kentucky,Calloway,21035,Calloway,39421,36.621007,-88.30609
+Kentucky,Campbell,21037,Campbell,95441,39.032376,-84.439251
+Kentucky,Carlisle,21039,Carlisle,4747,36.855639,-88.946346
+Kentucky,Carroll,21041,Carroll,11141,38.669245,-85.140741
+Kentucky,Carter,21043,Carter,26149,38.314087,-83.034886
+Kentucky,Casey,21045,Casey,16205,37.301616,-84.925995
+Kentucky,Christian,21047,Christian,70115,36.80904,-87.477832
+Kentucky,Clark,21049,Clark,37888,37.986421,-84.182808
+Kentucky,Clay,21051,Clay,19465,37.168974,-83.750091
+Kentucky,Clinton,21053,Clinton,9139,36.715915,-85.13447
+Kentucky,Crittenden,21055,Crittenden,8807,37.33223,-88.095012
+Kentucky,Cumberland,21057,Cumberland,5992,36.782421,-85.389733
+Kentucky,Daviess,21059,Daviess,104898,37.747426,-87.095079
+Kentucky,Edmonson,21061,Edmonson,12749,37.192292,-86.253259
+Kentucky,Elliott,21063,Elliott,7265,38.122978,-83.108689
+Kentucky,Estill,21065,Estill,13962,37.707053,-83.991846
+Kentucky,Fayette,21067,Fayette,329751,38.020293,-84.49441
+Kentucky,Fleming,21069,Fleming,15787,38.388852,-83.709683
+Kentucky,Floyd,21071,Floyd,34401,37.558551,-82.7396
+Kentucky,Franklin,21073,Franklin,52649,38.195361,-84.867165
+Kentucky,Fulton,21075,Fulton,6218,36.538105,-89.037115
+Kentucky,Gallatin,21077,Gallatin,8840,38.764935,-84.841609
+Kentucky,Garrard,21079,Garrard,18207,37.650333,-84.575237
+Kentucky,Grant,21081,Grant,26181,38.689224,-84.602905
+Kentucky,Graves,21083,Graves,37050,36.742207,-88.650736
+Kentucky,Grayson,21085,Grayson,27406,37.471252,-86.30457
+Kentucky,Green,21087,Green,11644,37.265986,-85.538884
+Kentucky,Greenup,21089,Greenup,35213,38.55436,-82.809161
+Kentucky,Hancock,21091,Hancock,9050,37.868547,-86.805118
+Kentucky,Hardin,21093,Hardin,113482,37.743564,-85.915853
+Kentucky,Harlan,21095,Harlan,24725,36.866097,-83.2338
+Kentucky,Harrison,21097,Harrison,19627,38.414072,-84.314294
+Kentucky,Hart,21099,Hart,20117,37.280435,-85.88777
+Kentucky,Henderson,21101,Henderson,44255,37.817983,-87.564508
+Kentucky,Henry,21103,Henry,16447,38.4314,-85.180752
+Kentucky,Hickman,21105,Hickman,4372,36.664413,-88.956556
+Kentucky,Hopkins,21107,Hopkins,45127,37.308856,-87.52201
+Kentucky,Jackson,21109,Jackson,13325,37.400575,-83.992381
+Kentucky,Jefferson,21111,Jefferson,795222,38.201451,-85.686227
+Kentucky,Jessamine,21113,Jessamine,57147,37.886869,-84.585371
+Kentucky,Johnson,21115,Johnson,22051,37.830575,-82.817074
+Kentucky,Kenton,21117,Kenton,175779,39.011065,-84.549073
+Kentucky,Knott,21119,Knott,13321,37.328988,-82.942351
+Kentucky,Knox,21121,Knox,29532,36.902733,-83.921054
+Kentucky,Larue,21123,Larue,15184,37.542807,-85.723159
+Kentucky,Laurel,21125,Laurel,63746,37.091997,-84.087505
+Kentucky,Lawrence,21127,Lawrence,15765,38.081027,-82.677508
+Kentucky,Lee,21129,Lee,7297,37.590698,-83.702693
+Kentucky,Leslie,21131,Leslie,9627,37.115702,-83.376004
+Kentucky,Letcher,21133,Letcher,19952,37.146816,-82.807202
+Kentucky,Lewis,21135,Lewis,12901,38.564104,-83.350474
+Kentucky,Lincoln,21137,Lincoln,25353,37.473364,-84.670402
+Kentucky,Livingston,21139,Livingston,8863,37.133064,-88.351386
+Kentucky,Logan,21141,Logan,28669,36.859958,-86.862831
+Kentucky,Lyon,21143,Lyon,9123,37.065485,-88.079475
+Kentucky,McCracken,21145,McCracken,67553,37.0493,-88.649871
+Kentucky,McCreary,21147,McCreary,17124,36.713019,-84.447417
+Kentucky,McLean,21149,McLean,9064,37.51554,-87.221398
+Kentucky,Madison,21151,Madison,101696,37.70685,-84.286707
+Kentucky,Magoffin,21153,Magoffin,11110,37.733397,-83.057067
+Kentucky,Marion,21155,Marion,20115,37.570127,-85.28442
+Kentucky,Marshall,21157,Marshall,31659,36.897003,-88.34
+Kentucky,Martin,21159,Martin,10697,37.835468,-82.516965
+Kentucky,Mason,21161,Mason,16936,38.616511,-83.789096
+Kentucky,Meade,21163,Meade,30699,37.934417,-86.134606
+Kentucky,Menifee,21165,Menifee,6430,37.945275,-83.595979
+Kentucky,Mercer,21167,Mercer,23733,37.785035,-84.84891
+Kentucky,Metcalfe,21169,Metcalfe,10583,36.990976,-85.64095
+Kentucky,Monroe,21171,Monroe,11191,36.707799,-85.723364
+Kentucky,Montgomery,21173,Montgomery,28822,38.037988,-83.918227
+Kentucky,Morgan,21175,Morgan,14415,37.914473,-83.268972
+Kentucky,Muhlenberg,21177,Muhlenberg,30634,37.238076,-87.146244
+Kentucky,Nelson,21179,Nelson,49036,37.820783,-85.4595
+Kentucky,Nicholas,21181,Nicholas,7949,38.324558,-84.022987
+Kentucky,Ohio,21183,Ohio,23934,37.464465,-86.864757
+Kentucky,Oldham,21185,Oldham,70986,38.372614,-85.459227
+Kentucky,Owen,21187,Owen,11601,38.530989,-84.831041
+Kentucky,Owsley,21189,Owsley,3932,37.45244,-83.68482
+Kentucky,Pendleton,21191,Pendleton,14800,38.715312,-84.359242
+Kentucky,Perry,21193,Perry,26555,37.258818,-83.200329
+Kentucky,Pike,21195,Pike,54721,37.463914,-82.427235
+Kentucky,Powell,21197,Powell,12812,37.850736,-83.880539
+Kentucky,Pulaski,21199,Pulaski,67384,37.092197,-84.614379
+Kentucky,Robertson,21201,Robertson,2325,38.520923,-84.051005
+Kentucky,Rockcastle,21203,Rockcastle,16148,37.380897,-84.351176
+Kentucky,Rowan,21205,Rowan,24476,38.194754,-83.444323
+Kentucky,Russell,21207,Russell,18608,37.030799,-85.058512
+Kentucky,Scott,21209,Scott,62262,38.230636,-84.568282
+Kentucky,Shelby,21211,Shelby,51243,38.212966,-85.232221
+Kentucky,Simpson,21213,Simpson,20788,36.732484,-86.571947
+Kentucky,Spencer,21215,Spencer,20998,38.06313,-85.350311
+Kentucky,Taylor,21217,Taylor,26763,37.350286,-85.342524
+Kentucky,Todd,21219,Todd,12972,36.812095,-87.173233
+Kentucky,Trigg,21221,Trigg,14512,36.845549,-87.834907
+Kentucky,Trimble,21223,Trimble,8701,38.61932,-85.33207
+Kentucky,Union,21225,Union,12839,37.652277,-87.929907
+Kentucky,Warren,21227,Warren,149375,36.966984,-86.435814
+Kentucky,Washington,21229,Washington,12368,37.738166,-85.192752
+Kentucky,Wayne,21231,Wayne,19597,36.838184,-84.845965
+Kentucky,Webster,21233,Webster,12929,37.502386,-87.68192
+Kentucky,Whitley,21235,Whitley,37297,36.814087,-84.141533
+Kentucky,Wolfe,21237,Wolfe,6298,37.739826,-83.509721
+Kentucky,Woodford,21239,Woodford,27883,38.048373,-84.726705
+Louisiana,Acadia Parish,22001,Acadia Parish,57032,30.281563,-92.350979
+Louisiana,Allen Parish,22003,Allen Parish,22672,30.669442,-92.779523
+Louisiana,Ascension Parish,22005,Ascension Parish,135105,30.254386,-90.934071
+Louisiana,Assumption Parish,22007,Assumption Parish,19720,29.921462,-91.065832
+Louisiana,Avoyelles Parish,22009,Avoyelles Parish,37941,31.057263,-92.067528
+Louisiana,Beauregard Parish,22011,Beauregard Parish,36673,30.723548,-93.282544
+Louisiana,Bienville Parish,22013,Bienville Parish,12269,32.384335,-93.079008
+Louisiana,Bossier Parish,22015,Bossier Parish,131867,32.560816,-93.659046
+Louisiana,Caddo Parish,22017,Caddo Parish,224226,32.468933,-93.799166
+Louisiana,Calcasieu Parish,22019,Calcasieu Parish,208466,30.225067,-93.257749
+Louisiana,Caldwell Parish,22021,Caldwell Parish,9344,32.073032,-92.104629
+Louisiana,Cameron Parish,22023,Cameron Parish,4718,29.957136,-93.210852
+Louisiana,Catahoula Parish,22025,Catahoula Parish,8223,31.694978,-91.820047
+Louisiana,Claiborne Parish,22027,Claiborne Parish,13354,32.826371,-93.033201
+Louisiana,Concordia Parish,22029,Concordia Parish,17836,31.592181,-91.54632
+Louisiana,De Soto Parish,22031,De Soto Parish,27381,32.121308,-93.778274
+Louisiana,East Baton Rouge Parish,22033,East Baton Rouge Parish,456180,30.460289,-91.100064
+Louisiana,East Carroll Parish,22035,East Carroll Parish,6760,32.761788,-91.184557
+Louisiana,East Feliciana Parish,22037,East Feliciana Parish,18911,30.820502,-91.090607
+Louisiana,Evangeline Parish,22039,Evangeline Parish,31980,30.690294,-92.361575
+Louisiana,Franklin Parish,22041,Franklin Parish,19002,32.147658,-91.695666
+Louisiana,Grant Parish,22043,Grant Parish,22075,31.530198,-92.538082
+Louisiana,Iberia Parish,22045,Iberia Parish,66846,29.994242,-91.80964
+Louisiana,Iberville Parish,22047,Iberville Parish,29579,30.271035,-91.232013
+Louisiana,Jackson Parish,22049,Jackson Parish,15834,32.283184,-92.643112
+Louisiana,Jefferson Parish,22051,Region 1,431398,29.945816,-90.152287
+Louisiana,Jefferson Davis Parish,22053,Jefferson Davis Parish,31471,30.241059,-92.746247
+Louisiana,Lafayette Parish,22055,Lafayette Parish,257949,30.198103,-92.042199
+Louisiana,Lafourche Parish,22057,Lafourche Parish,95505,29.690273,-90.63396
+Louisiana,LaSalle Parish,22059,LaSalle Parish,15154,31.726006,-92.16954
+Louisiana,Lincoln Parish,22061,Lincoln Parish,48360,32.54964,-92.645045
+Louisiana,Livingston Parish,22063,Region 9,155036,30.48237,-90.843081
+Louisiana,Madison Parish,22065,Madison Parish,8844,32.397655,-91.197847
+Louisiana,Morehouse Parish,22067,Morehouse Parish,23705,32.785896,-91.8883
+Louisiana,Natchitoches Parish,22069,Natchitoches Parish,36089,31.757091,-93.097411
+Louisiana,Orleans Parish,22071,Region 1,362154,29.975765,-90.05295
+Louisiana,Ouachita Parish,22073,Ouachita Parish,158542,32.516411,-92.131922
+Louisiana,Plaquemines Parish,22075,Region 1,22256,29.725872,-89.903288
+Louisiana,Pointe Coupee Parish,22077,Pointe Coupee Parish,19520,30.664814,-91.4947
+Louisiana,Rapides Parish,22079,Rapides Parish,125877,31.286365,-92.455373
+Louisiana,Red River Parish,22081,Red River Parish,7165,32.054844,-93.305191
+Louisiana,Richland Parish,22083,Richland Parish,19582,32.440206,-91.718715
+Louisiana,Sabine Parish,22085,Sabine Parish,21834,31.578134,-93.564477
+Louisiana,St. Bernard Parish,22087,Region 1,45642,29.930597,-89.937239
+Louisiana,St. Charles Parish,22089,St. Charles Parish,50586,29.938265,-90.376212
+Louisiana,St. Helena Parish,22091,Region 9,10758,30.786666,-90.693517
+Louisiana,St. James Parish,22093,St. James Parish,18938,30.020844,-90.736618
+Louisiana,St. John the Baptist Parish,22095,St. John the Baptist Parish,39875,30.072182,-90.511201
+Louisiana,St. Landry Parish,22097,St. Landry Parish,80765,30.510054,-92.112737
+Louisiana,St. Martin Parish,22099,St. Martin Parish,51106,30.231079,-91.83735
+Louisiana,St. Mary Parish,22101,St. Mary Parish,46552,29.738031,-91.339006
+Louisiana,St. Tammany Parish,22103,Region 9,279108,30.386943,-89.961836
+Louisiana,Tangipahoa Parish,22105,Region 9,141346,30.561076,-90.449002
+Louisiana,Tensas Parish,22107,Tensas Parish,3700,31.960595,-91.298951
+Louisiana,Terrebonne Parish,22109,Terrebonne Parish,104163,29.596256,-90.725647
+Louisiana,Union Parish,22111,Union Parish,20561,32.788831,-92.398543
+Louisiana,Vermilion Parish,22113,Vermilion Parish,57671,29.998731,-92.161801
+Louisiana,Vernon Parish,22115,Vernon Parish,45091,31.09456,-93.24714
+Louisiana,Washington Parish,22117,Region 9,44937,30.839568,-90.004103
+Louisiana,Webster Parish,22119,Webster Parish,34948,32.699031,-93.338052
+Louisiana,West Baton Rouge Parish,22121,West Baton Rouge Parish,28756,30.436753,-91.266575
+Louisiana,West Carroll Parish,22123,West Carroll Parish,9156,32.827035,-91.427421
+Louisiana,West Feliciana Parish,22125,West Feliciana Parish,15134,30.888343,-91.442588
+Louisiana,Winn Parish,22127,Winn Parish,14961,31.930579,-92.67791
+Maine,Androscoggin,23001,Androscoggin,116487,44.117226,-70.202081
+Maine,Aroostook,23003,Aroostook,66609,46.701279,-68.088411
+Maine,Cumberland,23005,Cumberland,317222,43.746359,-70.305033
+Maine,Franklin,23007,Franklin,30824,44.707406,-70.225872
+Maine,Hancock,23009,Hancock,57171,44.471045,-68.468176
+Maine,Kennebec,23011,Kennebec,129067,44.395615,-69.748924
+Maine,Knox,23013,Knox,41117,44.132937,-69.161632
+Maine,Lincoln,23015,Lincoln,36595,44.034295,-69.553445
+Maine,Oxford,23017,Oxford,60346,44.279251,-70.614092
+Maine,Penobscot,23019,Penobscot,157967,44.944506,-68.797457
+Maine,Piscataquis,23021,Piscataquis,17409,45.242664,-69.256031
+Maine,Sagadahoc,23023,Sagadahoc,37979,43.956844,-69.871506
+Maine,Somerset,23025,Somerset,51620,44.820189,-69.685098
+Maine,Waldo,23027,Waldo,40693,44.490051,-69.086158
+Maine,Washington,23029,Washington,31334,44.861852,-67.46595
+Maine,York,23031,York,222434,43.422532,-70.64015
+Maryland,Allegany,24001,Allegany,66848,39.628458,-78.820665
+Maryland,Anne Arundel,24003,Central Region,603380,39.071038,-76.604417
+Maryland,Baltimore,24005,Central Region,847650,39.368834,-76.620325
+Maryland,Calvert,24009,Southern Maryland,94484,38.551108,-76.54407
+Maryland,Caroline,24011,Caroline,34116,38.873476,-75.830203
+Maryland,Carroll,24013,Central Region,176677,39.526206,-76.993056
+Maryland,Cecil,24015,Cecil,107131,39.614177,-75.936285
+Maryland,Charles,24017,Southern Maryland,176593,38.58147,-76.951519
+Maryland,Dorchester,24019,Dorchester,33628,38.571271,-76.011658
+Maryland,Frederick,24021,Frederick,302883,39.427679,-77.400605
+Maryland,Garrett,24023,Garrett,28370,39.51324,-79.305826
+Maryland,Harford,24025,Central Region,266446,39.520613,-76.309261
+Maryland,Howard,24027,Central Region,339183,39.217658,-76.854298
+Maryland,Kent,24029,Kent,19565,39.244676,-76.05767
+Maryland,Montgomery,24031,National Capital Region,1074582,39.087069,-77.124126
+Maryland,Prince George's,24033,National Capital Region,970374,38.909313,-76.888689
+Maryland,Queen Anne's,24035,Queen Anne's,54448,39.021381,-76.149985
+Maryland,St. Mary's,24037,Southern Maryland,116692,38.307223,-76.577954
+Maryland,Somerset,24039,Somerset,24973,38.13306,-75.742151
+Maryland,Talbot,24041,Talbot,38238,38.7685,-76.098027
+Maryland,Washington,24043,Washington,157731,39.618688,-77.73148
+Maryland,Wicomico,24045,Wicomico,106899,38.372255,-75.593756
+Maryland,Worcester,24047,Worcester,54459,38.30361,-75.234513
+Maryland,Baltimore city,24510,Central Region,569997,39.314378,-76.618104
+Massachusetts,Barnstable,25001,Barnstable,233539,41.692343,-70.328659
+Massachusetts,Berkshire,25003,Berkshire,128224,42.456888,-73.218336
+Massachusetts,Bristol,25005,Bristol,593640,41.794278,-71.109451
+Massachusetts,Dukes,25007,Dukes,21219,41.419712,-70.60331
+Massachusetts,Essex,25009,Essex,826653,42.625306,-70.991432
+Massachusetts,Franklin,25011,Franklin,70698,42.578152,-72.559152
+Massachusetts,Hampden,25013,Hampden,464338,42.125554,-72.574333
+Massachusetts,Hampshire,25015,Hampshire,164065,42.312741,-72.572165
+Massachusetts,Middlesex,25017,Middlesex,1669979,42.447845,-71.254598
+Massachusetts,Nantucket,25019,Nantucket,14758,41.267216,-70.089225
+Massachusetts,Norfolk,25021,Norfolk,739749,42.202442,-71.146359
+Massachusetts,Plymouth,25023,Plymouth,546829,42.023677,-70.855576
+Massachusetts,Suffolk,25025,Greater Boston,791891,42.336102,-71.077148
+Massachusetts,Worcester,25027,Worcester,888502,42.303377,-71.802715
+Michigan,Alcona,26001,Alcona,10556,44.668106,-83.46556
+Michigan,Alger,26003,Alger,8641,46.384467,-86.711752
+Michigan,Allegan,26005,Allegan,123188,42.608445,-85.871027
+Michigan,Alpena,26007,Alpena,28853,45.050588,-83.502895
+Michigan,Antrim,26009,Antrim,24698,44.978317,-85.198554
+Michigan,Arenac,26011,Arenac,15068,44.044452,-83.884489
+Michigan,Baraga,26013,Baraga,8169,46.766517,-88.450012
+Michigan,Barry,26015,Barry,63991,42.618511,-85.349392
+Michigan,Bay,26017,Bay,102123,43.629992,-83.929196
+Michigan,Benzie,26019,Benzie,18568,44.651834,-86.011382
+Michigan,Berrien,26021,Berrien,152444,41.985704,-86.406377
+Michigan,Branch,26023,Branch,45993,41.929177,-85.030705
+Michigan,Calhoun,26025,Calhoun,133408,42.289631,-85.106049
+Michigan,Cass,26027,Cass,51677,41.892277,-86.040504
+Michigan,Charlevoix,26029,Charlevoix,26036,45.244536,-85.11101
+Michigan,Cheboygan,26031,Cheboygan,25793,45.511041,-84.52108
+Michigan,Chippewa,26033,Chippewa,36081,46.365585,-84.396326
+Michigan,Clare,26035,Clare,31543,43.944384,-84.825685
+Michigan,Clinton,26037,Clinton,80432,42.886259,-84.55428
+Michigan,Crawford,26039,Crawford,13722,44.657052,-84.668957
+Michigan,Delta,26041,Delta,36582,45.801912,-87.065752
+Michigan,Dickinson,26043,Dickinson,25827,45.832994,-88.014029
+Michigan,Eaton,26045,Eaton,109581,42.645094,-84.739621
+Michigan,Emmet,26047,Emmet,33775,45.432042,-84.910442
+Michigan,Genesee,26049,Genesee,401093,43.002399,-83.693809
+Michigan,Gladwin,26051,Gladwin,26077,43.968003,-84.439806
+Michigan,Gogebic,26053,Gogebic,14285,46.446365,-89.992958
+Michigan,Grand Traverse,26055,Grand Traverse,96729,44.713441,-85.613028
+Michigan,Gratiot,26057,Gratiot,41190,43.34413,-84.631259
+Michigan,Hillsdale,26059,Hillsdale,45738,41.916883,-84.605231
+Michigan,Houghton,26061,Houghton,37842,47.127331,-88.54177
+Michigan,Huron,26063,Huron,30530,43.832366,-83.063027
+Michigan,Ingham,26065,Ingham,289709,42.688382,-84.486253
+Michigan,Ionia,26067,Ionia,66557,42.957003,-85.086727
+Michigan,Iosco,26069,Iosco,25266,44.357042,-83.532361
+Michigan,Iron,26071,Iron,11757,46.099565,-88.53764
+Michigan,Isabella,26073,Isabella,64691,43.608534,-84.80345
+Michigan,Jackson,26075,Jackson,159552,42.241802,-84.406618
+Michigan,Kalamazoo,26077,Kalamazoo,263795,42.262549,-85.586372
+Michigan,Kalkaska,26079,Kalkaska,18693,44.720582,-85.164963
+Michigan,Kent,26081,Kent,675232,42.961776,-85.625638
+Michigan,Keweenaw,26083,Keweenaw,2186,47.336126,-88.289269
+Michigan,Lake,26085,Lake,13182,43.95721,-85.799431
+Michigan,Lapeer,26087,Lapeer,89516,43.058194,-83.249396
+Michigan,Leelanau,26089,Leelanau,22982,44.906992,-85.730072
+Michigan,Lenawee,26091,Lenawee,97779,41.926112,-84.052777
+Michigan,Livingston,26093,Livingston,197315,42.575026,-83.856466
+Michigan,Luce,26095,Luce,6339,46.335663,-85.56135
+Michigan,Mackinac,26097,Mackinac,11236,45.997314,-84.881331
+Michigan,Macomb,26099,Macomb,886221,42.589118,-82.957895
+Michigan,Manistee,26101,Manistee,25656,44.306321,-86.185294
+Michigan,Marquette,26103,Marquette,68064,46.486717,-87.492759
+Michigan,Mason,26105,Mason,29040,43.97455,-86.346719
+Michigan,Mecosta,26107,Mecosta,42320,43.650863,-85.382191
+Michigan,Menominee,26109,Menominee,22941,45.342064,-87.579801
+Michigan,Midland,26111,Midland,83754,43.643318,-84.296349
+Michigan,Missaukee,26113,Missaukee,15274,44.307677,-85.179858
+Michigan,Monroe,26115,Monroe,156004,41.901664,-83.486421
+Michigan,Montcalm,26117,Montcalm,69406,43.283564,-85.172737
+Michigan,Montmorency,26119,Montmorency,9842,44.997449,-84.12591
+Michigan,Muskegon,26121,Muskegon,177901,43.243847,-86.214941
+Michigan,Newaygo,26123,Newaygo,51622,43.466224,-85.811272
+Michigan,Oakland,26125,Oakland,1288337,42.586862,-83.314039
+Michigan,Oceana,26127,Oceana,27177,43.632662,-86.305778
+Michigan,Ogemaw,26129,Ogemaw,21121,44.286618,-84.127345
+Michigan,Ontonagon,26131,Ontonagon,5823,46.718929,-89.288199
+Michigan,Osceola,26133,Osceola,23516,43.965434,-85.357843
+Michigan,Oscoda,26135,Oscoda,8723,44.701471,-84.14837
+Michigan,Otsego,26137,Otsego,26080,45.006949,-84.666769
+Michigan,Ottawa,26139,Ottawa,308459,42.911054,-86.015862
+Michigan,Presque Isle,26141,Presque Isle,13128,45.356976,-83.868249
+Michigan,Roscommon,26143,Roscommon,23914,44.364342,-84.650133
+Michigan,Saginaw,26145,Saginaw,187688,43.399088,-83.996446
+Michigan,St. Clair,26147,St. Clair,160486,42.912215,-82.563457
+Michigan,St. Joseph,26149,St. Joseph,60968,41.887521,-85.526887
+Michigan,Sanilac,26151,Sanilac,40083,43.365189,-82.782963
+Michigan,Schoolcraft,26153,Schoolcraft,8187,46.006087,-86.226826
+Michigan,Shiawassee,26155,Shiawassee,67681,42.942704,-84.147876
+Michigan,Tuscola,26157,Tuscola,52680,43.429916,-83.433939
+Michigan,Van Buren,26159,Van Buren,76071,42.260186,-86.001338
+Michigan,Washtenaw,26161,Washtenaw,370214,42.257602,-83.726939
+Michigan,Wayne,26163,Wayne,1769038,42.329477,-83.226321
+Michigan,Wexford,26165,Wexford,34445,44.309686,-85.486553
+Minnesota,Aitkin,27001,Aitkin,16252,46.570797,-93.52998
+Minnesota,Anoka,27003,Anoka,381605,45.195033,-93.269315
+Minnesota,Becker,27005,Becker,35497,46.846984,-95.781108
+Minnesota,Beltrami,27007,Beltrami,47055,47.585267,-94.86333
+Minnesota,Benton,27009,Benton,41744,45.634664,-94.10435
+Minnesota,Big Stone,27011,Big Stone,5054,45.395362,-96.446286
+Minnesota,Blue Earth,27013,Blue Earth,70634,44.133623,-93.994417
+Minnesota,Brown,27015,Brown,25517,44.285144,-94.59176
+Minnesota,Carlton,27017,Carlton,36711,46.644206,-92.532283
+Minnesota,Carver,27019,Carver,114379,44.836919,-93.679267
+Minnesota,Cass,27021,Cass,31430,46.817725,-94.417932
+Minnesota,Chippewa,27023,Chippewa,12406,44.961846,-95.618298
+Minnesota,Chisago,27025,Chisago,59142,45.452093,-92.924032
+Minnesota,Clay,27027,Clay,67734,46.855003,-96.673903
+Minnesota,Clearwater,27029,Clearwater,8647,47.559971,-95.388788
+Minnesota,Cook,27031,Cook,5522,47.790102,-90.339448
+Minnesota,Cottonwood,27033,Cottonwood,11405,43.938574,-95.120928
+Minnesota,Crow Wing,27035,Crow Wing,69132,46.430863,-94.162322
+Minnesota,Dakota,27037,Dakota,457710,44.763244,-93.154642
+Minnesota,Dodge,27039,Dodge,21376,44.030082,-92.805954
+Minnesota,Douglas,27041,Douglas,40120,45.907933,-95.389465
+Minnesota,Faribault,27043,Faribault,13888,43.682751,-93.954993
+Minnesota,Fillmore,27045,Fillmore,21540,43.696271,-92.081754
+Minnesota,Freeborn,27047,Freeborn,30440,43.662772,-93.361666
+Minnesota,Goodhue,27049,Goodhue,48195,44.446353,-92.66657
+Minnesota,Grant,27051,Grant,6085,45.948536,-95.931474
+Minnesota,Hennepin,27053,Hennepin,1284784,44.976697,-93.361233
+Minnesota,Houston,27055,Houston,18400,43.720423,-91.438661
+Minnesota,Hubbard,27057,Hubbard,22369,47.058441,-94.933356
+Minnesota,Isanti,27059,Isanti,44386,45.542718,-93.259775
+Minnesota,Itasca,27061,Itasca,45404,47.315009,-93.521135
+Minnesota,Jackson,27063,Jackson,9857,43.66536,-95.109576
+Minnesota,Kanabec,27065,Kanabec,16628,45.885216,-93.297994
+Minnesota,Kandiyohi,27067,Kandiyohi,44720,45.154628,-95.017492
+Minnesota,Kittson,27069,Kittson,4031,48.729252,-96.77663
+Minnesota,Koochiching,27071,Koochiching,11587,48.510977,-93.489801
+Minnesota,Lac qui Parle,27073,Lac qui Parle,6704,44.982404,-96.130868
+Minnesota,Lake,27075,Lake,10746,47.186485,-91.560751
+Minnesota,Lake of the Woods,27077,Lake of the Woods,3770,48.769541,-94.744612
+Minnesota,Le Sueur,27079,Le Sueur,29453,44.39681,-93.716142
+Minnesota,Lincoln,27081,Lincoln,5583,44.373948,-96.252306
+Minnesota,Lyon,27083,Lyon,25684,44.428528,-95.796682
+Minnesota,McLeod,27085,McLeod,36631,44.85967,-94.264775
+Minnesota,Mahnomen,27087,Mahnomen,5153,47.300158,-95.837513
+Minnesota,Marshall,27089,Marshall,8798,48.306927,-96.530084
+Minnesota,Martin,27091,Martin,19440,43.665559,-94.50935
+Minnesota,Meeker,27093,Meeker,23603,45.136287,-94.481246
+Minnesota,Mille Lacs,27095,Mille Lacs,27753,45.790781,-93.623033
+Minnesota,Morrison,27097,Morrison,34620,45.984633,-94.329081
+Minnesota,Mower,27099,Mower,40971,43.665401,-92.901937
+Minnesota,Murray,27101,Murray,7942,43.982392,-95.740801
+Minnesota,Nicollet,27103,Nicollet,34273,44.265352,-94.058378
+Minnesota,Nobles,27105,Nobles,22338,43.635008,-95.663888
+Minnesota,Norman,27107,Norman,6336,47.308519,-96.484363
+Minnesota,Olmsted,27109,Olmsted,166731,44.024514,-92.476238
+Minnesota,Otter Tail,27111,Otter Tail,61041,46.408729,-95.789225
+Minnesota,Pennington,27113,Pennington,13686,48.102851,-96.147968
+Minnesota,Pine,27115,Pine,30472,46.030418,-92.894181
+Minnesota,Pipestone,27117,Pipestone,9260,43.980739,-96.268335
+Minnesota,Polk,27119,Polk,30545,47.783873,-96.562798
+Minnesota,Pope,27121,Pope,11420,45.630228,-95.439435
+Minnesota,Ramsey,27123,Ramsey,541623,44.99291,-93.10565
+Minnesota,Red Lake,27125,Red Lake,3940,47.875652,-96.132058
+Minnesota,Redwood,27127,Redwood,15265,44.440045,-95.189914
+Minnesota,Renville,27129,Renville,14356,44.721227,-94.942285
+Minnesota,Rice,27131,Rice,69939,44.372673,-93.26165
+Minnesota,Rock,27133,Rock,9524,43.648084,-96.237081
+Minnesota,Roseau,27135,Roseau,15246,48.82443,-95.646717
+Minnesota,St. Louis,27137,St. Louis,200518,47.078425,-92.307366
+Minnesota,Scott,27139,Scott,159017,44.714553,-93.466447
+Minnesota,Sherburne,27141,Sherburne,104194,45.402446,-93.718866
+Minnesota,Sibley,27143,Sibley,15356,44.58252,-94.165538
+Minnesota,Stearns,27145,Stearns,164110,45.559158,-94.355044
+Minnesota,Steele,27147,Steele,37464,44.06586,-93.214616
+Minnesota,Stevens,27149,Stevens,9747,45.577955,-95.921798
+Minnesota,Swift,27151,Swift,9763,45.272889,-95.637582
+Minnesota,Todd,27153,Todd,26060,46.065805,-94.889142
+Minnesota,Traverse,27155,Traverse,3130,45.751962,-96.547312
+Minnesota,Wabasha,27157,Wabasha,21537,44.298281,-92.21876
+Minnesota,Wadena,27159,Wadena,14388,46.52738,-95.044753
+Minnesota,Waseca,27161,Waseca,18688,44.062525,-93.551329
+Minnesota,Washington,27163,Washington,286895,44.985726,-92.921431
+Minnesota,Watonwan,27165,Watonwan,11459,43.992768,-94.58359
+Minnesota,Wilkin,27167,Wilkin,6288,46.316429,-96.525623
+Minnesota,Winona,27169,Winona,50523,44.023673,-91.718459
+Minnesota,Wright,27171,Wright,157559,45.199091,-93.818147
+Minnesota,Yellow Medicine,27173,Yellow Medicine,9477,44.737396,-95.830115
+Mississippi,Adams,28001,Adams,30061,31.545814,-91.35434
+Mississippi,Alcorn,28003,Alcorn,34569,34.909527,-88.529805
+Mississippi,Amite,28005,Amite,12487,31.187109,-90.807611
+Mississippi,Attala,28007,Attala,17100,33.065276,-89.589172
+Mississippi,Benton,28009,Benton,7502,34.813848,-89.203932
+Mississippi,Bolivar,28011,Bolivar,28262,33.771865,-90.768825
+Mississippi,Calhoun,28013,Calhoun,12643,33.930069,-89.309537
+Mississippi,Carroll,28015,Carroll,9226,33.46177,-89.919301
+Mississippi,Chickasaw,28017,Chickasaw,16730,33.93085,-88.93891
+Mississippi,Choctaw,28019,Choctaw,8048,33.339222,-89.234179
+Mississippi,Claiborne,28021,Claiborne,8058,31.931505,-90.950731
+Mississippi,Clarke,28023,Clarke,15102,32.067249,-88.731696
+Mississippi,Clay,28025,Clay,18238,33.624883,-88.693
+Mississippi,Coahoma,28027,Coahoma,19849,34.220105,-90.57036
+Mississippi,Copiah,28029,Copiah,27497,31.893381,-90.378623
+Mississippi,Covington,28031,Covington,17898,31.634654,-89.546964
+Mississippi,DeSoto,28033,DeSoto,197918,34.927389,-89.949653
+Mississippi,Forrest,28035,Forrest,79034,31.309279,-89.287954
+Mississippi,Franklin,28037,Franklin,7491,31.471678,-90.866734
+Mississippi,George,28039,George,26331,30.868417,-88.590917
+Mississippi,Greene,28041,Greene,13707,31.195402,-88.629422
+Mississippi,Grenada,28043,Grenada,20868,33.76756,-89.803438
+Mississippi,Hancock,28045,Hancock,46873,30.379142,-89.404092
+Mississippi,Harrison,28047,Harrison,217136,30.434161,-89.063779
+Mississippi,Hinds,28049,Hinds,211888,32.304046,-90.257
+Mississippi,Holmes,28051,Holmes,15465,33.089593,-90.028731
+Mississippi,Humphreys,28053,Humphreys,7001,33.164116,-90.518897
+Mississippi,Issaquena,28055,Issaquena,1263,32.889296,-91.018573
+Mississippi,Itawamba,28057,Itawamba,24152,34.289689,-88.404342
+Mississippi,Jackson,28059,Jackson,147666,30.443696,-88.66863
+Mississippi,Jasper,28061,Jasper,15785,31.961091,-89.144805
+Mississippi,Jefferson,28063,Jefferson,6825,31.714009,-91.057536
+Mississippi,Jefferson Davis,28065,Jefferson Davis,10941,31.575445,-89.816038
+Mississippi,Jones,28067,Jones,66496,31.667175,-89.167194
+Mississippi,Kemper,28069,Kemper,8600,32.763776,-88.672958
+Mississippi,Lafayette,28071,Lafayette,59597,34.359415,-89.52675
+Mississippi,Lamar,28073,Lamar,67403,31.273921,-89.439932
+Mississippi,Lauderdale,28075,Lauderdale,70317,32.401267,-88.692876
+Mississippi,Lawrence,28077,Lawrence,11819,31.553787,-90.110558
+Mississippi,Leake,28079,Leake,21662,32.733654,-89.510973
+Mississippi,Lee,28081,Lee,83731,34.278226,-88.703819
+Mississippi,Leflore,28083,Leflore,25686,33.513518,-90.203416
+Mississippi,Lincoln,28085,Lincoln,35012,31.54927,-90.457896
+Mississippi,Lowndes,28087,Lowndes,57346,33.520258,-88.389424
+Mississippi,Madison,28089,Madison,116298,32.509875,-90.104845
+Mississippi,Marion,28091,Marion,24001,31.245825,-89.830527
+Mississippi,Marshall,28093,Marshall,34654,34.816554,-89.544076
+Mississippi,Monroe,28095,Monroe,33318,33.926461,-88.499061
+Mississippi,Montgomery,28097,Montgomery,9354,33.496327,-89.682458
+Mississippi,Neshoba,28099,Neshoba,28732,32.755039,-89.120008
+Mississippi,Newton,28101,Newton,20960,32.415269,-89.129364
+Mississippi,Noxubee,28103,Noxubee,9798,33.13285,-88.549668
+Mississippi,Oktibbeha,28105,Oktibbeha,51896,33.448413,-88.825442
+Mississippi,Panola,28107,Panola,32691,34.345346,-89.934868
+Mississippi,Pearl River,28109,Pearl River,59363,30.640759,-89.631685
+Mississippi,Perry,28111,Perry,11577,31.262146,-88.992608
+Mississippi,Pike,28113,Pike,38712,31.219047,-90.435044
+Mississippi,Pontotoc,28115,Pontotoc,32096,34.253564,-89.015136
+Mississippi,Prentiss,28117,Prentiss,25284,34.632609,-88.552077
+Mississippi,Quitman,28119,Quitman,5364,34.267733,-90.26323
+Mississippi,Rankin,28121,Rankin,162181,32.281333,-90.030487
+Mississippi,Scott,28123,Scott,28073,32.40164,-89.529579
+Mississippi,Sharkey,28125,Sharkey,3097,32.921684,-90.862626
+Mississippi,Simpson,28127,Simpson,25498,31.915898,-89.855744
+Mississippi,Smith,28129,Smith,13991,31.970107,-89.504515
+Mississippi,Stone,28131,Stone,19654,30.806397,-89.135849
+Mississippi,Sunflower,28133,Sunflower,22893,33.593307,-90.584134
+Mississippi,Tallahatchie,28135,Tallahatchie,10877,33.984159,-90.182077
+Mississippi,Tate,28137,Tate,28725,34.644191,-89.948269
+Mississippi,Tippah,28139,Tippah,21389,34.765765,-88.924324
+Mississippi,Tishomingo,28141,Tishomingo,18639,34.730586,-88.228294
+Mississippi,Tunica,28143,Tunica,8819,34.720692,-90.341396
+Mississippi,Union,28145,Union,28459,34.483103,-89.010519
+Mississippi,Walthall,28147,Walthall,13928,31.150842,-90.122962
+Mississippi,Warren,28149,Warren,41759,32.324815,-90.843777
+Mississippi,Washington,28151,Washington,40446,33.369011,-91.01078
+Mississippi,Wayne,28153,Wayne,19807,31.650518,-88.662531
+Mississippi,Webster,28155,Webster,10167,33.582804,-89.220716
+Mississippi,Wilkinson,28157,Wilkinson,7582,31.123212,-91.245215
+Mississippi,Winston,28159,Winston,17473,33.084971,-89.042025
+Mississippi,Yalobusha,28161,Yalobusha,12375,34.081548,-89.694995
+Mississippi,Yazoo,28163,Yazoo,22947,32.829241,-90.38218
+Missouri,Adair,29001,Adair,25684,40.195278,-92.581512
+Missouri,Andrew,29003,Andrew,18241,39.919858,-94.8166
+Missouri,Atchison,29005,Atchison,5175,40.420914,-95.436109
+Missouri,Audrain,29007,Audrain,24528,39.203899,-91.826614
+Missouri,Barry,29009,Barry,36200,36.737459,-93.865725
+Missouri,Barton,29011,Barton,11795,37.495949,-94.305362
+Missouri,Bates,29013,Bates,16512,38.280773,-94.362779
+Missouri,Benton,29015,Benton,20536,38.301006,-93.310017
+Missouri,Bollinger,29017,Bollinger,10646,37.340708,-89.999696
+Missouri,Boone,29019,Boone,191746,38.956712,-92.321624
+Missouri,Buchanan,29021,Buchanan,83540,39.750709,-94.819825
+Missouri,Butler,29023,Butler,41904,36.756985,-90.417972
+Missouri,Caldwell,29025,Caldwell,9012,39.663863,-93.998899
+Missouri,Callaway,29027,Callaway,45765,38.797548,-91.997518
+Missouri,Camden,29029,Camden,44047,38.073064,-92.746042
+Missouri,Cape Girardeau,29031,Cape Girardeau,83999,37.355235,-89.607695
+Missouri,Carroll,29033,Carroll,8417,39.408302,-93.496539
+Missouri,Carter,29035,Carter,5418,36.947475,-90.885719
+Missouri,Cass,29037,Cass,115859,38.751052,-94.424307
+Missouri,Cedar,29039,Cedar,14888,37.765491,-93.895266
+Missouri,Chariton,29041,Chariton,7377,39.486142,-92.931479
+Missouri,Christian,29043,Christian,96725,37.027878,-93.264355
+Missouri,Clark,29045,Clark,6475,40.412112,-91.708614
+Missouri,Clay,29047,Kansas City,265032,39.252956,-94.497328
+Missouri,Clinton,29049,Clinton,21661,39.602433,-94.367454
+Missouri,Cole,29051,Cole,77908,38.55255,-92.220619
+Missouri,Cooper,29053,Cooper,17136,38.91006,-92.772757
+Missouri,Crawford,29055,Crawford,22929,38.061879,-91.321648
+Missouri,Dade,29057,Dade,7804,37.415382,-93.824927
+Missouri,Dallas,29059,Dallas,18025,37.643751,-93.066641
+Missouri,Daviess,29061,Daviess,8558,39.938229,-93.980672
+Missouri,DeKalb,29063,DeKalb,9795,39.825582,-94.354573
+Missouri,Dent,29065,Dent,14584,37.631372,-91.545105
+Missouri,Douglas,29067,Douglas,12342,36.940662,-92.603414
+Missouri,Dunklin,29069,Dunklin,26855,36.324914,-90.058119
+Missouri,Franklin,29071,Franklin,108090,38.436356,-90.998977
+Missouri,Gasconade,29073,Gasconade,14784,38.446364,-91.490137
+Missouri,Gentry,29075,Gentry,6384,40.203737,-94.432825
+Missouri,Greene,29077,Greene,309286,37.192242,-93.309507
+Missouri,Grundy,29079,Grundy,9744,40.093264,-93.59577
+Missouri,Harrison,29081,Harrison,8281,40.315594,-94.001268
+Missouri,Henry,29083,Henry,22671,38.394287,-93.73769
+Missouri,Hickory,29085,Hickory,9044,37.91105,-93.329051
+Missouri,Holt,29087,Holt,4200,40.084331,-95.185877
+Missouri,Howard,29089,Howard,10180,39.140559,-92.70446
+Missouri,Howell,29091,Howell,40798,36.792561,-91.873718
+Missouri,Iron,29093,Iron,9318,37.578019,-90.713802
+Missouri,Jackson,29095,Kansas City,732994,39.00998,-94.444287
+Missouri,Jasper,29097,Jasper,127428,37.129578,-94.444125
+Missouri,Jefferson,29099,Jefferson,233132,38.340859,-90.475056
+Missouri,Johnson,29101,Johnson,56670,38.758577,-93.770288
+Missouri,Knox,29103,Knox,3728,40.155205,-92.154081
+Missouri,Laclede,29105,Laclede,36943,37.669688,-92.653795
+Missouri,Lafayette,29107,Lafayette,33531,39.055172,-93.842193
+Missouri,Lawrence,29109,Lawrence,39401,37.034976,-93.799734
+Missouri,Lewis,29111,Lewis,9879,40.08916,-91.641748
+Missouri,Lincoln,29113,Lincoln,66676,38.996776,-90.929751
+Missouri,Linn,29115,Linn,11815,39.797177,-93.066695
+Missouri,Livingston,29117,Livingston,14708,39.79808,-93.553067
+Missouri,McDonald,29119,McDonald,23992,36.615343,-94.399016
+Missouri,Macon,29121,Macon,15190,39.796483,-92.50812
+Missouri,Madison,29123,Madison,12858,37.539522,-90.299752
+Missouri,Maries,29125,Maries,8397,38.170013,-91.878849
+Missouri,Marion,29127,Marion,28525,39.741435,-91.457393
+Missouri,Mercer,29129,Mercer,3404,40.415018,-93.579508
+Missouri,Miller,29131,Miller,25817,38.246362,-92.50897
+Missouri,Mississippi,29133,Mississippi,12003,36.856032,-89.368458
+Missouri,Moniteau,29135,Moniteau,15428,38.627456,-92.611037
+Missouri,Monroe,29137,Monroe,8959,39.524752,-91.966322
+Missouri,Montgomery,29139,Montgomery,11590,38.948967,-91.467436
+Missouri,Morgan,29141,Morgan,22418,38.383773,-92.85098
+Missouri,New Madrid,29143,New Madrid,15086,36.612845,-89.651942
+Missouri,Newton,29145,Newton,62263,36.921726,-94.414367
+Missouri,Nodaway,29147,Nodaway,20174,40.352259,-94.868321
+Missouri,Oregon,29149,Oregon,8709,36.614979,-91.47387
+Missouri,Osage,29151,Osage,13611,38.455126,-91.884527
+Missouri,Ozark,29153,Ozark,9172,36.623314,-92.421851
+Missouri,Pemiscot,29155,Pemiscot,14465,36.179974,-89.744692
+Missouri,Perry,29157,Perry,19093,37.713861,-89.85786
+Missouri,Pettis,29159,Pettis,44254,38.701441,-93.247496
+Missouri,Phelps,29161,Phelps,45247,37.943357,-91.747022
+Missouri,Pike,29163,Pike,17955,39.362999,-91.160041
+Missouri,Platte,29165,Kansas City,114400,39.260346,-94.683735
+Missouri,Polk,29167,Polk,33604,37.602027,-93.404435
+Missouri,Pulaski,29169,Pulaski,54442,37.822042,-92.175732
+Missouri,Putnam,29171,Putnam,4546,40.483035,-92.984514
+Missouri,Ralls,29173,Ralls,10444,39.579823,-91.469172
+Missouri,Randolph,29175,Randolph,24513,39.413737,-92.451801
+Missouri,Ray,29177,Ray,23398,39.336637,-94.062098
+Missouri,Reynolds,29179,Reynolds,5992,37.329,-90.970144
+Missouri,Ripley,29181,Ripley,10717,36.626945,-90.790679
+Missouri,St. Charles,29183,St. Charles,426499,38.778572,-90.671284
+Missouri,St. Clair,29185,St. Clair,9976,38.057169,-93.763876
+Missouri,Ste. Genevieve,29186,Ste. Genevieve,18689,37.94083,-90.165655
+Missouri,St. Francois,29187,St. Francois,67809,37.834497,-90.488054
+Missouri,St. Louis,29189,St. Louis,990911,38.644521,-90.389519
+Missouri,Saline,29195,Saline,23265,39.111399,-93.202654
+Missouri,Schuyler,29197,Schuyler,4140,40.461863,-92.520354
+Missouri,Scotland,29199,Scotland,4796,40.44806,-92.151796
+Missouri,Scott,29201,Scott,37975,37.015235,-89.577539
+Missouri,Shannon,29203,Shannon,7285,37.068998,-91.432915
+Missouri,Shelby,29205,Shelby,5870,39.761716,-92.07725
+Missouri,Stoddard,29207,Stoddard,28284,36.847864,-89.970872
+Missouri,Stone,29209,Stone,32503,36.723445,-93.437769
+Missouri,Sullivan,29211,Sullivan,5738,40.21493,-93.101593
+Missouri,Taney,29213,Taney,57001,36.657085,-93.195143
+Missouri,Texas,29215,Texas,25994,37.330114,-91.966146
+Missouri,Vernon,29217,Vernon,19946,37.836794,-94.33739
+Missouri,Warren,29219,Warren,39016,38.790363,-91.098557
+Missouri,Washington,29221,Washington,23810,37.953782,-90.785794
+Missouri,Wayne,29223,Wayne,10782,37.109113,-90.523545
+Missouri,Webster,29225,Webster,43054,37.26294,-92.906843
+Missouri,Worth,29227,Worth,1914,40.481643,-94.437082
+Missouri,Wright,29229,Wright,19671,37.193283,-92.433272
+Missouri,St. Louis city,29510,St. Louis city,278144,38.620558,-90.253332
+Montana,Beaverhead,30001,Beaverhead,10043,45.225028,-112.693549
+Montana,Big Horn,30003,Big Horn,12752,45.568552,-107.499673
+Montana,Blaine,30005,Blaine,6860,48.432419,-108.871588
+Montana,Broadwater,30007,Broadwater,8493,46.281619,-111.543362
+Montana,Carbon,30009,Carbon,11466,45.322269,-109.084845
+Montana,Carter,30011,Carter,1383,45.687353,-104.525341
+Montana,Cascade,30013,Cascade,85029,47.491558,-111.306586
+Montana,Chouteau,30015,Chouteau,5865,47.962552,-110.386252
+Montana,Custer,30017,Custer,12034,46.401678,-105.814642
+Montana,Daniels,30019,Daniels,1612,48.783637,-105.431739
+Montana,Dawson,30021,Dawson,8692,47.137216,-104.748806
+Montana,Deer Lodge,30023,Deer Lodge,9709,46.135851,-112.955566
+Montana,Fallon,30025,Fallon,2959,46.360506,-104.316077
+Montana,Fergus,30027,Fergus,11825,47.092022,-109.4146
+Montana,Flathead,30029,Flathead,115429,48.24738,-114.28093
+Montana,Gallatin,30031,Gallatin,128740,45.682956,-111.128767
+Montana,Garfield,30033,Garfield,1148,47.309975,-106.946674
+Montana,Glacier,30035,Glacier,13463,48.601084,-112.803122
+Montana,Golden Valley,30037,Golden Valley,844,46.297881,-109.120778
+Montana,Granite,30039,Granite,3658,46.445392,-113.319927
+Montana,Hill,30041,Hill,16167,48.511678,-109.767061
+Montana,Jefferson,30043,Jefferson,13329,46.268426,-112.045462
+Montana,Judith Basin,30045,Judith Basin,2162,47.094038,-110.171269
+Montana,Lake,30047,Lake,33392,47.608393,-114.123168
+Montana,Lewis and Clark,30049,Lewis and Clark,75331,46.646621,-112.019644
+Montana,Liberty,30051,Liberty,1957,48.538044,-110.985198
+Montana,Lincoln,30053,Lincoln,22328,48.553306,-115.42649
+Montana,McCone,30055,McCone,1720,47.569721,-105.638886
+Montana,Madison,30057,Madison,10026,45.419014,-111.922649
+Montana,Meagher,30059,Meagher,2137,46.529828,-110.881517
+Montana,Mineral,30061,Mineral,5185,47.182752,-114.894335
+Montana,Missoula,30063,Missoula,123513,46.875546,-114.021512
+Montana,Musselshell,30065,Musselshell,5582,46.420108,-108.483111
+Montana,Park,30067,Park,18214,45.604896,-110.596931
+Montana,Petroleum,30069,Petroleum,548,47.012154,-108.317862
+Montana,Phillips,30071,Phillips,4203,48.367246,-107.86655
+Montana,Pondera,30073,Pondera,6072,48.211424,-112.157767
+Montana,Powder River,30075,Powder River,1781,45.438494,-105.544609
+Montana,Powell,30077,Powell,7157,46.450646,-112.757979
+Montana,Prairie,30079,Prairie,1112,46.809714,-105.276222
+Montana,Ravalli,30081,Ravalli,48582,46.358548,-114.111357
+Montana,Richland,30083,Richland,11377,47.72072,-104.204227
+Montana,Roosevelt,30085,Roosevelt,10242,48.134392,-105.212553
+Montana,Rosebud,30087,Rosebud,8253,45.902894,-106.612238
+Montana,Sanders,30089,Sanders,14062,47.635009,-115.175789
+Montana,Sheridan,30091,Sheridan,3436,48.734101,-104.49367
+Montana,Silver Bow,30093,Silver Bow,36118,45.98746,-112.525517
+Montana,Stillwater,30095,Stillwater,9445,45.615383,-109.238178
+Montana,Sweet Grass,30097,Sweet Grass,3762,45.829391,-109.91651
+Montana,Teton,30099,Teton,6496,47.762524,-112.039341
+Montana,Toole,30101,Toole,5211,48.578065,-111.850473
+Montana,Treasure,30103,Treasure,728,46.247085,-107.247111
+Montana,Valley,30105,Valley,7385,48.236249,-106.541586
+Montana,Wheatland,30107,Wheatland,2100,46.454552,-109.845461
+Montana,Wibaux,30109,Wibaux,885,46.969955,-104.191241
+Montana,Yellowstone,30111,Yellowstone,172692,45.789945,-108.546051
+Nebraska,Adams,31001,Adams,31071,40.585501,-98.41518
+Nebraska,Antelope,31003,Antelope,6352,42.147054,-98.057377
+Nebraska,Arthur,31005,Arthur,396,41.569368,-101.678874
+Nebraska,Banner,31007,Banner,686,41.558824,-103.721644
+Nebraska,Blaine,31009,Blaine,458,41.906138,-100.013369
+Nebraska,Boone,31011,Boone,5355,41.677314,-98.014023
+Nebraska,Box Butte,31013,Box Butte,10494,42.136678,-102.905215
+Nebraska,Boyd,31015,Boyd,1674,42.893569,-98.74483
+Nebraska,Brown,31017,Brown,2826,42.543087,-99.849627
+Nebraska,Buffalo,31019,Buffalo,51172,40.737756,-99.072828
+Nebraska,Burt,31021,Burt,6678,41.845218,-96.347791
+Nebraska,Butler,31023,Butler,8507,41.247435,-97.141745
+Nebraska,Cass,31025,Cass,27657,40.949471,-96.063719
+Nebraska,Cedar,31027,Cedar,8373,42.576739,-97.250958
+Nebraska,Chase,31029,Chase,3718,40.501955,-101.625629
+Nebraska,Cherry,31031,Cherry,5561,42.788407,-100.749694
+Nebraska,Cheyenne,31033,Cheyenne,9528,41.164852,-102.982567
+Nebraska,Clay,31035,Clay,6170,40.547589,-98.027882
+Nebraska,Colfax,31037,Colfax,10934,41.515594,-97.076357
+Nebraska,Cuming,31039,Cuming,8823,41.896856,-96.758441
+Nebraska,Custer,31041,Custer,10500,41.400577,-99.673936
+Nebraska,Dakota,31043,Dakota,21687,42.446864,-96.438647
+Nebraska,Dawes,31045,Dawes,7858,42.786274,-103.066332
+Nebraska,Dawson,31047,Dawson,24452,40.827351,-99.856676
+Nebraska,Deuel,31049,Deuel,1862,41.090929,-102.33652
+Nebraska,Dixon,31051,Dixon,5602,42.436803,-96.826061
+Nebraska,Dodge,31053,Dodge,38057,41.471288,-96.528637
+Nebraska,Douglas,31055,Douglas,606460,41.26173,-96.069741
+Nebraska,Dundy,31057,Dundy,1568,40.089487,-101.59927
+Nebraska,Fillmore,31059,Fillmore,5458,40.541248,-97.580053
+Nebraska,Franklin,31061,Franklin,2795,40.185987,-98.95454
+Nebraska,Frontier,31063,Frontier,2655,40.609996,-100.398828
+Nebraska,Furnas,31065,Furnas,4524,40.250813,-99.934116
+Nebraska,Gage,31067,Gage,21711,40.280866,-96.713556
+Nebraska,Garden,31069,Garden,1804,41.429505,-102.323863
+Nebraska,Garfield,31071,Garfield,1710,41.803658,-99.104124
+Nebraska,Gosper,31073,Gosper,1803,40.59443,-99.826842
+Nebraska,Grant,31075,Grant,561,41.969597,-101.734576
+Nebraska,Greeley,31077,Greeley,2154,41.555312,-98.49942
+Nebraska,Hall,31079,Hall,63633,40.91634,-98.377793
+Nebraska,Hamilton,31081,Hamilton,9678,40.879505,-98.023002
+Nebraska,Harlan,31083,Harlan,3000,40.145347,-99.406335
+Nebraska,Hayes,31085,Hayes,821,40.500842,-101.049757
+Nebraska,Hitchcock,31087,Hitchcock,2467,40.21095,-101.004675
+Nebraska,Holt,31089,Holt,10067,42.460461,-98.743792
+Nebraska,Hooker,31091,Hooker,686,42.010663,-101.050551
+Nebraska,Howard,31093,Howard,6538,41.18917,-98.489627
+Nebraska,Jefferson,31095,Jefferson,7070,40.164225,-97.141688
+Nebraska,Johnson,31097,Johnson,5218,40.401098,-96.227732
+Nebraska,Kearney,31099,Kearney,6790,40.507252,-98.99218
+Nebraska,Keith,31101,Keith,8100,41.141819,-101.6998
+Nebraska,Keya Paha,31103,Keya Paha,792,42.868932,-99.717406
+Nebraska,Kimball,31105,Kimball,3391,41.231296,-103.66158
+Nebraska,Knox,31107,Knox,8335,42.62421,-97.782589
+Nebraska,Lancaster,31109,Lancaster,334049,40.799269,-96.671536
+Nebraska,Lincoln,31111,Lincoln,33303,41.119294,-100.789525
+Nebraska,Logan,31113,Logan,669,41.499176,-100.507661
+Nebraska,Loup,31115,Loup,570,41.832646,-99.416371
+Nebraska,McPherson,31117,McPherson,369,41.560427,-101.004858
+Nebraska,Madison,31119,Madison,36106,42.00636,-97.461443
+Nebraska,Merrick,31121,Merrick,7905,41.130786,-98.037243
+Nebraska,Morrill,31123,Morrill,4404,41.708586,-103.162925
+Nebraska,Nance,31125,Nance,3290,41.404591,-97.896242
+Nebraska,Nemaha,31127,Nemaha,7102,40.401975,-95.839188
+Nebraska,Nuckolls,31129,Nuckolls,4100,40.114628,-98.0618
+Nebraska,Otoe,31131,Otoe,16531,40.670824,-96.03688
+Nebraska,Pawnee,31133,Pawnee,2510,40.133204,-96.177346
+Nebraska,Perkins,31135,Perkins,2849,40.844891,-101.675458
+Nebraska,Phelps,31137,Phelps,8994,40.466361,-99.40454
+Nebraska,Pierce,31139,Pierce,7378,42.259529,-97.591612
+Nebraska,Platte,31141,Platte,35649,41.46697,-97.385528
+Nebraska,Polk,31143,Polk,5270,41.173605,-97.55672
+Nebraska,Red Willow,31145,Red Willow,10307,40.206742,-100.592097
+Nebraska,Richardson,31147,Richardson,7530,40.099879,-95.669705
+Nebraska,Rock,31149,Rock,1259,42.536738,-99.499863
+Nebraska,Saline,31151,Saline,14996,40.579217,-97.016896
+Nebraska,Sarpy,31153,Sarpy,208303,41.152889,-96.0437
+Nebraska,Saunders,31155,Saunders,23702,41.195383,-96.560061
+Nebraska,Scotts Bluff,31157,Scotts Bluff,35586,41.865094,-103.680393
+Nebraska,Seward,31159,Seward,18032,40.875087,-97.102308
+Nebraska,Sheridan,31161,Sheridan,4809,42.704794,-102.404074
+Nebraska,Sherman,31163,Sherman,2924,41.228647,-98.968633
+Nebraska,Sioux,31165,Sioux,1188,42.408762,-103.833171
+Nebraska,Stanton,31167,Stanton,5744,41.985101,-97.255038
+Nebraska,Thayer,31169,Thayer,4842,40.178256,-97.628078
+Nebraska,Thomas,31171,Thomas,639,41.967138,-100.565595
+Nebraska,Thurston,31173,Thurston,6752,42.161934,-96.522459
+Nebraska,Valley,31175,Valley,4094,41.573672,-98.948914
+Nebraska,Washington,31177,Washington,21302,41.504682,-96.156611
+Nebraska,Wayne,31179,Wayne,10020,42.223628,-97.056303
+Nebraska,Webster,31181,Webster,3336,40.195862,-98.486606
+Nebraska,Wheeler,31183,Wheeler,789,41.885209,-98.545473
+Nebraska,York,31185,York,14564,40.863485,-97.605023
+Nevada,Churchill,32001,Churchill,25851,39.474469,-118.796052
+Nevada,Clark,32003,Clark,2407226,36.141141,-115.152976
+Nevada,Douglas,32005,Douglas,50111,38.957468,-119.756218
+Nevada,Elko,32007,Elko,54815,40.856303,-115.534273
+Nevada,Esmeralda,32009,Esmeralda,729,37.704407,-117.670635
+Nevada,Eureka,32011,Eureka,1867,39.946993,-116.209128
+Nevada,Humboldt,32013,Humboldt,17267,41.017558,-117.744296
+Nevada,Lander,32015,Lander,5872,40.49846,-116.949528
+Nevada,Lincoln,32017,Lincoln,4320,37.710093,-114.626444
+Nevada,Lyon,32019,Lyon,65088,39.355756,-119.327152
+Nevada,Mineral,32021,Mineral,4407,38.601613,-118.643399
+Nevada,Nye,32023,Nye,57336,36.414296,-116.125667
+Nevada,Pershing,32027,Pershing,6421,40.334654,-118.294224
+Nevada,Storey,32029,Storey,4260,39.389828,-119.622432
+Nevada,Washoe,32031,Washoe,509386,39.534488,-119.793527
+Nevada,White Pine,32033,White Pine,8661,39.278317,-114.875458
+Nevada,Carson City,32510,Carson City,58571,39.166096,-119.75408
+New Hampshire,Belknap,33001,Belknap,65147,43.518179,-71.439516
+New Hampshire,Carroll,33003,Carroll,52784,43.810093,-71.170079
+New Hampshire,Cheshire,33005,Cheshire,78269,42.897949,-72.260597
+New Hampshire,Coos,33007,Coos,31343,44.544534,-71.3636
+New Hampshire,Grafton,33009,Grafton,93225,43.83744,-71.957176
+New Hampshire,Hillsborough,33011,Hillsborough,433415,42.879412,-71.531546
+New Hampshire,Merrimack,33013,Merrimack,158078,43.244048,-71.586768
+New Hampshire,Rockingham,33015,Rockingham,324077,42.937487,-71.105861
+New Hampshire,Strafford,33017,Strafford,135043,43.246137,-70.954351
+New Hampshire,Sullivan,33019,Sullivan,43961,43.370229,-72.256473
+New Jersey,Atlantic,34001,Atlantic,278657,39.428157,-74.584723
+New Jersey,Bergen,34003,Bergen,977026,40.916918,-74.056816
+New Jersey,Burlington,34005,Burlington,481439,39.983738,-74.836627
+New Jersey,Camden,34007,Camden,535799,39.863128,-75.026364
+New Jersey,Cape May,34009,Cape May,93390,39.096879,-74.806953
+New Jersey,Cumberland,34011,Cumberland,157148,39.431713,-75.0896
+New Jersey,Essex,34013,Essex,896379,40.767919,-74.216055
+New Jersey,Gloucester,34015,Gloucester,312638,39.748752,-75.130305
+New Jersey,Hudson,34017,Hudson,735033,40.741644,-74.061448
+New Jersey,Hunterdon,34019,Hunterdon,131781,40.572604,-74.895969
+New Jersey,Mercer,34021,Mercer,399289,40.255387,-74.69945
+New Jersey,Middlesex,34023,Middlesex,883335,40.484409,-74.388583
+New Jersey,Monmouth,34025,Monmouth,651035,40.29118,-74.14859
+New Jersey,Morris,34027,Morris,524251,40.859148,-74.50031
+New Jersey,Ocean,34029,Ocean,673746,39.978586,-74.215904
+New Jersey,Passaic,34031,Passaic,531624,40.923998,-74.189868
+New Jersey,Salem,34033,Salem,66280,39.627242,-75.378171
+New Jersey,Somerset,34035,Somerset,356486,40.559937,-74.578391
+New Jersey,Sussex,34037,Sussex,148063,41.090477,-74.655456
+New Jersey,Union,34039,Union,601863,40.659355,-74.293688
+New Jersey,Warren,34041,Warren,112953,40.794655,-75.014893
+New Mexico,Bernalillo,35001,Bernalillo,667601,35.109462,-106.617779
+New Mexico,Catron,35003,Catron,3827,33.958709,-108.531494
+New Mexico,Chaves,35005,Chaves,63364,33.365668,-104.514733
+New Mexico,Cibola,35006,Cibola,26807,35.107009,-107.818849
+New Mexico,Colfax,35007,Colfax,12184,36.698075,-104.656615
+New Mexico,Curry,35009,Curry,46655,34.421082,-103.213229
+New Mexico,De Baca,35011,De Baca,1647,34.460693,-104.247994
+New Mexico,Doña Ana,35013,Doña Ana,229091,32.24837,-106.728836
+New Mexico,Eddy,35015,Eddy,62509,32.538156,-104.288595
+New Mexico,Grant,35017,Grant,27252,32.781053,-108.24321
+New Mexico,Guadalupe,35019,Guadalupe,4343,34.932588,-104.764455
+New Mexico,Harding,35021,Harding,617,35.853043,-103.978557
+New Mexico,Hidalgo,35023,Hidalgo,3929,32.286524,-108.771223
+New Mexico,Lea,35025,Lea,74749,32.75172,-103.190527
+New Mexico,Lincoln,35027,Lincoln,19844,33.419573,-105.631108
+New Mexico,Los Alamos,35028,Los Alamos,19407,35.869176,-106.272314
+New Mexico,Luna,35029,Luna,25407,32.223031,-107.741875
+New Mexico,McKinley,35031,McKinley,68119,35.513228,-108.634281
+New Mexico,Mora,35033,Mora,4051,36.00418,-105.23707
+New Mexico,Otero,35035,Otero,70368,32.778517,-106.000317
+New Mexico,Quay,35037,Quay,8454,35.178327,-103.662364
+New Mexico,Rio Arriba,35039,Rio Arriba,39832,36.203984,-106.205155
+New Mexico,Roosevelt,35041,Roosevelt,18615,34.168551,-103.347539
+New Mexico,Sandoval,35043,Sandoval,159565,35.319674,-106.649224
+New Mexico,San Juan,35045,San Juan,120340,36.723982,-108.220154
+New Mexico,San Miguel,35047,San Miguel,26260,35.576344,-105.307874
+New Mexico,Santa Fe,35049,Santa Fe,156907,35.632632,-106.004765
+New Mexico,Sierra,35051,Sierra,11395,33.106952,-107.281723
+New Mexico,Socorro,35053,Socorro,15838,34.154884,-106.960356
+New Mexico,Taos,35055,Taos,34564,36.435099,-105.60791
+New Mexico,Torrance,35057,Torrance,16100,34.870562,-106.1027
+New Mexico,Union,35059,Union,3844,36.468186,-103.265891
+New Mexico,Valencia,35061,Valencia,82013,34.755709,-106.722815
+New York,Albany,36001,Albany,321225,42.680589,-73.811637
+New York,Allegany,36003,Allegany,46800,42.228676,-78.020786
+New York,Bronx,36005,New York City,1406332,40.849395,-73.882271
+New York,Broome,36007,Broome,195736,42.120758,-75.936264
+New York,Cattaraugus,36009,Cattaraugus,75390,42.223696,-78.608393
+New York,Cayuga,36011,Cayuga,74365,42.938915,-76.560652
+New York,Chautauqua,36013,Chautauqua,124126,42.245031,-79.314802
+New York,Chemung,36015,Chemung,80415,42.120553,-76.813813
+New York,Chenango,36017,Chenango,45715,42.480979,-75.568857
+New York,Clinton,36019,Clinton,78138,44.72994,-73.542837
+New York,Columbia,36021,Columbia,60168,42.274439,-73.680411
+New York,Cortland,36023,Cortland,45850,42.595471,-76.146202
+New York,Delaware,36025,Delaware,44305,42.248721,-74.996335
+New York,Dutchess,36027,Dutchess,300708,41.678068,-73.84154
+New York,Erie,36029,Erie,946741,42.891147,-78.792727
+New York,Essex,36031,Essex,36438,44.168428,-73.676357
+New York,Franklin,36033,Franklin,46500,44.717734,-74.351416
+New York,Fulton,36035,Fulton,52216,43.058597,-74.329857
+New York,Genesee,36037,Genesee,58416,42.998899,-78.171041
+New York,Greene,36039,Greene,47238,42.298257,-73.978824
+New York,Hamilton,36041,Hamilton,5006,43.612735,-74.385492
+New York,Herkimer,36043,Herkimer,59219,43.071299,-74.994925
+New York,Jefferson,36045,Jefferson,111540,44.019862,-75.89504
+New York,Kings,36047,New York City,2653963,40.651666,-73.954985
+New York,Lewis,36049,Lewis,26479,43.788692,-75.449227
+New York,Livingston,36051,Livingston,61438,42.769037,-77.762787
+New York,Madison,36053,Madison,67120,42.98686,-75.719961
+New York,Monroe,36055,Monroe,750506,43.160725,-77.618985
+New York,Montgomery,36057,Montgomery,50046,42.93271,-74.344144
+New York,Nassau,36059,Nassau,1398939,40.716432,-73.603664
+New York,New York,36061,New York City,1664862,40.776422,-73.967437
+New York,Niagara,36063,Niagara,208912,43.134406,-78.851139
+New York,Oneida,36065,Oneida,226392,43.146277,-75.355941
+New York,Onondaga,36067,Onondaga,466584,43.067977,-76.167376
+New York,Ontario,36069,Ontario,113130,42.902312,-77.266946
+New York,Orange,36071,Orange,417669,41.41957,-74.239375
+New York,Orleans,36073,Orleans,39825,43.249285,-78.224364
+New York,Oswego,36075,Oswego,118569,43.392222,-76.31179
+New York,Otsego,36077,Otsego,60589,42.564145,-75.060236
+New York,Putnam,36079,Putnam,99028,41.410932,-73.718558
+New York,Queens,36081,New York City,2358182,40.721204,-73.834008
+New York,Rensselaer,36083,Rensselaer,160510,42.699563,-73.631993
+New York,Richmond,36085,New York City,501290,40.589259,-74.136701
+New York,Rockland,36087,Rockland,357397,41.127445,-74.02214
+New York,St. Lawrence,36089,St. Lawrence,105488,44.652827,-75.147873
+New York,Saratoga,36091,Saratoga,241343,43.007918,-73.784353
+New York,Schenectady,36093,Schenectady,162581,42.809147,-73.945253
+New York,Schoharie,36095,Schoharie,30176,42.64398,-74.435708
+New York,Schuyler,36097,Schuyler,16924,42.389251,-76.869139
+New York,Seneca,36099,Seneca,32883,42.82851,-76.827711
+New York,Steuben,36101,Steuben,91855,42.264824,-77.31968
+New York,Suffolk,36103,Suffolk,1546090,40.823365,-73.103278
+New York,Sullivan,36105,Sullivan,80586,41.698542,-74.698587
+New York,Tioga,36107,Tioga,47453,42.121424,-76.298893
+New York,Tompkins,36109,Tompkins,104047,42.459082,-76.478989
+New York,Ulster,36111,Ulster,183330,41.841749,-74.098362
+New York,Warren,36113,Warren,65020,43.392942,-73.711242
+New York,Washington,36115,Washington,59353,43.289043,-73.460751
+New York,Wayne,36117,Wayne,91250,43.143635,-77.130245
+New York,Westchester,36119,Westchester,1015743,41.038581,-73.80547
+New York,Wyoming,36121,Wyoming,39741,42.722711,-78.209554
+New York,Yates,36123,Yates,24547,42.634707,-77.078135
+North Carolina,Alamance,37001,Alamance,186177,36.071544,-79.413154
+North Carolina,Alexander,37003,Alexander,36958,35.889332,-81.193451
+North Carolina,Alleghany,37005,Alleghany,11479,36.497597,-81.10603
+North Carolina,Anson,37007,Anson,21758,34.974145,-80.110797
+North Carolina,Ashe,37009,Ashe,27514,36.41363,-81.487979
+North Carolina,Avery,37011,Avery,18110,36.07601,-81.939525
+North Carolina,Beaufort,37013,Beaufort,44670,35.521622,-76.961773
+North Carolina,Bertie,37015,Bertie,17086,36.081687,-76.962721
+North Carolina,Bladen,37017,Bladen,30007,34.60917,-78.643311
+North Carolina,Brunswick,37019,Brunswick,174702,34.041766,-78.216619
+North Carolina,Buncombe,37021,Buncombe,277417,35.585308,-82.551811
+North Carolina,Burke,37023,Burke,88655,35.73127,-81.641243
+North Carolina,Cabarrus,37025,Cabarrus,249725,35.395655,-80.621106
+North Carolina,Caldwell,37027,Caldwell,81105,35.873003,-81.502542
+North Carolina,Camden,37029,Camden,11315,36.369324,-76.197747
+North Carolina,Carteret,37031,Carteret,70469,34.744126,-76.818665
+North Carolina,Caswell,37033,Caswell,22563,36.399939,-79.361345
+North Carolina,Catawba,37035,Catawba,170172,35.695474,-81.245331
+North Carolina,Chatham,37037,Chatham,85111,35.756012,-79.208387
+North Carolina,Cherokee,37039,Cherokee,30830,35.101433,-84.022596
+North Carolina,Chowan,37041,Chowan,14082,36.117035,-76.626616
+North Carolina,Clay,37043,Clay,12239,35.036306,-83.805739
+North Carolina,Cleveland,37045,Cleveland,103325,35.291366,-81.515786
+North Carolina,Columbus,37047,Columbus,50487,34.280555,-78.706901
+North Carolina,Craven,37049,Craven,105025,35.069158,-77.04141
+North Carolina,Cumberland,37051,Cumberland,338473,35.054571,-78.937283
+North Carolina,Currituck,37053,Currituck,33158,36.403222,-76.016801
+North Carolina,Dare,37055,Dare,38245,35.920369,-75.676005
+North Carolina,Davidson,37057,Davidson,180182,35.857903,-80.200515
+North Carolina,Davie,37059,Davie,45855,35.931411,-80.52037
+North Carolina,Duplin,37061,Duplin,51571,34.92845,-77.940295
+North Carolina,Durham,37063,Durham,347240,35.986154,-78.901717
+North Carolina,Edgecombe,37065,Edgecombe,49121,35.902358,-77.656133
+North Carolina,Forsyth,37067,Forsyth,401718,36.104617,-80.258522
+North Carolina,Franklin,37069,Franklin,82037,36.044193,-78.354026
+North Carolina,Gaston,37071,Gaston,246558,35.273689,-81.150823
+North Carolina,Gates,37073,Gates,10234,36.464578,-76.706981
+North Carolina,Graham,37075,Graham,8190,35.332126,-83.787137
+North Carolina,Granville,37077,Granville,61421,36.216579,-78.649713
+North Carolina,Greene,37079,Greene,20700,35.466704,-77.665166
+North Carolina,Guilford,37081,Guilford,562234,36.066734,-79.847354
+North Carolina,Halifax,37083,Halifax,46534,36.36143,-77.67408
+North Carolina,Harnett,37085,Harnett,150137,35.354081,-78.867419
+North Carolina,Haywood,37087,Haywood,63369,35.518934,-82.943122
+North Carolina,Henderson,37089,Henderson,122375,35.341636,-82.471646
+North Carolina,Hertford,37091,Hertford,19015,36.352235,-77.011325
+North Carolina,Hoke,37093,Hoke,56939,34.992582,-79.170107
+North Carolina,Hyde,37095,Hyde,4554,35.430458,-76.205134
+North Carolina,Iredell,37097,Iredell,211798,35.694772,-80.866837
+North Carolina,Jackson,37099,Jackson,45039,35.332904,-83.199035
+North Carolina,Johnston,37101,Johnston,256448,35.570579,-78.419098
+North Carolina,Jones,37103,Jones,9575,35.030718,-77.354076
+North Carolina,Lee,37105,Lee,70258,35.453843,-79.173582
+North Carolina,Lenoir,37107,Lenoir,55837,35.260621,-77.633969
+North Carolina,Lincoln,37109,Lincoln,98654,35.485544,-81.162521
+North Carolina,McDowell,37111,McDowell,45198,35.667381,-82.019915
+North Carolina,Macon,37113,Macon,39232,35.156852,-83.377321
+North Carolina,Madison,37115,Madison,22553,35.839031,-82.636142
+North Carolina,Martin,37117,Martin,21601,35.830325,-77.097262
+North Carolina,Mecklenburg,37119,Mecklenburg,1233383,35.225341,-80.819873
+North Carolina,Mitchell,37121,Mitchell,15062,35.960065,-82.113979
+North Carolina,Montgomery,37123,Montgomery,26403,35.340612,-79.892912
+North Carolina,Moore,37125,Moore,110619,35.23777,-79.439212
+North Carolina,Nash,37127,Nash,99365,35.945971,-77.925858
+North Carolina,New Hanover,37129,New Hanover,245959,34.210212,-77.878389
+North Carolina,Northampton,37131,Northampton,16491,36.44074,-77.450044
+North Carolina,Onslow,37133,Onslow,217175,34.734255,-77.405266
+North Carolina,Orange,37135,Orange,152498,35.980115,-79.082329
+North Carolina,Pamlico,37137,Pamlico,12758,35.102112,-76.782234
+North Carolina,Pasquotank,37139,Pasquotank,42201,36.294076,-76.247331
+North Carolina,Pender,37141,Pender,72111,34.453784,-77.806662
+North Carolina,Perquimans,37143,Perquimans,13490,36.180608,-76.422879
+North Carolina,Person,37145,Person,40636,36.37201,-78.97044
+North Carolina,Pitt,37147,Pitt,182936,35.576487,-77.383372
+North Carolina,Polk,37149,Polk,20533,35.258428,-82.17688
+North Carolina,Randolph,37151,Randolph,149516,35.766153,-79.829145
+North Carolina,Richmond,37153,Richmond,42041,34.942668,-79.735374
+North Carolina,Robeson,37155,Robeson,119941,34.677173,-79.091794
+North Carolina,Rockingham,37157,Rockingham,94195,36.40032,-79.773426
+North Carolina,Rowan,37159,Rowan,155096,35.620923,-80.522841
+North Carolina,Rutherford,37161,Rutherford,65745,35.350767,-81.897864
+North Carolina,Sampson,37163,Sampson,61504,35.036714,-78.397561
+North Carolina,Scotland,37165,Scotland,33322,34.785743,-79.473966
+North Carolina,Stanly,37167,Stanly,68830,35.320568,-80.251909
+North Carolina,Stokes,37169,Stokes,46126,36.349476,-80.275236
+North Carolina,Surry,37171,Surry,72287,36.431129,-80.657197
+North Carolina,Swain,37173,Swain,14024,35.437811,-83.411997
+North Carolina,Transylvania,37175,Transylvania,34211,35.210116,-82.743077
+North Carolina,Tyrrell,37177,Tyrrell,3537,35.895302,-76.242529
+North Carolina,Union,37179,Union,267674,35.01249,-80.631967
+North Carolina,Vance,37181,Vance,42638,36.332774,-78.402975
+North Carolina,Wake,37183,Wake,1257235,35.795346,-78.679962
+North Carolina,Warren,37185,Warren,18898,36.4113,-78.134476
+North Carolina,Washington,37187,Washington,10638,35.863224,-76.651708
+North Carolina,Watauga,37189,Watauga,54786,36.218213,-81.686035
+North Carolina,Wayne,37191,Wayne,122278,35.372889,-77.986675
+North Carolina,Wilkes,37193,Wilkes,66233,36.191877,-81.133714
+North Carolina,Wilson,37195,Wilson,81150,35.727699,-77.93379
+North Carolina,Yadkin,37197,Yadkin,38325,36.164018,-80.673979
+North Carolina,Yancey,37199,Yancey,19084,35.910934,-82.294631
+North Dakota,Adams,38001,Adams,2275,46.035876,-102.621818
+North Dakota,Barnes,38003,Barnes,10573,46.926891,-98.030382
+North Dakota,Benson,38005,Benson,5759,48.022233,-99.148961
+North Dakota,Billings,38007,Billings,1071,47.00341,-103.306329
+North Dakota,Bottineau,38009,Bottineau,6284,48.818996,-100.635057
+North Dakota,Bowman,38011,Bowman,2762,46.17101,-103.389737
+North Dakota,Burke,38013,Burke,2132,48.760535,-102.539257
+North Dakota,Burleigh,38015,Burleigh,103251,46.823125,-100.761269
+North Dakota,Cass,38017,Cass,201794,46.853248,-96.866085
+North Dakota,Cavalier,38019,Cavalier,3497,48.756287,-98.408736
+North Dakota,Dickey,38021,Dickey,4895,46.090319,-98.316828
+North Dakota,Divide,38023,Divide,2110,48.873168,-103.340573
+North Dakota,Dunn,38025,Dunn,4058,47.337232,-102.638185
+North Dakota,Eddy,38027,Eddy,2329,47.705809,-99.056923
+North Dakota,Emmons,38029,Emmons,3215,46.26697,-100.221494
+North Dakota,Foster,38031,Foster,3212,47.460553,-99.032312
+North Dakota,Golden Valley,38033,Golden Valley,1808,46.891037,-103.959283
+North Dakota,Grand Forks,38035,Grand Forks,74501,47.904107,-97.114067
+North Dakota,Grant,38037,Grant,2206,46.39358,-101.709905
+North Dakota,Griggs,38039,Griggs,2239,47.45152,-98.184378
+North Dakota,Hettinger,38041,Hettinger,2492,46.452752,-102.563748
+North Dakota,Kidder,38043,Kidder,2393,46.913782,-99.803211
+North Dakota,LaMoure,38045,LaMoure,4135,46.405038,-98.531088
+North Dakota,Logan,38047,Logan,1859,46.497157,-99.553732
+North Dakota,McHenry,38049,McHenry,5130,48.179669,-100.700743
+North Dakota,McIntosh,38051,McIntosh,2451,46.146072,-99.492968
+North Dakota,McKenzie,38053,McKenzie,15192,47.815379,-103.249949
+North Dakota,McLean,38055,McLean,9740,47.524037,-101.227016
+North Dakota,Mercer,38057,Mercer,8441,47.300979,-101.712049
+North Dakota,Morton,38059,Morton,34601,46.82084,-100.987436
+North Dakota,Mountrail,38061,Mountrail,9395,48.134813,-102.385064
+North Dakota,Nelson,38063,Nelson,2963,47.914125,-98.211495
+North Dakota,Oliver,38065,Oliver,1898,47.120347,-101.30705
+North Dakota,Pembina,38067,Pembina,6568,48.786353,-97.583136
+North Dakota,Pierce,38069,Pierce,3838,48.327982,-99.985438
+North Dakota,Ramsey,38071,Ramsey,11530,48.129972,-98.834617
+North Dakota,Ransom,38073,Ransom,5617,46.473332,-97.654107
+North Dakota,Renville,38075,Renville,2331,48.71223,-101.513019
+North Dakota,Richland,38077,Richland,16731,46.265439,-96.76508
+North Dakota,Rolette,38079,Rolette,11688,48.837585,-99.815657
+North Dakota,Sargent,38081,Sargent,3711,46.166223,-97.587859
+North Dakota,Sheridan,38083,Sheridan,1296,47.581765,-100.333635
+North Dakota,Sioux,38085,Sioux,3667,46.166774,-100.727458
+North Dakota,Slope,38087,Slope,628,46.418394,-103.416249
+North Dakota,Stark,38089,Stark,34013,46.883324,-102.784958
+North Dakota,Steele,38091,Steele,1797,47.459852,-97.75048
+North Dakota,Stutsman,38093,Stutsman,21414,46.917429,-98.73948
+North Dakota,Towner,38095,Towner,2040,48.575593,-99.232995
+North Dakota,Traill,38097,Traill,7920,47.489414,-97.221419
+North Dakota,Walsh,38099,Walsh,10179,48.392384,-97.55615
+North Dakota,Ward,38101,Ward,68233,48.251003,-101.324255
+North Dakota,Wells,38103,Wells,3729,47.673531,-99.776162
+North Dakota,Williams,38105,Williams,41767,48.198161,-103.581969
+Ohio,Adams,39001,Adams,27865,38.851155,-83.519185
+Ohio,Allen,39003,Allen,100881,40.757218,-84.123687
+Ohio,Ashland,39005,Ashland,52523,40.854406,-82.284305
+Ohio,Ashtabula,39007,Ashtabula,96713,41.792138,-80.769023
+Ohio,Athens,39009,Athens,63197,39.342729,-82.09958
+Ohio,Auglaize,39011,Auglaize,45909,40.543994,-84.27252
+Ohio,Belmont,39013,Belmont,64434,40.042452,-80.892944
+Ohio,Brown,39015,Brown,44397,38.952078,-83.892764
+Ohio,Butler,39017,Butler,400128,39.41063,-84.498421
+Ohio,Carroll,39019,Carroll,26475,40.608768,-81.114233
+Ohio,Champaign,39021,Champaign,38820,40.121157,-83.756495
+Ohio,Clark,39023,Clark,135340,39.927551,-83.83172
+Ohio,Clermont,39025,Clermont,216977,39.104936,-84.213831
+Ohio,Clinton,39027,Clinton,42301,39.411451,-83.84298
+Ohio,Columbiana,39029,Columbiana,99377,40.780285,-80.730613
+Ohio,Coshocton,39031,Coshocton,37188,40.291486,-81.863132
+Ohio,Crawford,39033,Crawford,41896,40.796314,-82.873456
+Ohio,Cuyahoga,39035,Cuyahoga,1232925,41.448408,-81.677451
+Ohio,Darke,39037,Darke,51520,40.116114,-84.606299
+Ohio,Defiance,39039,Defiance,38292,41.29476,-84.448702
+Ohio,Delaware,39041,Delaware,242032,40.213434,-83.012316
+Ohio,Erie,39043,Erie,73296,41.40534,-82.62729
+Ohio,Fairfield,39045,Fairfield,169752,39.799356,-82.672891
+Ohio,Fayette,39047,Fayette,28552,39.548507,-83.443856
+Ohio,Franklin,39049,Franklin,1361536,40.001224,-82.992171
+Ohio,Fulton,39051,Fulton,41853,41.57813,-84.095238
+Ohio,Gallia,39053,Gallia,29072,38.83179,-82.275222
+Ohio,Geauga,39055,Geauga,95676,41.487507,-81.223418
+Ohio,Greene,39057,Greene,174322,39.725798,-83.997172
+Ohio,Guernsey,39059,Guernsey,38379,40.017747,-81.541964
+Ohio,Hamilton,39061,Hamilton,838418,39.181054,-84.509096
+Ohio,Hancock,39063,Hancock,75034,41.038819,-83.642078
+Ohio,Hardin,39065,Hardin,30072,40.687272,-83.673001
+Ohio,Harrison,39067,Harrison,14070,40.308308,-81.052878
+Ohio,Henry,39069,Henry,27598,41.360177,-84.078123
+Ohio,Highland,39071,Highland,43823,39.21912,-83.582063
+Ohio,Hocking,39073,Hocking,27512,39.524899,-82.449693
+Ohio,Holmes,39075,Holmes,44970,40.568212,-81.869548
+Ohio,Huron,39077,Huron,58250,41.176384,-82.613754
+Ohio,Jackson,39079,Jackson,32817,39.035842,-82.610925
+Ohio,Jefferson,39081,Jefferson,63597,40.365484,-80.692361
+Ohio,Knox,39083,Knox,64002,40.400283,-82.454323
+Ohio,Lake,39085,Lake,232217,41.685007,-81.319872
+Ohio,Lawrence,39087,Lawrence,55710,38.50139,-82.538753
+Ohio,Licking,39089,Licking,185564,40.051058,-82.52159
+Ohio,Logan,39091,Logan,46302,40.382633,-83.776776
+Ohio,Lorain,39093,Lorain,323219,41.391668,-82.110224
+Ohio,Lucas,39095,Lucas,423347,41.651951,-83.620346
+Ohio,Madison,39097,Madison,46985,39.923532,-83.378429
+Ohio,Mahoning,39099,Mahoning,224706,41.048246,-80.697024
+Ohio,Marion,39101,Marion,65115,40.582108,-83.127065
+Ohio,Medina,39103,Medina,185025,41.14417,-81.837739
+Ohio,Meigs,39105,Meigs,21587,39.061474,-82.011139
+Ohio,Mercer,39107,Mercer,42737,40.515597,-84.606448
+Ohio,Miami,39109,Miami,112634,40.039896,-84.229494
+Ohio,Monroe,39111,Monroe,12994,39.743928,-81.066658
+Ohio,Montgomery,39113,Montgomery,539598,39.744183,-84.206384
+Ohio,Morgan,39115,Morgan,13626,39.615975,-81.865949
+Ohio,Morrow,39117,Morrow,36305,40.51851,-82.793839
+Ohio,Muskingum,39119,Muskingum,87014,39.963489,-81.996844
+Ohio,Noble,39121,Noble,14276,39.77294,-81.487122
+Ohio,Ottawa,39123,Ottawa,39481,41.532537,-83.080376
+Ohio,Paulding,39125,Paulding,18727,41.132652,-84.588497
+Ohio,Perry,39127,Perry,35918,39.758487,-82.237977
+Ohio,Pickaway,39129,Pickaway,62978,39.671077,-82.992679
+Ohio,Pike,39131,Pike,27061,39.084195,-83.036586
+Ohio,Portage,39133,Portage,163404,41.18075,-81.276935
+Ohio,Preble,39135,Preble,40664,39.743238,-84.625367
+Ohio,Putnam,39137,Putnam,34380,41.008256,-84.115516
+Ohio,Richland,39139,Richland,124893,40.761551,-82.54039
+Ohio,Ross,39141,Ross,76429,39.341679,-83.023023
+Ohio,Sandusky,39143,Sandusky,58655,41.340365,-83.100451
+Ohio,Scioto,39145,Scioto,71365,38.780894,-82.944686
+Ohio,Seneca,39147,Seneca,54522,41.127755,-83.202108
+Ohio,Shelby,39149,Shelby,48065,40.319534,-84.194302
+Ohio,Stark,39151,Stark,373771,40.837592,-81.38898
+Ohio,Summit,39153,Summit,538376,41.11615,-81.511871
+Ohio,Trumbull,39155,Trumbull,198972,41.240483,-80.759943
+Ohio,Tuscarawas,39157,Tuscarawas,92373,40.481355,-81.467009
+Ohio,Union,39159,Union,73446,40.241874,-83.334873
+Ohio,Van Wert,39161,Van Wert,29013,40.856227,-84.565846
+Ohio,Vinton,39163,Vinton,12645,39.241186,-82.504249
+Ohio,Warren,39165,Warren,257181,39.423255,-84.24395
+Ohio,Washington,39167,Washington,58389,39.409803,-81.517688
+Ohio,Wayne,39169,Wayne,116758,40.836466,-81.864476
+Ohio,Williams,39171,Williams,36549,41.532546,-84.57175
+Ohio,Wood,39173,Wood,134176,41.453257,-83.602769
+Ohio,Wyandot,39175,Wyandot,21567,40.865997,-83.299297
+Oklahoma,Adair,40001,Adair,19828,35.887468,-94.635683
+Oklahoma,Alfalfa,40003,Alfalfa,5649,36.658546,-98.317631
+Oklahoma,Atoka,40005,Atoka,14609,34.329959,-96.097526
+Oklahoma,Beaver,40007,Beaver,4882,36.829383,-100.638158
+Oklahoma,Beckham,40009,Beckham,22159,35.361158,-99.511022
+Oklahoma,Blaine,40011,Blaine,8515,35.885203,-98.428177
+Oklahoma,Bryan,40013,Bryan,51367,33.980731,-96.386125
+Oklahoma,Caddo,40015,Caddo,26130,35.175959,-98.339383
+Oklahoma,Canadian,40017,Canadian,187189,35.493359,-97.766177
+Oklahoma,Carter,40019,Carter,48910,34.189514,-97.19745
+Oklahoma,Cherokee,40021,Cherokee,49196,35.902314,-94.995607
+Oklahoma,Choctaw,40023,Choctaw,14059,34.019064,-95.528308
+Oklahoma,Cimarron,40025,Cimarron,2059,36.734437,-102.496037
+Oklahoma,Cleveland,40027,Cleveland,303973,35.269308,-97.450434
+Oklahoma,Coal,40029,Coal,5436,34.548037,-96.278199
+Oklahoma,Comanche,40031,Comanche,122158,34.633044,-98.419449
+Oklahoma,Cotton,40033,Cotton,5432,34.31257,-98.331491
+Oklahoma,Craig,40035,Craig,14518,36.679216,-95.154588
+Oklahoma,Creek,40037,Creek,74967,35.9754,-96.226043
+Oklahoma,Custer,40039,Custer,28175,35.547694,-98.828737
+Oklahoma,Delaware,40041,Delaware,41910,36.468532,-94.793251
+Oklahoma,Dewey,40043,Dewey,4207,36.057055,-99.074156
+Oklahoma,Ellis,40045,Ellis,3613,36.262513,-99.786963
+Oklahoma,Garfield,40047,Garfield,61779,36.398481,-97.885455
+Oklahoma,Garvin,40049,Garvin,26377,34.737491,-97.28949
+Oklahoma,Grady,40051,Grady,59128,35.112409,-97.850428
+Oklahoma,Grant,40053,Grant,4067,36.761056,-97.779663
+Oklahoma,Greer,40055,Greer,5373,34.912036,-99.464241
+Oklahoma,Harmon,40057,Harmon,2327,34.694548,-99.897391
+Oklahoma,Harper,40059,Harper,3172,36.768589,-99.761804
+Oklahoma,Haskell,40061,Haskell,11787,35.239002,-95.124795
+Oklahoma,Hughes,40063,Hughes,13455,35.079245,-96.326231
+Oklahoma,Jackson,40065,Jackson,24764,34.657239,-99.331416
+Oklahoma,Jefferson,40067,Jefferson,5431,34.132097,-97.871654
+Oklahoma,Johnston,40069,Johnston,10448,34.262325,-96.650068
+Oklahoma,Kay,40071,Kay,43490,36.744254,-97.125201
+Oklahoma,Kingfisher,40073,Kingfisher,15795,35.913869,-97.91096
+Oklahoma,Kiowa,40075,Kiowa,8181,34.936853,-99.017988
+Oklahoma,Latimer,40077,Latimer,9645,34.88202,-95.255214
+Oklahoma,Le Flore,40079,Le Flore,50196,35.065249,-94.639064
+Oklahoma,Lincoln,40081,Lincoln,35278,35.656322,-96.882274
+Oklahoma,Logan,40083,Logan,55473,35.822271,-97.442909
+Oklahoma,Love,40085,Love,10780,33.922696,-97.170128
+Oklahoma,McClain,40087,McClain,49647,35.106328,-97.527577
+Oklahoma,McCurtain,40089,McCurtain,30744,33.999674,-94.814678
+Oklahoma,McIntosh,40091,McIntosh,19758,35.385902,-95.581367
+Oklahoma,Major,40093,Major,7536,36.298864,-98.432369
+Oklahoma,Marshall,40095,Marshall,16255,34.01809,-96.749333
+Oklahoma,Mayes,40097,Mayes,40416,36.292233,-95.243222
+Oklahoma,Murray,40099,Murray,13805,34.507083,-97.027691
+Oklahoma,Muskogee,40101,Muskogee,66708,35.71185,-95.366561
+Oklahoma,Noble,40103,Noble,10899,36.324096,-97.233088
+Oklahoma,Nowata,40105,Nowata,9522,36.774995,-95.635237
+Oklahoma,Okfuskee,40107,Okfuskee,11451,35.451094,-96.337952
+Oklahoma,Oklahoma,40109,Oklahoma,822125,35.52553,-97.512375
+Oklahoma,Okmulgee,40111,Okmulgee,37241,35.617922,-95.969216
+Oklahoma,Osage,40113,Osage,46794,36.415208,-96.228583
+Oklahoma,Ottawa,40115,Ottawa,30438,36.857439,-94.834841
+Oklahoma,Pawnee,40117,Pawnee,16029,36.270375,-96.539216
+Oklahoma,Payne,40119,Payne,83889,36.0913,-97.007049
+Oklahoma,Pittsburg,40121,Pittsburg,43320,34.956346,-95.721263
+Oklahoma,Pontotoc,40123,Pontotoc,38528,34.774213,-96.67319
+Oklahoma,Pottawatomie,40125,Pottawatomie,75102,35.321377,-96.952883
+Oklahoma,Pushmataha,40127,Pushmataha,10807,34.327826,-95.482036
+Oklahoma,Roger Mills,40129,Roger Mills,3259,35.628485,-99.659405
+Oklahoma,Rogers,40131,Rogers,102197,36.31533,-95.650597
+Oklahoma,Seminole,40133,Seminole,23441,35.186227,-96.631163
+Oklahoma,Sequoyah,40135,Sequoyah,40842,35.466206,-94.729702
+Oklahoma,Stephens,40137,Stephens,44310,34.518536,-97.946619
+Oklahoma,Texas,40139,Texas,20322,36.712185,-101.448408
+Oklahoma,Tillman,40141,Tillman,6780,34.382478,-98.971119
+Oklahoma,Tulsa,40143,Tulsa,698782,36.1027,-95.91151
+Oklahoma,Wagoner,40145,Wagoner,93263,36.015963,-95.627565
+Oklahoma,Washington,40147,Washington,54037,36.728457,-95.937432
+Oklahoma,Washita,40149,Washita,10884,35.314336,-99.05353
+Oklahoma,Woods,40151,Woods,8443,36.767497,-98.708062
+Oklahoma,Woodward,40153,Woodward,19827,36.423748,-99.383574
+Oregon,Baker,41001,Baker,16658,44.780021,-117.762087
+Oregon,Benton,41003,Benton,97728,44.573123,-123.275062
+Oregon,Clackamas,41005,Clackamas,426280,45.363411,-122.575016
+Oregon,Clatsop,41007,Clatsop,40926,46.098894,-123.841041
+Oregon,Columbia,41009,Columbia,54091,45.889969,-122.929381
+Oregon,Coos,41011,Coos,63992,43.305461,-124.232445
+Oregon,Crook,41013,Crook,27564,44.283564,-120.843605
+Oregon,Curry,41015,Curry,22621,42.251867,-124.327962
+Oregon,Deschutes,41017,Deschutes,213072,44.090954,-121.306213
+Oregon,Douglas,41019,Douglas,111951,43.239963,-123.388771
+Oregon,Gilliam,41021,Gilliam,1971,45.449592,-120.197022
+Oregon,Grant,41023,Grant,7075,44.451525,-119.003559
+Oregon,Harney,41025,Harney,7380,43.521602,-118.986891
+Oregon,Hood River,41027,Hood River,23720,45.658959,-121.565661
+Oregon,Jackson,41029,Jackson,221795,42.347769,-122.858631
+Oregon,Jefferson,41031,Jefferson,25740,44.591478,-121.190361
+Oregon,Josephine,41033,Josephine,87867,42.404433,-123.38517
+Oregon,Klamath,41035,Klamath,70274,42.285893,-121.726802
+Oregon,Lake,41037,Lake,8187,42.478434,-120.476422
+Oregon,Lane,41039,Lane,381584,44.039563,-123.119235
+Oregon,Lincoln,41041,Lincoln,50636,44.713731,-124.002001
+Oregon,Linn,41043,Linn,132843,44.556336,-122.959471
+Oregon,Malheur,41045,Malheur,32261,43.975358,-117.06114
+Oregon,Marion,41047,Marion,355777,44.960149,-122.955907
+Oregon,Morrow,41049,Morrow,12602,45.739056,-119.617276
+Oregon,Multnomah,41051,Multnomah,795391,45.517904,-122.591156
+Oregon,Polk,41053,Polk,90037,44.920857,-123.20811
+Oregon,Sherman,41055,Sherman,2051,45.518367,-120.72146
+Oregon,Tillamook,41057,Tillamook,27384,45.469525,-123.858484
+Oregon,Umatilla,41059,Umatilla,81119,45.801243,-118.967455
+Oregon,Union,41061,Union,25900,45.341591,-118.018208
+Oregon,Wallowa,41063,Wallowa,7595,45.443336,-117.305634
+Oregon,Wasco,41065,Wasco,26310,45.541482,-121.204066
+Oregon,Washington,41067,Washington,611708,45.486067,-122.87092
+Oregon,Wheeler,41069,Wheeler,1472,44.837096,-120.088844
+Oregon,Yamhill,41071,Yamhill,110024,45.239528,-123.136974
+Pennsylvania,Adams,42001,Adams,107594,39.851137,-77.157037
+Pennsylvania,Allegheny,42003,Allegheny,1225035,40.447811,-79.971635
+Pennsylvania,Armstrong,42005,Armstrong,63698,40.769635,-79.51099
+Pennsylvania,Beaver,42007,Beaver,166032,40.684267,-80.302021
+Pennsylvania,Bedford,42009,Bedford,47480,40.054295,-78.476925
+Pennsylvania,Berks,42011,Berks,440072,40.362681,-75.909878
+Pennsylvania,Blair,42013,Blair,119541,40.487156,-78.376585
+Pennsylvania,Bradford,42015,Bradford,59600,41.833895,-76.527899
+Pennsylvania,Bucks,42017,Bucks,647828,40.239408,-75.026366
+Pennsylvania,Butler,42019,Butler,200169,40.821598,-79.966512
+Pennsylvania,Cambria,42021,Cambria,128968,40.408084,-78.800185
+Pennsylvania,Cameron,42023,Cameron,4211,41.502354,-78.23879
+Pennsylvania,Carbon,42025,Carbon,65868,40.871955,-75.708895
+Pennsylvania,Centre,42027,Centre,157393,40.839811,-77.836167
+Pennsylvania,Chester,42029,Chester,557116,39.993381,-75.678116
+Pennsylvania,Clarion,42031,Clarion,36680,41.182373,-79.429465
+Pennsylvania,Clearfield,42033,Clearfield,78100,40.991528,-78.499291
+Pennsylvania,Clinton,42035,Clinton,37870,41.140123,-77.448809
+Pennsylvania,Columbia,42037,Columbia,66193,41.038653,-76.389553
+Pennsylvania,Crawford,42039,Crawford,81792,41.666386,-80.098406
+Pennsylvania,Cumberland,42041,Cumberland,277270,40.205907,-77.092609
+Pennsylvania,Dauphin,42043,Dauphin,293351,40.304616,-76.796486
+Pennsylvania,Delaware,42045,Delaware,580937,39.922639,-75.348866
+Pennsylvania,Elk,42047,Elk,29926,41.419129,-78.619743
+Pennsylvania,Erie,42049,Erie,265832,42.068563,-80.07268
+Pennsylvania,Fayette,42051,Fayette,123021,39.949204,-79.71596
+Pennsylvania,Forest,42053,Forest,6614,41.487078,-79.223165
+Pennsylvania,Franklin,42055,Franklin,160652,39.883461,-77.654852
+Pennsylvania,Fulton,42057,Fulton,14483,39.918305,-78.08615
+Pennsylvania,Greene,42059,Greene,33885,39.876907,-80.113513
+Pennsylvania,Huntingdon,42061,Huntingdon,43001,40.428603,-78.002926
+Pennsylvania,Indiana,42063,Indiana,82878,40.617473,-79.1305
+Pennsylvania,Jefferson,42065,Jefferson,43255,41.085869,-78.964273
+Pennsylvania,Juniata,42067,Juniata,23403,40.573028,-77.327685
+Pennsylvania,Lackawanna,42069,Lackawanna,216502,41.441461,-75.636396
+Pennsylvania,Lancaster,42071,Lancaster,563159,40.07391,-76.29248
+Pennsylvania,Lawrence,42073,Lawrence,83911,40.986789,-80.336455
+Pennsylvania,Lebanon,42075,Lebanon,146380,40.340342,-76.443132
+Pennsylvania,Lehigh,42077,Lehigh,384383,40.597849,-75.509406
+Pennsylvania,Luzerne,42079,Luzerne,332126,41.195284,-75.928422
+Pennsylvania,Lycoming,42081,Lycoming,112587,41.24927,-76.981292
+Pennsylvania,McKean,42083,McKean,38984,41.865244,-78.58325
+Pennsylvania,Mercer,42085,Mercer,107860,41.263855,-80.336703
+Pennsylvania,Mifflin,42087,Mifflin,46127,40.60427,-77.615882
+Pennsylvania,Monroe,42089,Monroe,167179,41.038639,-75.305852
+Pennsylvania,Montgomery,42091,Montgomery,877643,40.169483,-75.314499
+Pennsylvania,Montour,42093,Montour,17868,40.996765,-76.630209
+Pennsylvania,Northampton,42095,Northampton,324411,40.699145,-75.320858
+Pennsylvania,Northumberland,42097,Northumberland,89920,40.874558,-76.684501
+Pennsylvania,Perry,42099,Perry,46806,40.410783,-77.154446
+Pennsylvania,Philadelphia,42101,Philadelphia,1574281,40.003523,-75.139476
+Pennsylvania,Pike,42103,Pike,62808,41.302389,-74.983463
+Pennsylvania,Potter,42105,Potter,15897,41.823262,-77.935838
+Pennsylvania,Schuylkill,42107,Schuylkill,145085,40.712667,-76.195872
+Pennsylvania,Snyder,42109,Snyder,39655,40.787382,-76.980927
+Pennsylvania,Somerset,42111,Somerset,72004,40.029001,-79.012353
+Pennsylvania,Sullivan,42113,Sullivan,5856,41.469615,-76.492908
+Pennsylvania,Susquehanna,42115,Susquehanna,38237,41.823092,-75.76923
+Pennsylvania,Tioga,42117,Tioga,40502,41.814804,-77.211057
+Pennsylvania,Union,42119,Union,42313,40.970242,-76.959238
+Pennsylvania,Venango,42121,Venango,49346,41.404235,-79.765355
+Pennsylvania,Warren,42123,Warren,37038,41.853111,-79.233295
+Pennsylvania,Washington,42125,Washington,210802,40.20836,-80.146146
+Pennsylvania,Wayne,42127,Wayne,51703,41.539728,-75.307606
+Pennsylvania,Westmoreland,42129,Westmoreland,349324,40.340199,-79.594629
+Pennsylvania,Wyoming,42131,Wyoming,25790,41.538722,-75.938649
+Pennsylvania,York,42133,York,473197,39.941929,-76.75372
+Rhode Island,Bristol,44001,Bristol,50001,41.712608,-71.284716
+Rhode Island,Kent,44003,Kent,173495,41.698511,-71.488956
+Rhode Island,Newport,44005,Newport,83051,41.548629,-71.266556
+Rhode Island,Providence,44007,Providence,678179,41.857227,-71.449675
+Rhode Island,Washington,44009,Washington,129795,41.467323,-71.590046
+South Carolina,Abbeville,45001,Abbeville,24836,34.241575,-82.422103
+South Carolina,Aiken,45003,Aiken,181515,33.535704,-81.774519
+South Carolina,Allendale,45005,Allendale,7355,32.997052,-81.291327
+South Carolina,Anderson,45007,Anderson,219930,34.564685,-82.61662
+South Carolina,Bamberg,45009,Bamberg,12796,33.267569,-81.072226
+South Carolina,Barnwell,45011,Barnwell,20653,33.294536,-81.356749
+South Carolina,Beaufort,45013,Beaufort,204433,32.317957,-80.786927
+South Carolina,Berkeley,45015,Berkeley,274666,33.059268,-80.035006
+South Carolina,Calhoun,45017,Calhoun,14188,33.677921,-80.822118
+South Carolina,Charleston,45019,Charleston,436200,32.825793,-79.978136
+South Carolina,Cherokee,45021,Cherokee,58275,35.080959,-81.648305
+South Carolina,Chester,45023,Chester,33001,34.704401,-81.118573
+South Carolina,Chesterfield,45025,Chesterfield,44740,34.681114,-80.149834
+South Carolina,Clarendon,45027,Clarendon,31043,33.686186,-80.207955
+South Carolina,Colleton,45029,Colleton,39382,32.90881,-80.646921
+South Carolina,Darlington,45031,Darlington,62888,34.326094,-79.985464
+South Carolina,Dillon,45033,Dillon,27458,34.39479,-79.361598
+South Carolina,Dorchester,45035,Dorchester,178397,32.995941,-80.212663
+South Carolina,Edgefield,45037,Edgefield,29808,33.713128,-81.923002
+South Carolina,Fairfield,45039,Fairfield,20340,34.361268,-81.069334
+South Carolina,Florence,45041,Florence,138504,34.106046,-79.764677
+South Carolina,Georgetown,45043,Georgetown,65912,33.457552,-79.250947
+South Carolina,Greenville,45045,Greenville,583125,34.844659,-82.331257
+South Carolina,Greenwood,45047,Greenwood,70379,34.205171,-82.147907
+South Carolina,Hampton,45049,Hampton,18174,32.801597,-81.116415
+South Carolina,Horry,45051,Horry,427551,33.780221,-78.937681
+South Carolina,Jasper,45053,Jasper,38533,32.407305,-81.002142
+South Carolina,Kershaw,45055,Kershaw,73166,34.257249,-80.650865
+South Carolina,Lancaster,45057,Lancaster,114296,34.804751,-80.771843
+South Carolina,Laurens,45059,Laurens,71848,34.509505,-82.032019
+South Carolina,Lee,45061,Lee,15730,34.183585,-80.266874
+South Carolina,Lexington,45063,Lexington,317588,33.962205,-81.218934
+South Carolina,McCormick,45065,McCormick,10215,33.879301,-82.297749
+South Carolina,Marion,45067,Marion,28242,34.166085,-79.340476
+South Carolina,Marlboro,45069,Marlboro,25488,34.637958,-79.671661
+South Carolina,Newberry,45071,Newberry,39561,34.264651,-81.573551
+South Carolina,Oconee,45073,Oconee,83775,34.707527,-83.002043
+South Carolina,Orangeburg,45075,Orangeburg,83177,33.47176,-80.798783
+South Carolina,Pickens,45077,Pickens,139198,34.805302,-82.689713
+South Carolina,Richland,45079,Richland,434956,34.067968,-80.988835
+South Carolina,Saluda,45081,Saluda,19680,33.99882,-81.702809
+South Carolina,Spartanburg,45083,Spartanburg,380857,34.963891,-82.007751
+South Carolina,Sumter,45085,Sumter,105067,33.929496,-80.389604
+South Carolina,Union,45087,Union,26799,34.733128,-81.627678
+South Carolina,Williamsburg,45089,Williamsburg,29662,33.651948,-79.733224
+South Carolina,York,45091,York,306887,34.998556,-81.051363
+South Dakota,Aurora,46003,Aurora,2801,43.693726,-98.529708
+South Dakota,Beadle,46005,Beadle,19624,44.367306,-98.2277
+South Dakota,Bennett,46007,Bennett,3307,43.210572,-101.785879
+South Dakota,Bon Homme,46009,Bon Homme,7244,42.966147,-97.859901
+South Dakota,Brookings,46011,Brookings,37635,44.31091,-96.785884
+South Dakota,Brown,46013,Brown,37561,45.475353,-98.451669
+South Dakota,Brule,46015,Brule,5278,43.762674,-99.191362
+South Dakota,Buffalo,46017,Buffalo,1802,44.059088,-99.371007
+South Dakota,Butte,46019,Butte,10856,44.669688,-103.766262
+South Dakota,Campbell,46021,Campbell,1377,45.801272,-100.100553
+South Dakota,Charles Mix,46023,Charles Mix,9303,43.175337,-98.527816
+South Dakota,Clark,46025,Clark,4031,44.825614,-97.709207
+South Dakota,Clay,46027,Clay,15031,42.808955,-96.936772
+South Dakota,Codington,46029,Codington,29562,44.91407,-97.129856
+South Dakota,Corson,46031,Corson,3781,45.758065,-100.912373
+South Dakota,Custer,46033,Custer,9431,43.740721,-103.514861
+South Dakota,Davison,46035,Davison,20069,43.706382,-98.040431
+South Dakota,Day,46037,Day,5484,45.369062,-97.519215
+South Dakota,Deuel,46039,Deuel,4408,44.738673,-96.660949
+South Dakota,Dewey,46041,Dewey,5419,45.116562,-101.110107
+South Dakota,Douglas,46043,Douglas,2888,43.377636,-98.369735
+South Dakota,Edmunds,46045,Edmunds,4022,45.453421,-99.148719
+South Dakota,Fall River,46047,Fall River,7467,43.387361,-103.513072
+South Dakota,Faulk,46049,Faulk,2178,45.061037,-99.099318
+South Dakota,Grant,46051,Grant,7534,45.206943,-96.658721
+South Dakota,Gregory,46053,Gregory,4037,43.183504,-99.27955
+South Dakota,Haakon,46055,Haakon,1802,44.133291,-101.572693
+South Dakota,Hamlin,46057,Hamlin,6900,44.646162,-97.148245
+South Dakota,Hand,46059,Hand,3121,44.525472,-98.991594
+South Dakota,Hanson,46061,Hanson,3456,43.656069,-97.771709
+South Dakota,Harding,46063,Harding,1331,45.605864,-103.520304
+South Dakota,Hughes,46065,Hughes,17570,44.38283,-100.305301
+South Dakota,Hutchinson,46067,Hutchinson,7413,43.336978,-97.745451
+South Dakota,Hyde,46069,Hyde,1191,44.519687,-99.455271
+South Dakota,Jackson,46071,Jackson,2666,43.649678,-101.665063
+South Dakota,Jerauld,46073,Jerauld,1654,44.09101,-98.537954
+South Dakota,Jones,46075,Jones,913,43.89534,-100.695148
+South Dakota,Kingsbury,46077,Kingsbury,5284,44.377105,-97.408777
+South Dakota,Lake,46079,Lake,10993,44.001466,-97.095038
+South Dakota,Lawrence,46081,Lawrence,29459,44.453405,-103.805876
+South Dakota,Lincoln,46083,Lincoln,77145,43.441142,-96.744487
+South Dakota,Lyman,46085,Lyman,3694,43.953669,-99.716961
+South Dakota,McCook,46087,McCook,5964,43.661486,-97.348311
+South Dakota,McPherson,46089,McPherson,2347,45.766155,-99.243067
+South Dakota,Marshall,46091,Marshall,4426,45.757886,-97.628902
+South Dakota,Meade,46093,Meade,30711,44.281372,-103.280064
+South Dakota,Mellette,46095,Mellette,2137,43.54937,-100.809211
+South Dakota,Miner,46097,Miner,2281,44.01131,-97.551535
+South Dakota,Minnehaha,46099,Minnehaha,212691,43.558266,-96.731507
+South Dakota,Moody,46101,Moody,6632,44.018445,-96.663373
+South Dakota,Oglala Lakota,46102,Oglala Lakota,13338,43.183372,-102.47964
+South Dakota,Pennington,46103,Pennington,116792,44.064853,-103.210935
+South Dakota,Perkins,46105,Perkins,2853,45.70961,-102.331006
+South Dakota,Potter,46107,Potter,2377,45.070399,-99.951949
+South Dakota,Roberts,46109,Roberts,10255,45.611156,-96.959096
+South Dakota,Sanborn,46111,Sanborn,2388,44.005619,-98.14513
+South Dakota,Spink,46115,Spink,6155,44.904738,-98.412881
+South Dakota,Stanley,46117,Stanley,3018,44.372239,-100.448102
+South Dakota,Sully,46119,Sully,1479,44.703108,-100.135851
+South Dakota,Todd,46121,Todd,8863,43.24927,-100.780183
+South Dakota,Tripp,46123,Tripp,5708,43.350237,-99.846955
+South Dakota,Turner,46125,Turner,9314,43.304408,-97.112768
+South Dakota,Union,46127,Union,17402,42.681007,-96.592222
+South Dakota,Walworth,46129,Walworth,5217,45.518483,-100.311806
+South Dakota,Yankton,46135,Yankton,23635,42.90126,-97.396931
+South Dakota,Ziebach,46137,Ziebach,2389,44.929817,-101.530161
+Tennessee,Anderson,47001,East Tennessee Region,82066,36.081238,-84.178765
+Tennessee,Bedford,47003,Bedford,55273,35.512233,-86.465018
+Tennessee,Benton,47005,Benton,16183,36.070898,-88.090044
+Tennessee,Bledsoe,47007,Bledsoe,15920,35.621511,-85.200314
+Tennessee,Blount,47009,East Tennessee Region,143820,35.753197,-83.973461
+Tennessee,Bradley,47011,Bradley,115465,35.167425,-84.859688
+Tennessee,Campbell,47013,East Tennessee Region,40290,36.381486,-84.125957
+Tennessee,Cannon,47015,Upper Cumberland Region,15296,35.799353,-86.063976
+Tennessee,Carroll,47017,Carroll,29200,36.018877,-88.464218
+Tennessee,Carter,47019,Carter,57361,36.31899,-82.203404
+Tennessee,Cheatham,47021,Mid-Cumberland Region,42778,36.272282,-87.063519
+Tennessee,Chester,47023,Chester,17994,35.438266,-88.62251
+Tennessee,Claiborne,47025,East Tennessee Region,33229,36.4887,-83.639849
+Tennessee,Clay,47027,Upper Cumberland Region,7821,36.552828,-85.562901
+Tennessee,Cocke,47029,East Tennessee Region,37889,35.947274,-83.174047
+Tennessee,Coffee,47031,Coffee,62419,35.454229,-86.124582
+Tennessee,Crockett,47033,Crockett,14006,35.787543,-89.120017
+Tennessee,Cumberland,47035,Upper Cumberland Region,66300,35.955637,-85.017779
+Tennessee,Davidson,47037,Nashville-Davidson County Region,745904,36.137771,-86.744752
+Tennessee,Decatur,47039,Decatur,11820,35.606176,-88.123327
+Tennessee,DeKalb,47041,Upper Cumberland Region,21873,35.967047,-85.836916
+Tennessee,Dickson,47043,Mid-Cumberland Region,58662,36.104233,-87.343938
+Tennessee,Dyer,47045,Dyer,36320,36.059417,-89.358361
+Tennessee,Fayette,47047,Fayette,45071,35.201116,-89.479763
+Tennessee,Fentress,47049,Upper Cumberland Region,20322,36.363232,-84.936669
+Tennessee,Franklin,47051,Franklin,45579,35.208173,-86.116159
+Tennessee,Gibson,47053,Gibson,51779,35.932264,-88.870969
+Tennessee,Giles,47055,Giles,31433,35.192203,-87.030448
+Tennessee,Grainger,47057,East Tennessee Region,25739,36.266188,-83.48663
+Tennessee,Greene,47059,Greene,73831,36.17748,-82.832594
+Tennessee,Grundy,47061,Grundy,14116,35.343196,-85.722272
+Tennessee,Hamblen,47063,East Tennessee Region,68843,36.215549,-83.297502
+Tennessee,Hamilton,47065,Hamilton,390833,35.093764,-85.201806
+Tennessee,Hancock,47067,Hancock,7075,36.517225,-83.231102
+Tennessee,Hardeman,47069,Hardeman,25274,35.222929,-89.018519
+Tennessee,Hardin,47071,Hardin,27983,35.198544,-88.225953
+Tennessee,Hawkins,47073,Hawkins,59559,36.463,-82.874023
+Tennessee,Haywood,47075,Haywood,17042,35.586198,-89.267733
+Tennessee,Henderson,47077,Henderson,28518,35.647965,-88.402891
+Tennessee,Henry,47079,Henry,32896,36.319829,-88.291369
+Tennessee,Hickman,47081,Hickman,26219,35.85471,-87.405499
+Tennessee,Houston,47083,Mid-Cumberland Region,8479,36.304161,-87.704274
+Tennessee,Humphreys,47085,Mid-Cumberland Region,19646,36.071211,-87.77509
+Tennessee,Jackson,47087,Upper Cumberland Region,12466,36.327984,-85.629403
+Tennessee,Jefferson,47089,East Tennessee Region,60024,36.064823,-83.453077
+Tennessee,Johnson,47091,Johnson,18718,36.450066,-81.844689
+Tennessee,Knox,47093,Knox,511453,35.971886,-83.991621
+Tennessee,Lake,47095,Lake,6249,36.356402,-89.467221
+Tennessee,Lauderdale,47097,Lauderdale,24617,35.765131,-89.537383
+Tennessee,Lawrence,47099,Lawrence,46914,35.237607,-87.353601
+Tennessee,Lewis,47101,Lewis,13487,35.533225,-87.521716
+Tennessee,Lincoln,47103,Lincoln,36853,35.105199,-86.57174
+Tennessee,Loudon,47105,East Tennessee Region,63764,35.760641,-84.284282
+Tennessee,McMinn,47107,McMinn,57404,35.426045,-84.598722
+Tennessee,McNairy,47109,McNairy,26236,35.176963,-88.537496
+Tennessee,Macon,47111,Upper Cumberland Region,27663,36.535265,-86.025628
+Tennessee,Madison,47113,Madison,100790,35.653504,-88.824487
+Tennessee,Marion,47115,Marion,29804,35.10952,-85.608797
+Tennessee,Marshall,47117,Marshall,38071,35.496732,-86.770825
+Tennessee,Maury,47119,Maury,118131,35.635591,-87.029196
+Tennessee,Meigs,47121,Meigs,14186,35.502098,-84.816211
+Tennessee,Monroe,47123,East Tennessee Region,49730,35.518372,-84.354235
+Tennessee,Montgomery,47125,Mid-Cumberland Region,249935,36.557126,-87.345978
+Tennessee,Moore,47127,Moore,6920,35.296438,-86.340442
+Tennessee,Morgan,47129,East Tennessee Region,22160,36.098366,-84.593205
+Tennessee,Obion,47131,Obion,30067,36.397163,-89.07991
+Tennessee,Overton,47133,Upper Cumberland Region,23787,36.344912,-85.324939
+Tennessee,Perry,47135,Perry,9126,35.653842,-87.859297
+Tennessee,Pickett,47137,Upper Cumberland Region,5219,36.565622,-85.141318
+Tennessee,Polk,47139,Polk,18592,35.125195,-84.568406
+Tennessee,Putnam,47141,Upper Cumberland Region,86612,36.163157,-85.503795
+Tennessee,Rhea,47143,Rhea,34844,35.556758,-84.954393
+Tennessee,Roane,47145,East Tennessee Region,57395,35.881148,-84.52216
+Tennessee,Robertson,47147,Mid-Cumberland Region,80175,36.48456,-86.830273
+Tennessee,Rutherford,47149,Mid-Cumberland Region,386352,35.888267,-86.450266
+Tennessee,Scott,47151,East Tennessee Region,22671,36.45447,-84.508258
+Tennessee,Sequatchie,47153,Sequatchie,17861,35.355415,-85.391417
+Tennessee,Sevier,47155,East Tennessee Region,101342,35.864247,-83.58249
+Tennessee,Shelby,47157,Memphis-Shelby County Region,910226,35.131029,-89.886356
+Tennessee,Smith,47159,Upper Cumberland Region,20981,36.241313,-85.968175
+Tennessee,Stewart,47161,Mid-Cumberland Region,14439,36.493716,-87.800108
+Tennessee,Sullivan,47163,Sullivan,163759,36.529913,-82.397127
+Tennessee,Sumner,47165,Mid-Cumberland Region,215538,36.396228,-86.536038
+Tennessee,Tipton,47167,Tipton,62287,35.47587,-89.750299
+Tennessee,Trousdale,47169,Mid-Cumberland Region,12623,36.386235,-86.153351
+Tennessee,Unicoi,47171,Unicoi,17856,36.151274,-82.394706
+Tennessee,Union,47173,East Tennessee Region,21450,36.245311,-83.815954
+Tennessee,Van Buren,47175,Upper Cumberland Region,6874,35.711516,-85.454611
+Tennessee,Warren,47177,Upper Cumberland Region,43717,35.695188,-85.794787
+Tennessee,Washington,47179,Washington,141199,36.325615,-82.433815
+Tennessee,Wayne,47181,Wayne,16416,35.258132,-87.790328
+Tennessee,Weakley,47183,Weakley,33261,36.292493,-88.773817
+Tennessee,White,47185,Upper Cumberland Region,29612,35.941573,-85.488902
+Tennessee,Williamson,47187,Mid-Cumberland Region,272061,35.912269,-86.846241
+Tennessee,Wilson,47189,Mid-Cumberland Region,175033,36.200347,-86.409498
+Texas,Anderson,48001,Anderson,59805,31.775312,-95.683934
+Texas,Andrews,48003,Andrews,18914,32.321401,-102.539607
+Texas,Angelina,48005,Angelina,88154,31.313526,-94.716132
+Texas,Aransas,48007,Aransas,26146,28.030687,-97.072506
+Texas,Archer,48009,Archer,9129,33.712813,-98.607348
+Texas,Armstrong,48011,Armstrong,1843,35.092208,-101.392108
+Texas,Atascosa,48013,Atascosa,53590,29.041628,-98.578427
+Texas,Austin,48015,Austin,33625,29.850973,-96.219899
+Texas,Bailey,48017,Bailey,6963,34.218733,-102.744103
+Texas,Bandera,48019,Bandera,22876,29.703518,-99.031596
+Texas,Bastrop,48021,Bastrop,118908,30.142585,-97.366668
+Texas,Baylor,48023,Baylor,3472,33.591163,-99.264553
+Texas,Bee,48025,Bee,32515,28.395559,-97.733787
+Texas,Bell,48027,Bell,402248,31.08149,-97.591674
+Texas,Bexar,48029,Bexar,2160088,29.484685,-98.532945
+Texas,Blanco,48031,Blanco,13581,30.177148,-98.39208
+Texas,Borden,48033,Borden,567,32.757641,-101.436493
+Texas,Bosque,48035,Bosque,18918,31.862115,-97.570902
+Texas,Bowie,48037,Bowie,92696,33.436613,-94.20082
+Texas,Brazoria,48039,Brazoria,419080,29.355331,-95.385044
+Texas,Brazos,48041,Brazos,249088,30.624157,-96.328757
+Texas,Brewster,48043,Brewster,9458,30.222448,-103.620129
+Texas,Briscoe,48045,Briscoe,1474,34.443465,-101.234309
+Texas,Brooks,48047,Brooks,6579,27.208714,-98.144842
+Texas,Brown,48049,Brown,38711,31.731619,-98.989268
+Texas,Burleson,48051,Burleson,20549,30.475618,-96.644593
+Texas,Burnet,48053,Burnet,57015,30.672177,-98.241706
+Texas,Caldwell,48055,Caldwell,55150,29.865312,-97.674628
+Texas,Calhoun,48057,Calhoun,19599,28.589157,-96.625881
+Texas,Callahan,48059,Callahan,14491,32.351779,-99.452875
+Texas,Cameron,48061,Cameron,433946,26.047418,-97.561196
+Texas,Camp,48063,Camp,13380,32.990171,-94.985027
+Texas,Carson,48065,Carson,5805,35.382121,-101.328264
+Texas,Cass,48067,Cass,28651,33.080612,-94.297274
+Texas,Castro,48069,Castro,7295,34.525081,-102.272214
+Texas,Chambers,48071,Chambers,57594,29.805419,-94.768972
+Texas,Cherokee,48073,Cherokee,53337,31.913488,-95.216202
+Texas,Childress,48075,Childress,6643,34.428092,-100.223958
+Texas,Clay,48077,Clay,10764,33.825391,-98.244798
+Texas,Cochran,48079,Cochran,2546,33.689389,-102.741038
+Texas,Coke,48081,Coke,3412,31.904116,-100.416634
+Texas,Coleman,48083,Coleman,7915,31.808131,-99.425034
+Texas,Collin,48085,Collin,1297179,33.112899,-96.690642
+Texas,Collingsworth,48087,Collingsworth,2487,34.861822,-100.221748
+Texas,Colorado,48089,Colorado,21439,29.664806,-96.538931
+Texas,Comal,48091,Comal,209166,29.764473,-98.22166
+Texas,Comanche,48093,Comanche,14432,31.972232,-98.559029
+Texas,Concho,48095,Concho,3607,31.291192,-99.857069
+Texas,Cooke,48097,Cooke,44461,33.607384,-97.13379
+Texas,Coryell,48099,Coryell,85592,31.236375,-97.83252
+Texas,Cottle,48101,Cottle,1224,34.02779,-100.30428
+Texas,Crane,48103,Crane,4554,31.402296,-102.352663
+Texas,Crockett,48105,Crockett,2769,30.704747,-101.216615
+Texas,Crosby,48107,Crosby,4852,33.660414,-101.357576
+Texas,Culberson,48109,Culberson,2267,31.064217,-104.819502
+Texas,Dallam,48111,Dallam,7508,36.104995,-102.568672
+Texas,Dallas,48113,Dallas,2661397,32.809819,-96.787649
+Texas,Dawson,48115,Dawson,11776,32.734655,-101.949301
+Texas,Deaf Smith,48117,Deaf Smith,18626,34.835619,-102.402802
+Texas,Delta,48119,Delta,5549,33.374802,-95.70459
+Texas,Denton,48121,Denton,1069346,33.116408,-97.014655
+Texas,DeWitt,48123,DeWitt,20309,29.099569,-97.31152
+Texas,Dickens,48125,Dickens,1692,33.5467,-100.855931
+Texas,Dimmit,48127,Dimmit,8024,28.520685,-99.826991
+Texas,Donley,48129,Donley,3213,34.943929,-100.862317
+Texas,Duval,48131,Duval,9402,27.742533,-98.391035
+Texas,Eastland,48133,Eastland,18143,32.357306,-98.845399
+Texas,Ector,48135,Ector,173801,31.866684,-102.389586
+Texas,Edwards,48137,Edwards,1370,29.985934,-100.202797
+Texas,Ellis,48139,Ellis,240867,32.429032,-96.828008
+Texas,El Paso,48141,El Paso,877858,31.783025,-106.365548
+Texas,Erath,48143,Erath,43911,32.21206,-98.225168
+Texas,Falls,48145,Falls,17869,31.260935,-96.951052
+Texas,Fannin,48147,Fannin,39265,33.556926,-96.181312
+Texas,Fayette,48149,Fayette,25459,29.856137,-96.901177
+Texas,Fisher,48151,Fisher,3692,32.770889,-100.413975
+Texas,Floyd,48153,Floyd,4881,34.039808,-101.374427
+Texas,Foard,48155,Foard,1044,33.99161,-99.705226
+Texas,Fort Bend,48157,Fort Bend,975191,29.620209,-95.681282
+Texas,Franklin,48159,Franklin,10994,33.122067,-95.223923
+Texas,Freestone,48161,Freestone,20811,31.700054,-96.20929
+Texas,Frio,48163,Frio,18823,28.839468,-99.108503
+Texas,Gaines,48165,Gaines,23956,32.751995,-102.658045
+Texas,Galveston,48167,Galveston,372207,29.428137,-95.019324
+Texas,Garza,48169,Garza,4510,33.197542,-101.380565
+Texas,Gillespie,48171,Gillespie,28527,30.273641,-98.908076
+Texas,Glasscock,48173,Glasscock,1128,31.8426,-101.525278
+Texas,Goliad,48175,Goliad,7208,28.710579,-97.362276
+Texas,Gonzales,48177,Gonzales,20159,29.477178,-97.504312
+Texas,Gray,48179,Gray,20919,35.530415,-100.939889
+Texas,Grayson,48181,Grayson,153613,33.644861,-96.626605
+Texas,Gregg,48183,Gregg,126095,32.49989,-94.790846
+Texas,Grimes,48185,Grimes,34252,30.439295,-96.007289
+Texas,Guadalupe,48187,Guadalupe,201111,29.601993,-98.107377
+Texas,Hale,48189,Hale,31819,34.143518,-101.742413
+Texas,Hall,48191,Hall,2737,34.664744,-100.592641
+Texas,Hamilton,48193,Hamilton,8680,31.763001,-98.095686
+Texas,Hansford,48195,Hansford,4944,36.213672,-101.271246
+Texas,Hardeman,48197,Hardeman,3292,34.285182,-99.701429
+Texas,Hardin,48199,Hardin,58723,30.29938,-94.25717
+Texas,Harris,48201,Harris,5045026,29.816889,-95.425716
+Texas,Harrison,48203,Harrison,71956,32.534326,-94.427274
+Texas,Hartley,48205,Hartley,4904,35.994603,-102.50231
+Texas,Haskell,48207,Haskell,5499,33.177505,-99.764733
+Texas,Hays,48209,Hays,304390,30.009405,-97.925385
+Texas,Hemphill,48211,Hemphill,3083,35.893039,-100.360755
+Texas,Henderson,48213,Henderson,88595,32.241331,-95.889359
+Texas,Hidalgo,48215,Hidalgo,921549,26.235916,-98.184508
+Texas,Hill,48217,Hill,39503,31.998194,-97.17713
+Texas,Hockley,48219,Hockley,21600,33.583536,-102.333262
+Texas,Hood,48221,Hood,70501,32.434349,-97.76226
+Texas,Hopkins,48223,Hopkins,39063,33.124495,-95.589265
+Texas,Houston,48225,Houston,22316,31.297879,-95.466359
+Texas,Howard,48227,Howard,30504,32.241408,-101.463071
+Texas,Hudspeth,48229,Hudspeth,3433,31.368286,-105.546009
+Texas,Hunt,48231,Hunt,123336,33.082058,-96.104497
+Texas,Hutchinson,48233,Hutchinson,19633,35.679194,-101.44712
+Texas,Irion,48235,Irion,1463,31.270407,-100.834684
+Texas,Jack,48237,Jack,9563,33.200241,-98.168766
+Texas,Jackson,48239,Jackson,15393,28.959201,-96.594369
+Texas,Jasper,48241,Jasper,33075,30.731569,-93.993279
+Texas,Jeff Davis,48243,Jeff Davis,1711,30.608875,-103.99692
+Texas,Jefferson,48245,Jefferson,254321,30.01146,-94.067627
+Texas,Jim Hogg,48247,Jim Hogg,4555,27.303139,-98.685247
+Texas,Jim Wells,48249,Jim Wells,38804,27.755632,-98.062817
+Texas,Johnson,48251,Johnson,218048,32.441328,-97.322751
+Texas,Jones,48253,Jones,20861,32.706551,-99.80506
+Texas,Karnes,48255,Karnes,15018,28.85811,-97.870329
+Texas,Kaufman,48257,Kaufman,209235,32.671244,-96.358092
+Texas,Kendall,48259,Kendall,53289,29.831401,-98.717572
+Texas,Kenedy,48261,Kenedy,319,27.104123,-97.788911
+Texas,Kent,48263,Kent,674,33.25047,-100.625144
+Texas,Kerr,48265,Kerr,54037,30.040273,-99.159357
+Texas,Kimble,48267,Kimble,4438,30.486259,-99.727741
+Texas,King,48269,King,192,33.644368,-100.29575
+Texas,Kinney,48271,Kinney,3128,29.303419,-100.41821
+Texas,Kleberg,48273,Kleberg,30315,27.491433,-97.856967
+Texas,Knox,48275,Knox,3192,33.459835,-99.703999
+Texas,Lamar,48277,Lamar,51503,33.675491,-95.534041
+Texas,Lamb,48279,Lamb,12579,34.028312,-102.324682
+Texas,Lampasas,48281,Lampasas,23657,31.095229,-98.1132
+Texas,La Salle,48283,La Salle,6517,28.353424,-99.246365
+Texas,Lavaca,48285,Lavaca,20651,29.407088,-97.04381
+Texas,Lee,48287,Lee,18729,30.274826,-96.971427
+Texas,Leon,48289,Leon,16894,31.291285,-96.04831
+Texas,Liberty,48291,Liberty,121364,30.159245,-94.925523
+Texas,Limestone,48293,Limestone,22849,31.59043,-96.519096
+Texas,Lipscomb,48295,Lipscomb,2955,36.386639,-100.363063
+Texas,Live Oak,48297,Live Oak,11929,28.336604,-98.108137
+Texas,Llano,48299,Llano,23353,30.680229,-98.508665
+Texas,Loving,48301,Loving,52,31.777896,-103.608978
+Texas,Lubbock,48303,Lubbock,328906,33.552551,-101.894337
+Texas,Lynn,48305,Lynn,6017,33.199122,-101.817174
+Texas,McCulloch,48307,McCulloch,7472,31.148033,-99.338842
+Texas,McLennan,48309,McLennan,272020,31.53998,-97.174773
+Texas,McMullen,48311,McMullen,544,28.438706,-98.523036
+Texas,Madison,48313,Madison,14226,30.955832,-95.899678
+Texas,Marion,48315,Marion,9896,32.789481,-94.423174
+Texas,Martin,48317,Martin,5284,32.173602,-101.8275
+Texas,Mason,48319,Mason,3990,30.754424,-99.220235
+Texas,Matagorda,48321,Matagorda,36463,28.918149,-95.998903
+Texas,Maverick,48323,Maverick,58823,28.706412,-100.478172
+Texas,Medina,48325,Medina,56881,29.313933,-98.953359
+Texas,Menard,48327,Menard,1956,30.901087,-99.776701
+Texas,Midland,48329,Midland,187855,32.003156,-102.10655
+Texas,Milam,48331,Milam,26258,30.744263,-97.008624
+Texas,Mills,48333,Mills,4580,31.483977,-98.578378
+Texas,Mitchell,48335,Mitchell,8947,32.392285,-100.864009
+Texas,Montague,48337,Montague,21966,33.632783,-97.760712
+Texas,Montgomery,48339,Montgomery,781194,30.228848,-95.462136
+Texas,Moore,48341,Moore,21891,35.902872,-101.956502
+Texas,Morris,48343,Morris,12133,33.073156,-94.72288
+Texas,Motley,48345,Motley,1043,34.013578,-100.842931
+Texas,Nacogdoches,48347,Nacogdoches,66035,31.625667,-94.644584
+Texas,Navarro,48349,Navarro,57181,32.081317,-96.485996
+Texas,Newton,48351,Newton,11954,30.685761,-93.754831
+Texas,Nolan,48353,Nolan,14117,32.451081,-100.411741
+Texas,Nueces,48355,Nueces,352992,27.728576,-97.428318
+Texas,Ochiltree,48357,Ochiltree,9284,36.381051,-100.810093
+Texas,Oldham,48359,Oldham,1783,35.291939,-102.40757
+Texas,Orange,48361,Orange,86266,30.120218,-93.865826
+Texas,Palo Pinto,48363,Palo Pinto,30791,32.779308,-98.163963
+Texas,Panola,48365,Panola,23018,32.163354,-94.335132
+Texas,Parker,48367,Parker,184767,32.789424,-97.727364
+Texas,Parmer,48369,Parmer,9678,34.540661,-102.815696
+Texas,Pecos,48371,Pecos,14560,30.89706,-102.79926
+Texas,Polk,48373,Polk,53434,30.736484,-94.936813
+Texas,Potter,48375,Potter,114453,35.221526,-101.839818
+Texas,Presidio,48377,Presidio,5433,29.838522,-104.249357
+Texas,Rains,48379,Rains,13542,32.885663,-95.795059
+Texas,Randall,48381,Randall,152351,35.119788,-101.891409
+Texas,Reagan,48383,Reagan,3166,31.214335,-101.466333
+Texas,Real,48385,Real,2745,29.723692,-99.823692
+Texas,Red River,48387,Red River,11816,33.591924,-95.078313
+Texas,Reeves,48389,Reeves,12138,31.387128,-103.526322
+Texas,Refugio,48391,Refugio,6657,28.290523,-97.247591
+Texas,Roberts,48393,Roberts,867,35.716278,-100.695549
+Texas,Robertson,48395,Robertson,17839,30.966033,-96.543247
+Texas,Rockwall,48397,Rockwall,140738,32.916866,-96.427986
+Texas,Runnels,48399,Runnels,9693,31.79918,-99.99361
+Texas,Rusk,48401,Rusk,54854,32.194387,-94.798485
+Texas,Sabine,48403,Sabine,10012,31.339019,-93.84941
+Texas,San Augustine,48405,San Augustine,7722,31.441095,-94.152849
+Texas,San Jacinto,48407,San Jacinto,29488,30.549124,-95.13469
+Texas,San Patricio,48409,San Patricio,72053,27.942669,-97.39104
+Texas,San Saba,48411,San Saba,5787,31.188156,-98.760354
+Texas,Schleicher,48413,Schleicher,2245,30.869698,-100.592817
+Texas,Scurry,48415,Scurry,16162,32.704112,-100.909103
+Texas,Shackelford,48417,Shackelford,3197,32.690986,-99.306244
+Texas,Shelby,48419,Shelby,24286,31.823503,-94.181492
+Texas,Sherman,48421,Sherman,2781,36.33275,-102.008261
+Texas,Smith,48423,Smith,252549,32.326145,-95.300981
+Texas,Somervell,48425,Somervell,10261,32.234974,-97.752235
+Texas,Starr,48427,Starr,66319,26.387766,-98.843415
+Texas,Stephens,48429,Stephens,9380,32.75621,-98.902179
+Texas,Sterling,48431,Sterling,1349,31.83476,-100.993285
+Texas,Stonewall,48433,Stonewall,1186,33.144536,-100.232471
+Texas,Sutton,48435,Sutton,3203,30.563302,-100.627673
+Texas,Swisher,48437,Swisher,6703,34.532201,-101.771575
+Texas,Tarrant,48439,Tarrant,2248466,32.764453,-97.247663
+Texas,Taylor,48441,Taylor,150077,32.417775,-99.767126
+Texas,Terrell,48443,Terrell,702,30.160108,-102.352197
+Texas,Terry,48445,Terry,11720,33.182705,-102.271846
+Texas,Throckmorton,48447,Throckmorton,1554,33.141356,-99.139569
+Texas,Titus,48449,Titus,31563,33.175862,-94.966537
+Texas,Tom Green,48451,Tom Green,120602,31.451021,-100.461171
+Texas,Travis,48453,Travis,1389670,30.314282,-97.748216
+Texas,Trinity,48455,Trinity,14384,30.998905,-95.244685
+Texas,Tyler,48457,Tyler,20443,30.738682,-94.367741
+Texas,Upshur,48459,Upshur,44410,32.697929,-94.92227
+Texas,Upton,48461,Upton,3131,31.180959,-102.124982
+Texas,Uvalde,48463,Uvalde,24963,29.243318,-99.757846
+Texas,Val Verde,48465,Val Verde,47835,29.380944,-100.898072
+Texas,Van Zandt,48467,Van Zandt,66130,32.577505,-95.837646
+Texas,Victoria,48469,Victoria,92656,28.825017,-96.991571
+Texas,Walker,48471,Walker,83842,30.725832,-95.538696
+Texas,Waller,48473,Waller,69858,29.996824,-95.953615
+Texas,Ward,48475,Ward,11125,31.56929,-102.912603
+Texas,Washington,48477,Washington,38288,30.181502,-96.397834
+Texas,Webb,48479,Webb,281224,27.522979,-99.475549
+Texas,Wharton,48481,Wharton,42060,29.276712,-96.175435
+Texas,Wheeler,48483,Wheeler,4773,35.352532,-100.263458
+Texas,Wichita,48485,Wichita,129555,33.920901,-98.552501
+Texas,Wilbarger,48487,Wilbarger,12481,34.144872,-99.296953
+Texas,Willacy,48489,Willacy,19971,26.452376,-97.777449
+Texas,Williamson,48491,Williamson,752827,30.560987,-97.716991
+Texas,Wilson,48493,Wilson,56139,29.231356,-98.142982
+Texas,Winkler,48495,Winkler,7540,31.842332,-103.0992
+Texas,Wise,48497,Wise,83778,33.161791,-97.629879
+Texas,Wood,48499,Wood,49688,32.776047,-95.400092
+Texas,Yoakum,48501,Yoakum,7438,33.022609,-102.833127
+Texas,Young,48503,Young,18154,33.164283,-98.624184
+Texas,Zapata,48505,Zapata,13753,26.903441,-99.266007
+Texas,Zavala,48507,Zavala,9037,28.74941,-99.810168
+Utah,Beaver,49001,Southwest Health District,7301,38.29808,-112.762542
+Utah,Box Elder,49003,Bear River,65320,41.592632,-112.09841
+Utah,Cache,49005,Bear River,145000,41.745425,-111.839724
+Utah,Carbon,49007,Southeast Health District,20680,39.602446,-110.777569
+Utah,Daggett,49009,Tricounty,934,40.967095,-109.647096
+Utah,Davis,49011,Davis,381227,41.019939,-111.960883
+Utah,Duchesne,49013,Tricounty,20856,40.289458,-110.162356
+Utah,Emery,49015,Southeast Health District,10177,39.217578,-110.929942
+Utah,Garfield,49017,Southwest Health District,5256,37.765439,-112.100464
+Utah,Grand,49019,Southeast Health District,9790,38.569056,-109.528693
+Utah,Iron,49021,Southwest Health District,67141,37.708874,-113.076161
+Utah,Juab,49023,Central,13567,39.748396,-111.878638
+Utah,Kane,49025,Southwest Health District,8597,37.112169,-112.452998
+Utah,Millard,49027,Central,14057,39.209257,-112.485634
+Utah,Morgan,49029,Weber-Morgan,13383,41.083677,-111.724978
+Utah,Piute,49031,Central,1509,38.277169,-112.21441
+Utah,Rich,49033,Bear River,2687,41.776494,-111.285765
+Utah,Salt Lake,49035,Salt Lake,1220916,40.638514,-111.927686
+Utah,San Juan,49037,San Juan,14542,37.52052,-109.545503
+Utah,Sanpete,49039,Central,31453,39.384535,-111.605199
+Utah,Sevier,49041,Central,22827,38.771786,-112.044688
+Utah,Summit,49043,Summit,43141,40.726848,-111.470958
+Utah,Tooele,49045,Tooele,87461,40.568237,-112.363002
+Utah,Uintah,49047,Tricounty,38278,40.426449,-109.59027
+Utah,Utah,49049,Utah,759859,40.278299,-111.74994
+Utah,Wasatch,49051,Wasatch,38514,40.511436,-111.412185
+Utah,Washington,49053,Southwest Health District,213670,37.13018,-113.524041
+Utah,Wayne,49055,Central,2587,38.361712,-111.473883
+Utah,Weber,49057,Weber-Morgan,278174,41.227609,-111.992699
+Vermont,Addison,50001,Addison,38048,44.060543,-73.165381
+Vermont,Bennington,50003,Bennington,36630,42.980347,-73.148622
+Vermont,Caledonia,50005,Caledonia,30414,44.466488,-72.076449
+Vermont,Chittenden,50007,Chittenden,169115,44.480291,-73.149824
+Vermont,Essex,50009,Essex,6051,44.663681,-71.741708
+Vermont,Franklin,50011,Franklin,51177,44.836315,-72.997625
+Vermont,Grand Isle,50013,Grand Isle,7511,44.796249,-73.298725
+Vermont,Lamoille,50015,Lamoille,26294,44.583725,-72.655635
+Vermont,Orange,50017,Orange,30002,43.996141,-72.392814
+Vermont,Orleans,50019,Orleans,27600,44.862555,-72.225524
+Vermont,Rutland,50021,Rutland,59653,43.602602,-73.041302
+Vermont,Washington,50023,Washington,59652,44.243309,-72.587175
+Vermont,Windham,50025,Windham,45204,42.952898,-72.627862
+Vermont,Windsor,50027,Windsor,57312,43.547294,-72.490571
+Virginia,Accomack,51001,Eastern Region,33859,37.789059,-75.629449
+Virginia,Albemarle,51003,Northwest Region,118356,38.052435,-78.519241
+Virginia,Alleghany,51005,Southwest Region,14546,37.802458,-79.929858
+Virginia,Amelia,51007,Central Region,13632,37.34151,-77.973985
+Virginia,Amherst,51009,Southwest Region,31962,37.518911,-79.1035
+Virginia,Appomattox,51011,Southwest Region,17172,37.36019,-78.83702
+Virginia,Arlington,51013,Northern Region,243931,38.874744,-77.099874
+Virginia,Augusta,51015,Northwest Region,78940,38.127146,-79.03105
+Virginia,Bath,51017,Northwest Region,4076,38.018911,-79.758923
+Virginia,Bedford,51019,Southwest Region,83059,37.320204,-79.485385
+Virginia,Bland,51021,Southwest Region,6151,37.150078,-81.087264
+Virginia,Botetourt,51023,Southwest Region,34144,37.446422,-79.853138
+Virginia,Brunswick,51025,Central Region,15727,36.758266,-77.863297
+Virginia,Buchanan,51027,Southwest Region,18492,37.264124,-82.059132
+Virginia,Buckingham,51029,Central Region,17137,37.580161,-78.485095
+Virginia,Campbell,51031,Southwest Region,55629,37.261518,-79.169047
+Virginia,Caroline,51033,Northwest Region,34413,38.0087,-77.438652
+Virginia,Carroll,51035,Southwest Region,29299,36.713036,-80.762136
+Virginia,Charles City,51036,Central Region,6623,37.383394,-77.101446
+Virginia,Charlotte,51037,Central Region,11401,37.02206,-78.630278
+Virginia,Chesterfield,51041,Central Region,397148,37.418312,-77.556155
+Virginia,Clarke,51043,Northwest Region,15609,39.129417,-77.987382
+Virginia,Craig,51045,Southwest Region,4800,37.47542,-80.173756
+Virginia,Culpeper,51047,Northwest Region,57666,38.498243,-77.999051
+Virginia,Cumberland,51049,Central Region,10352,37.481359,-78.258673
+Virginia,Dickenson,51051,Southwest Region,13236,37.143369,-82.378751
+Virginia,Dinwiddie,51053,Central Region,28896,37.135652,-77.56051
+Virginia,Essex,51057,Eastern Region,10654,37.908781,-76.901329
+Virginia,Fairfax,51059,Northern Region,1167873,38.844726,-77.25911
+Virginia,Fauquier,51061,Northwest Region,76503,38.695515,-77.774094
+Virginia,Floyd,51063,Southwest Region,15789,36.943205,-80.342366
+Virginia,Fluvanna,51065,Northwest Region,28975,37.888642,-78.301835
+Virginia,Franklin,51067,Southwest Region,55526,37.02094,-79.857581
+Virginia,Frederick,51069,Northwest Region,99955,39.166263,-78.188362
+Virginia,Giles,51071,Southwest Region,16564,37.318524,-80.717789
+Virginia,Gloucester,51073,Eastern Region,40097,37.37631,-76.529483
+Virginia,Goochland,51075,Central Region,29187,37.70005,-77.83757
+Virginia,Grayson,51077,Southwest Region,15230,36.645604,-81.114627
+Virginia,Greene,51079,Northwest Region,21958,38.250643,-78.419667
+Virginia,Greensville,51081,Central Region,11181,36.723794,-77.536797
+Virginia,Halifax,51083,Central Region,33447,36.748512,-78.926925
+Virginia,Hanover,51085,Central Region,116423,37.686944,-77.418063
+Virginia,Henrico,51087,Central Region,342775,37.604639,-77.498572
+Virginia,Henry,51089,Southwest Region,49242,36.6901,-79.902329
+Virginia,Highland,51091,Northwest Region,2318,38.386566,-79.570507
+Virginia,Isle of Wight,51093,Eastern Region,41321,36.92455,-76.644703
+Virginia,James City,51095,Eastern Region,83326,37.297936,-76.75988
+Virginia,King and Queen,51097,Eastern Region,6743,37.69798,-76.891199
+Virginia,King George,51099,Northwest Region,29646,38.290179,-77.163647
+Virginia,King William,51101,Eastern Region,19617,37.705655,-77.062634
+Virginia,Lancaster,51103,Eastern Region,10995,37.703954,-76.435886
+Virginia,Lee,51105,Southwest Region,21642,36.714437,-83.102612
+Virginia,Loudoun,51107,Northern Region,449749,39.034341,-77.51754
+Virginia,Louisa,51109,Northwest Region,42924,37.982264,-77.971413
+Virginia,Lunenburg,51111,Central Region,12058,36.970037,-78.216617
+Virginia,Madison,51113,Northwest Region,14237,38.376095,-78.234462
+Virginia,Mathews,51115,Eastern Region,8529,37.445239,-76.342339
+Virginia,Mecklenburg,51117,Central Region,30747,36.690417,-78.318472
+Virginia,Middlesex,51119,Eastern Region,10841,37.601288,-76.503852
+Virginia,Montgomery,51121,Southwest Region,98434,37.189478,-80.413551
+Virginia,Nelson,51125,Northwest Region,14920,37.812328,-78.87302
+Virginia,New Kent,51127,Central Region,28022,37.497961,-77.041127
+Virginia,Northampton,51131,Eastern Region,11879,37.388365,-75.919193
+Virginia,Northumberland,51133,Eastern Region,12557,37.888285,-76.408327
+Virginia,Nottoway,51135,Central Region,15796,37.1463,-78.078841
+Virginia,Orange,51137,Northwest Region,40083,38.271901,-77.954737
+Virginia,Page,51139,Northwest Region,23762,38.60454,-78.500572
+Virginia,Patrick,51141,Southwest Region,17424,36.654401,-80.284499
+Virginia,Pittsylvania,51143,Southwest Region,59490,36.76981,-79.411183
+Virginia,Powhatan,51145,Central Region,32591,37.54288,-77.875784
+Virginia,Prince Edward,51147,Central Region,22391,37.257792,-78.422205
+Virginia,Prince George,51149,Central Region,43936,37.219071,-77.300134
+Virginia,Prince William,51153,Northern Region,502966,38.691881,-77.411563
+Virginia,Pulaski,51155,Southwest Region,33586,37.082088,-80.703764
+Virginia,Rappahannock,51157,Northwest Region,7439,38.695715,-78.123809
+Virginia,Richmond,51159,Eastern Region,9294,37.947361,-76.716497
+Virginia,Roanoke,51161,Southwest Region,97150,37.270592,-79.990218
+Virginia,Rockbridge,51163,Northwest Region,22663,37.787711,-79.427154
+Virginia,Rockingham,51165,Northwest Region,89316,38.452246,-78.83815
+Virginia,Russell,51167,Southwest Region,25332,36.935321,-82.086825
+Virginia,Scott,51169,Southwest Region,21200,36.683147,-82.596616
+Virginia,Shenandoah,51171,Northwest Region,45839,38.870724,-78.526715
+Virginia,Smyth,51173,Southwest Region,28882,36.828217,-81.574516
+Virginia,Southampton,51175,Eastern Region,18110,36.717292,-77.067406
+Virginia,Spotsylvania,51177,Northwest Region,155388,38.238583,-77.569152
+Virginia,Stafford,51179,Northwest Region,170803,38.415146,-77.45027
+Virginia,Surry,51181,Central Region,6603,37.116405,-76.868309
+Virginia,Sussex,51183,Central Region,10755,36.973226,-77.212078
+Virginia,Tazewell,51185,Southwest Region,38635,37.146681,-81.564501
+Virginia,Warren,51187,Northwest Region,42740,38.927717,-78.178302
+Virginia,Washington,51191,Southwest Region,53898,36.702853,-81.972673
+Virginia,Westmoreland,51193,Eastern Region,19715,38.160791,-76.854228
+Virginia,Wise,51195,Southwest Region,34824,36.951164,-82.612989
+Virginia,Wythe,51197,Southwest Region,27983,36.919638,-81.06853
+Virginia,York,51199,Eastern Region,71374,37.174598,-76.495318
+Virginia,Alexandria city,51510,Northern Region,160662,38.819775,-77.091035
+Virginia,Bristol city,51520,Southwest Region,16418,36.610521,-82.169169
+Virginia,Buena Vista city,51530,Northwest Region,6672,37.733971,-79.352679
+Virginia,Charlottesville city,51540,Northwest Region,44388,38.033197,-78.490351
+Virginia,Chesapeake city,51550,Eastern Region,255332,36.755679,-76.282736
+Virginia,Colonial Heights city,51570,Central Region,18738,37.264114,-77.401819
+Virginia,Covington city,51580,Southwest Region,5680,37.781159,-79.989386
+Virginia,Danville city,51590,Southwest Region,41647,36.591483,-79.409217
+Virginia,Emporia city,51595,Central Region,5447,36.692193,-77.541334
+Virginia,Fairfax city,51600,Northern Region,26772,38.851844,-77.302407
+Virginia,Falls Church city,51610,Northern Region,15159,38.883587,-77.174338
+Virginia,Franklin city,51620,Eastern Region,8478,36.679019,-76.937037
+Virginia,Fredericksburg city,51630,Northwest Region,30393,38.299101,-77.483494
+Virginia,Galax city,51640,Southwest Region,6670,36.666194,-80.918852
+Virginia,Hampton city,51650,Eastern Region,137315,37.043069,-76.367924
+Virginia,Harrisonburg city,51660,Northwest Region,50839,38.4408,-78.868276
+Virginia,Hopewell city,51670,Central Region,23261,37.289394,-77.305511
+Virginia,Lexington city,51678,Northwest Region,7769,37.784392,-79.443722
+Virginia,Lynchburg city,51680,Southwest Region,81347,37.39283,-79.190579
+Virginia,Manassas city,51683,Northern Region,44332,38.75274,-77.475101
+Virginia,Manassas Park city,51685,Northern Region,16560,38.772165,-77.448688
+Virginia,Martinsville city,51690,Southwest Region,13849,36.682806,-79.863773
+Virginia,Newport News city,51700,Eastern Region,183230,37.090511,-76.496261
+Virginia,Norfolk city,51710,Eastern Region,231013,36.896214,-76.260623
+Virginia,Norton city,51720,Southwest Region,3477,36.937981,-82.623258
+Virginia,Petersburg city,51730,Central Region,33734,37.209954,-77.395423
+Virginia,Poquoson city,51735,Eastern Region,13292,37.131572,-76.381528
+Virginia,Portsmouth city,51740,Eastern Region,96777,36.833211,-76.35284
+Virginia,Radford city,51750,Southwest Region,17243,37.128256,-80.559565
+Virginia,Richmond city,51760,Central Region,237257,37.535453,-77.466456
+Virginia,Roanoke city,51770,Southwest Region,99111,37.27853,-79.96024
+Virginia,Salem city,51775,Southwest Region,25816,37.286907,-80.056262
+Virginia,Staunton city,51790,Northwest Region,26801,38.157632,-79.07724
+Virginia,Suffolk city,51800,Eastern Region,104699,36.781867,-76.551079
+Virginia,Virginia Beach city,51810,Eastern Region,453737,36.821388,-76.100566
+Virginia,Waynesboro city,51820,Northwest Region,23951,38.072102,-78.898326
+Virginia,Williamsburg city,51830,Eastern Region,15861,37.275238,-76.710426
+Virginia,Winchester city,51840,Northwest Region,28272,39.174971,-78.170677
+Washington,Adams,53001,Adams,21488,46.864934,-119.031492
+Washington,Asotin,53003,Asotin,22545,46.388404,-117.06785
+Washington,Benton,53005,Benton,221722,46.229857,-119.276673
+Washington,Chelan,53007,Chelan,81941,47.530181,-120.344656
+Washington,Clallam,53009,Clallam,78202,48.094969,-123.436581
+Washington,Clark,53011,Clark,532119,45.680599,-122.56244
+Washington,Columbia,53013,Columbia,4141,46.323102,-117.976206
+Washington,Cowlitz,53015,Cowlitz,114885,46.135463,-122.894833
+Washington,Douglas,53017,Douglas,46473,47.504279,-120.178914
+Washington,Ferry,53019,Ferry,7517,48.617553,-118.520753
+Washington,Franklin,53021,Franklin,102612,46.303471,-119.125303
+Washington,Garfield,53023,Garfield,2416,46.472066,-117.577877
+Washington,Grant,53025,Grant,105727,47.14473,-119.466088
+Washington,Grays Harbor,53027,Grays Harbor,78144,46.991256,-123.767517
+Washington,Island,53029,Island,85657,48.2063,-122.576951
+Washington,Jefferson,53031,Jefferson,33970,48.010517,-122.820477
+Washington,King,53033,King,2344939,47.550488,-122.230405
+Washington,Kitsap,53035,Kitsap,283374,47.612218,-122.63287
+Washington,Kittitas,53037,Kittitas,48803,47.051833,-120.630456
+Washington,Klickitat,53039,Klickitat,24331,45.79839,-121.146148
+Washington,Lewis,53041,Lewis,88062,46.61892,-122.839231
+Washington,Lincoln,53043,Lincoln,11982,47.638472,-118.324539
+Washington,Mason,53045,Mason,71165,47.288559,-123.034441
+Washington,Okanogan,53047,Okanogan,45230,48.446072,-119.591995
+Washington,Pacific,53049,Pacific,24357,46.524578,-123.904809
+Washington,Pend Oreille,53051,Pend Oreille,14457,48.281535,-117.224181
+Washington,Pierce,53053,Pierce,946288,47.177735,-122.407463
+Washington,San Juan,53055,San Juan,18577,48.575232,-122.979166
+Washington,Skagit,53057,Skagit,132975,48.4668,-122.33534
+Washington,Skamania,53059,Skamania,12669,45.688621,-121.93421
+Washington,Snohomish,53061,Snohomish,870656,47.927544,-122.188806
+Washington,Spokane,53063,Spokane,558344,47.680212,-117.368939
+Washington,Stevens,53065,Stevens,49668,48.277695,-117.812987
+Washington,Thurston,53067,Thurston,304261,47.00087,-122.836576
+Washington,Wahkiakum,53069,Wahkiakum,4873,46.236473,-123.426151
+Washington,Walla Walla,53071,Walla Walla,62361,46.077907,-118.391181
+Washington,Whatcom,53073,Whatcom,236392,48.82321,-122.487638
+Washington,Whitman,53075,Whitman,48512,46.793601,-117.21808
+Washington,Yakima,53077,Yakima,259185,46.519342,-120.42159
+West Virginia,Barbour,54001,Barbour,15414,39.110076,-80.004391
+West Virginia,Berkeley,54003,Berkeley,139522,39.458843,-77.98117
+West Virginia,Boone,54005,Boone,20251,38.05644,-81.757507
+West Virginia,Braxton,54007,Braxton,11885,38.691905,-80.723592
+West Virginia,Brooke,54009,Brooke,21142,40.309452,-80.585926
+West Virginia,Cabell,54011,Cabell,91183,38.413593,-82.335182
+West Virginia,Calhoun,54013,Calhoun,5978,38.852608,-81.104396
+West Virginia,Clay,54015,Clay,7538,38.471941,-81.09932
+West Virginia,Doddridge,54017,Doddridge,7634,39.285261,-80.721305
+West Virginia,Fayette,54019,Fayette,38165,38.032534,-81.129034
+West Virginia,Gilmer,54021,Gilmer,7085,38.923122,-80.826516
+West Virginia,Grant,54023,Grant,11041,39.058737,-79.16103
+West Virginia,Greenbrier,54025,Greenbrier,31578,37.854476,-80.490891
+West Virginia,Hampshire,54027,Hampshire,24105,39.329412,-78.610531
+West Virginia,Hancock,54029,Hancock,27729,40.477168,-80.568865
+West Virginia,Hardy,54031,Hardy,14337,39.039184,-78.88137
+West Virginia,Harrison,54033,Harrison,64221,39.287852,-80.338827
+West Virginia,Jackson,54035,Jackson,27450,38.83984,-81.713096
+West Virginia,Jefferson,54037,Jefferson,63102,39.313836,-77.847631
+West Virginia,Kanawha,54039,Kanawha,172381,38.363316,-81.658246
+West Virginia,Lewis,54041,Lewis,16394,39.034218,-80.4678
+West Virginia,Lincoln,54043,Lincoln,19177,38.201811,-82.066388
+West Virginia,Logan,54045,Logan,30375,37.856159,-81.972493
+West Virginia,McDowell,54047,McDowell,16878,37.396396,-81.656256
+West Virginia,Marion,54049,Marion,55584,39.484338,-80.178811
+West Virginia,Marshall,54051,Marshall,29159,39.928298,-80.704828
+West Virginia,Mason,54053,Mason,24707,38.827547,-82.058308
+West Virginia,Mercer,54055,Mercer,57503,37.352588,-81.138228
+West Virginia,Mineral,54057,Mineral,26792,39.46477,-78.909653
+West Virginia,Mingo,54059,Mingo,21455,37.704029,-82.153272
+West Virginia,Monongalia,54061,Monongalia,107991,39.636527,-79.956836
+West Virginia,Monroe,54063,Monroe,12491,37.524766,-80.641965
+West Virginia,Morgan,54065,Morgan,18027,39.580983,-78.223029
+West Virginia,Nicholas,54067,Nicholas,23848,38.278413,-80.77232
+West Virginia,Ohio,54069,Ohio,40496,40.078539,-80.672291
+West Virginia,Pendleton,54071,Pendleton,5826,38.672348,-79.337977
+West Virginia,Pleasants,54073,Pleasants,7338,39.383391,-81.192758
+West Virginia,Pocahontas,54075,Pocahontas,7602,38.286975,-80.021443
+West Virginia,Preston,54077,Preston,34004,39.50551,-79.669791
+West Virginia,Putnam,54079,Putnam,56885,38.474402,-81.929372
+West Virginia,Raleigh,54081,Raleigh,71775,37.77054,-81.200033
+West Virginia,Randolph,54083,Randolph,26882,38.870878,-79.872452
+West Virginia,Ritchie,54085,Ritchie,8034,39.217711,-81.041532
+West Virginia,Roane,54087,Roane,13317,38.728527,-81.345745
+West Virginia,Summers,54089,Summers,11532,37.665228,-80.849424
+West Virginia,Taylor,54091,Taylor,16287,39.33862,-80.066874
+West Virginia,Tucker,54093,Tucker,6540,39.110662,-79.602086
+West Virginia,Tyler,54095,Tyler,7881,39.51456,-80.930534
+West Virginia,Upshur,54097,Upshur,23758,38.954081,-80.228505
+West Virginia,Wayne,54099,Wayne,37309,38.267338,-82.494193
+West Virginia,Webster,54101,Webster,7760,38.469754,-80.476189
+West Virginia,Wetzel,54103,Wetzel,13734,39.630012,-80.768843
+West Virginia,Wirt,54105,Wirt,4879,39.05422,-81.394474
+West Virginia,Wood,54107,Wood,82385,39.266981,-81.530587
+West Virginia,Wyoming,54109,Wyoming,19801,37.628585,-81.567271
+Wisconsin,Adams,55001,Adams,21752,43.946194,-89.78312
+Wisconsin,Ashland,55003,Ashland,16203,46.475919,-90.785419
+Wisconsin,Barron,55005,Barron,46484,45.437002,-91.815142
+Wisconsin,Bayfield,55007,Bayfield,16787,46.594106,-91.104441
+Wisconsin,Brown,55009,Brown,275803,44.497155,-88.034145
+Wisconsin,Buffalo,55011,Buffalo,13318,44.380158,-91.74144
+Wisconsin,Burnett,55013,Burnett,17223,45.836891,-92.403811
+Wisconsin,Calumet,55015,Calumet,53982,44.152617,-88.262936
+Wisconsin,Chippewa,55017,Chippewa,67614,44.984928,-91.328087
+Wisconsin,Clark,55019,Clark,35052,44.78814,-90.550998
+Wisconsin,Columbia,55021,Columbia,58132,43.460151,-89.366154
+Wisconsin,Crawford,55023,Crawford,15910,43.165384,-91.005118
+Wisconsin,Dane,55025,Dane,590375,43.07564,-89.395501
+Wisconsin,Dodge,55027,Dodge,89097,43.435904,-88.713062
+Wisconsin,Door,55029,Door,30616,44.915074,-87.335769
+Wisconsin,Douglas,55031,Douglas,43990,46.628582,-92.01483
+Wisconsin,Dunn,55033,Dunn,46223,44.914658,-91.892915
+Wisconsin,Eau Claire,55035,Eau Claire,109033,44.790208,-91.454792
+Wisconsin,Florence,55037,Florence,4748,45.853651,-88.244316
+Wisconsin,Fond du Lac,55039,Fond du Lac,104669,43.765547,-88.487004
+Wisconsin,Forest,55041,Forest,9574,45.563411,-88.812092
+Wisconsin,Grant,55043,Grant,52446,42.827213,-90.612643
+Wisconsin,Green,55045,Green,37227,42.673838,-89.575106
+Wisconsin,Green Lake,55047,Green Lake,19305,43.845067,-89.014675
+Wisconsin,Iowa,55049,Iowa,23951,42.981998,-90.12223
+Wisconsin,Iron,55051,Iron,6127,46.343183,-90.189954
+Wisconsin,Jackson,55053,Jackson,20999,44.320677,-90.903038
+Wisconsin,Jefferson,55055,Jefferson,86505,43.040342,-88.785594
+Wisconsin,Juneau,55057,Juneau,26649,43.843115,-90.09764
+Wisconsin,Kenosha,55059,Kenosha,168448,42.572393,-87.924047
+Wisconsin,Kewaunee,55061,Kewaunee,20758,44.527818,-87.591703
+Wisconsin,La Crosse,55063,La Crosse,121339,43.861018,-91.208863
+Wisconsin,Lafayette,55065,Lafayette,17478,42.663323,-90.140565
+Wisconsin,Langlade,55067,Langlade,19534,45.185054,-89.104985
+Wisconsin,Lincoln,55069,Lincoln,28403,45.288548,-89.686454
+Wisconsin,Manitowoc,55071,Manitowoc,81710,44.10361,-87.724344
+Wisconsin,Marathon,55073,Marathon,139432,44.907455,-89.707823
+Wisconsin,Marinette,55075,Marinette,42574,45.219097,-87.848007
+Wisconsin,Marquette,55077,Marquette,15927,43.810948,-89.407897
+Wisconsin,Menominee,55078,Menominee,4199,44.912634,-88.635691
+Wisconsin,Milwaukee,55079,Milwaukee,924216,43.031416,-87.959526
+Wisconsin,Monroe,55081,Monroe,46572,43.942578,-90.644211
+Wisconsin,Oconto,55083,Oconto,40195,44.895367,-88.146318
+Wisconsin,Oneida,55085,Oneida,38131,45.71099,-89.493946
+Wisconsin,Outagamie,55087,Outagamie,195894,44.308666,-88.401368
+Wisconsin,Ozaukee,55089,Ozaukee,94346,43.31881,-87.950093
+Wisconsin,Pepin,55091,Pepin,7513,44.591768,-91.987424
+Wisconsin,Pierce,55093,Pierce,43519,44.77335,-92.547747
+Wisconsin,Polk,55095,Polk,45803,45.404946,-92.481404
+Wisconsin,Portage,55097,Portage,71943,44.498026,-89.526076
+Wisconsin,Price,55099,Price,13988,45.724359,-90.39805
+Wisconsin,Racine,55101,Racine,198919,42.735037,-87.928046
+Wisconsin,Richland,55103,Richland,17036,43.350268,-90.390394
+Wisconsin,Rock,55105,Rock,166472,42.65481,-89.037935
+Wisconsin,Rusk,55107,Rusk,14146,45.44497,-91.130594
+Wisconsin,St. Croix,55109,St. Croix,98276,45.017968,-92.580626
+Wisconsin,Sauk,55111,Sauk,66652,43.449264,-89.868041
+Wisconsin,Sawyer,55113,Sawyer,18846,45.938054,-91.345247
+Wisconsin,Shawano,55115,Shawano,41560,44.786908,-88.681002
+Wisconsin,Sheboygan,55117,Sheboygan,118047,43.733622,-87.819076
+Wisconsin,Taylor,55119,Taylor,20118,45.172334,-90.408593
+Wisconsin,Trempealeau,55121,Trempealeau,31171,44.287418,-91.363458
+Wisconsin,Vernon,55123,Vernon,31443,43.605271,-90.835696
+Wisconsin,Vilas,55125,Vilas,23761,45.988218,-89.496963
+Wisconsin,Walworth,55127,Walworth,106127,42.662934,-88.540338
+Wisconsin,Washburn,55129,Washburn,17087,45.848159,-91.835392
+Wisconsin,Washington,55131,Washington,139238,43.345574,-88.216407
+Wisconsin,Waukesha,55133,Waukesha,417210,43.03596,-88.236186
+Wisconsin,Waupaca,55135,Waupaca,51461,44.432697,-88.937028
+Wisconsin,Waushara,55137,Waushara,25223,44.101477,-89.225784
+Wisconsin,Winnebago,55139,Winnebago,174218,44.101514,-88.540906
+Wisconsin,Wood,55141,Wood,74060,44.478457,-89.962546
+Wyoming,Albany,56001,Albany,38558,41.313442,-105.596073
+Wyoming,Big Horn,56003,Big Horn,12024,44.635296,-108.250971
+Wyoming,Campbell,56005,Campbell,48145,44.257046,-105.495519
+Wyoming,Carbon,56007,Carbon,14013,41.659869,-107.078124
+Wyoming,Converse,56009,Converse,13824,42.788528,-105.520738
+Wyoming,Crook,56011,Crook,7852,44.434922,-104.619744
+Wyoming,Fremont,56013,Fremont,39464,43.010698,-108.609469
+Wyoming,Goshen,56015,Goshen,12640,42.050142,-104.220172
+Wyoming,Hot Springs,56017,Hot Springs,4600,43.661523,-108.232641
+Wyoming,Johnson,56019,Johnson,8908,44.288278,-106.695709
+Wyoming,Laramie,56021,Laramie,102938,41.153937,-104.771336
+Wyoming,Lincoln,56023,Lincoln,21180,42.648291,-110.872872
+Wyoming,Natrona,56025,Natrona,80526,42.842184,-106.335315
+Wyoming,Niobrara,56027,Niobrara,2341,42.810897,-104.450987
+Wyoming,Park,56029,Park,31171,44.614008,-108.97254
+Wyoming,Platte,56031,Platte,8634,42.106509,-104.929825
+Wyoming,Sheridan,56033,Sheridan,33241,44.780986,-106.977846
+Wyoming,Sublette,56035,Sublette,8929,42.807278,-109.943507
+Wyoming,Sweetwater,56037,Sweetwater,41267,41.580564,-109.302521
+Wyoming,Teton,56039,Teton,23333,43.491744,-110.785815
+Wyoming,Uinta,56041,Uinta,20728,41.271502,-110.760395
+Wyoming,Washakie,56043,Washakie,7597,44.012223,-107.905059
+Wyoming,Weston,56045,Weston,6840,43.908449,-104.304384

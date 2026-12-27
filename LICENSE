@@ -1,0 +1,22 @@
+Data in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+Full text of the license: https://creativecommons.org/licenses/by/4.0/legalcode
+
+If you use the data, name the authors of this repository and the source of the
+data that you use:
+
+- inputs/measles_reports_by_area_and_week.csv and the reported cases in
+  figures/figure_model_fit.csv and results/states_one_team_week.csv are derived
+  from "JHU Measles Tracking Team Data Repository at Johns Hopkins University",
+  copyright Johns Hopkins University 2025, licensed under CC BY 4.0,
+  https://github.com/CSSEGISandData/measles_data. README.md lists the changes.
+  The Texas counts of four Fridays in March 2025 come from tables of the state of
+  Texas, as README.md explains.
+- inputs/counties.csv and inputs/indiana_neighborhoods.csv are derived from data
+  of the U.S. Census Bureau. inputs/indiana_school_sites.csv is derived from data
+  of the National Center for Education Statistics. These sources are works of the
+  U.S. government.
+
+The files that sources.csv marks as not in this repository are not covered by
+this license. The terms of their publishers apply.

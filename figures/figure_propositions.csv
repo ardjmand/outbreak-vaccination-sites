@@ -1,0 +1,441 @@
+panel,line,protected_week_or_phase,averted_percent_or_relative_value
+a,"limit, 20% protected",1,20
+a,"limit, 20% protected",2,36
+a,"limit, 20% protected",3,48.8
+a,"limit, 20% protected",4,59.04
+a,"limit, 20% protected",5,67.232
+a,"limit, 20% protected",6,73.786
+a,"limit, 20% protected",7,79.028
+a,"limit, 20% protected",8,83.223
+a,"limit, 20% protected",9,86.578
+a,"limit, 20% protected",10,89.263
+a,"limit, 20% protected",11,91.41
+a,"limit, 20% protected",12,93.128
+a,"limit, 20% protected",13,94.502
+a,"limit, 20% protected",14,95.602
+a,"limit, 20% protected",15,96.482
+a,"limit, 20% protected",16,97.185
+a,"limit, 20% protected",17,97.748
+a,"limit, 20% protected",18,98.199
+a,"limit, 20% protected",19,98.559
+a,"limit, 20% protected",20,98.847
+a,"limit, 20% protected",21,99.078
+a,"limit, 20% protected",22,99.262
+a,"full protection, 20% protected",1,20
+a,"full protection, 20% protected",2,24.669
+a,"full protection, 20% protected",3,30.217
+a,"full protection, 20% protected",4,34.173
+a,"full protection, 20% protected",5,37.264
+a,"full protection, 20% protected",6,39.802
+a,"full protection, 20% protected",7,41.727
+a,"full protection, 20% protected",8,43.284
+a,"full protection, 20% protected",9,44.519
+a,"full protection, 20% protected",10,45.511
+a,"full protection, 20% protected",11,46.308
+a,"full protection, 20% protected",12,46.95
+a,"full protection, 20% protected",13,47.47
+a,"full protection, 20% protected",14,47.89
+a,"full protection, 20% protected",15,48.23
+a,"full protection, 20% protected",16,48.506
+a,"full protection, 20% protected",17,48.731
+a,"full protection, 20% protected",18,48.913
+a,"full protection, 20% protected",19,49.061
+a,"full protection, 20% protected",20,49.182
+a,"full protection, 20% protected",21,49.28
+a,"full protection, 20% protected",22,49.36
+a,"limit, 40% protected",1,40
+a,"limit, 40% protected",2,64
+a,"limit, 40% protected",3,78.4
+a,"limit, 40% protected",4,87.04
+a,"limit, 40% protected",5,92.224
+a,"limit, 40% protected",6,95.334
+a,"limit, 40% protected",7,97.201
+a,"limit, 40% protected",8,98.32
+a,"limit, 40% protected",9,98.992
+a,"limit, 40% protected",10,99.395
+a,"limit, 40% protected",11,99.637
+a,"limit, 40% protected",12,99.782
+a,"limit, 40% protected",13,99.869
+a,"limit, 40% protected",14,99.922
+a,"limit, 40% protected",15,99.953
+a,"limit, 40% protected",16,99.972
+a,"limit, 40% protected",17,99.983
+a,"limit, 40% protected",18,99.99
+a,"limit, 40% protected",19,99.994
+a,"limit, 40% protected",20,99.996
+a,"limit, 40% protected",21,99.998
+a,"limit, 40% protected",22,99.999
+a,"full protection, 40% protected",1,40
+a,"full protection, 40% protected",2,47.111
+a,"full protection, 40% protected",3,55.465
+a,"full protection, 40% protected",4,61.006
+a,"full protection, 40% protected",5,65.065
+a,"full protection, 40% protected",6,68.298
+a,"full protection, 40% protected",7,70.602
+a,"full protection, 40% protected",8,72.414
+a,"full protection, 40% protected",9,73.809
+a,"full protection, 40% protected",10,74.901
+a,"full protection, 40% protected",11,75.764
+a,"full protection, 40% protected",12,76.447
+a,"full protection, 40% protected",13,76.992
+a,"full protection, 40% protected",14,77.428
+a,"full protection, 40% protected",15,77.778
+a,"full protection, 40% protected",16,78.06
+a,"full protection, 40% protected",17,78.288
+a,"full protection, 40% protected",18,78.472
+a,"full protection, 40% protected",19,78.622
+a,"full protection, 40% protected",20,78.743
+a,"full protection, 40% protected",21,78.841
+a,"full protection, 40% protected",22,78.921
+b,15 weeks left,-1,2.88567
+b,15 weeks left,-0.99,2.84505
+b,15 weeks left,-0.98,2.80482
+b,15 weeks left,-0.97,2.76496
+b,15 weeks left,-0.96,2.72547
+b,15 weeks left,-0.95,2.68635
+b,15 weeks left,-0.94,2.64761
+b,15 weeks left,-0.93,2.60924
+b,15 weeks left,-0.92,2.57123
+b,15 weeks left,-0.91,2.53359
+b,15 weeks left,-0.9,2.49632
+b,15 weeks left,-0.89,2.4594
+b,15 weeks left,-0.88,2.42285
+b,15 weeks left,-0.87,2.38666
+b,15 weeks left,-0.86,2.35082
+b,15 weeks left,-0.85,2.31534
+b,15 weeks left,-0.84,2.28022
+b,15 weeks left,-0.83,2.24544
+b,15 weeks left,-0.82,2.21102
+b,15 weeks left,-0.81,2.17694
+b,15 weeks left,-0.8,2.14322
+b,15 weeks left,-0.79,2.10983
+b,15 weeks left,-0.78,2.07679
+b,15 weeks left,-0.77,2.0441
+b,15 weeks left,-0.76,2.01174
+b,15 weeks left,-0.75,1.97972
+b,15 weeks left,-0.74,1.94804
+b,15 weeks left,-0.73,1.91669
+b,15 weeks left,-0.72,1.88568
+b,15 weeks left,-0.71,1.855
+b,15 weeks left,-0.7,1.82465
+b,15 weeks left,-0.69,1.79462
+b,15 weeks left,-0.68,1.76492
+b,15 weeks left,-0.67,1.73555
+b,15 weeks left,-0.66,1.7065
+b,15 weeks left,-0.65,1.67777
+b,15 weeks left,-0.64,1.64936
+b,15 weeks left,-0.63,1.62127
+b,15 weeks left,-0.62,1.5935
+b,15 weeks left,-0.61,1.56604
+b,15 weeks left,-0.6,1.53889
+b,15 weeks left,-0.59,1.51205
+b,15 weeks left,-0.58,1.48553
+b,15 weeks left,-0.57,1.45931
+b,15 weeks left,-0.56,1.43339
+b,15 weeks left,-0.55,1.40778
+b,15 weeks left,-0.54,1.38247
+b,15 weeks left,-0.53,1.35747
+b,15 weeks left,-0.52,1.33276
+b,15 weeks left,-0.51,1.30835
+b,15 weeks left,-0.5,1.28423
+b,15 weeks left,-0.49,1.26041
+b,15 weeks left,-0.48,1.23688
+b,15 weeks left,-0.47,1.21364
+b,15 weeks left,-0.46,1.19069
+b,15 weeks left,-0.45,1.16802
+b,15 weeks left,-0.44,1.14564
+b,15 weeks left,-0.43,1.12354
+b,15 weeks left,-0.42,1.10173
+b,15 weeks left,-0.41,1.08019
+b,15 weeks left,-0.4,1.05894
+b,15 weeks left,-0.39,1.03795
+b,15 weeks left,-0.38,1.01725
+b,15 weeks left,-0.37,0.996815
+b,15 weeks left,-0.36,0.976652
+b,15 weeks left,-0.35,0.956759
+b,15 weeks left,-0.34,0.937134
+b,15 weeks left,-0.33,0.917774
+b,15 weeks left,-0.32,0.898679
+b,15 weeks left,-0.31,0.879846
+b,15 weeks left,-0.3,0.861273
+b,15 weeks left,-0.29,0.84296
+b,15 weeks left,-0.28,0.824904
+b,15 weeks left,-0.27,0.807103
+b,15 weeks left,-0.26,0.789556
+b,15 weeks left,-0.25,0.772261
+b,15 weeks left,-0.24,0.755216
+b,15 weeks left,-0.23,0.738419
+b,15 weeks left,-0.22,0.721869
+b,15 weeks left,-0.21,0.705565
+b,15 weeks left,-0.2,0.689503
+b,15 weeks left,-0.19,0.673683
+b,15 weeks left,-0.18,0.658102
+b,15 weeks left,-0.17,0.64276
+b,15 weeks left,-0.16,0.627654
+b,15 weeks left,-0.15,0.612782
+b,15 weeks left,-0.14,0.598143
+b,15 weeks left,-0.13,0.583734
+b,15 weeks left,-0.12,0.569555
+b,15 weeks left,-0.11,0.555604
+b,15 weeks left,-0.1,0.541878
+b,15 weeks left,-0.09,0.528376
+b,15 weeks left,-0.08,0.515096
+b,15 weeks left,-0.07,0.502037
+b,15 weeks left,-0.06,0.489196
+b,15 weeks left,-0.05,0.476572
+b,15 weeks left,-0.04,0.464163
+b,15 weeks left,-0.03,0.451967
+b,15 weeks left,-0.02,0.439983
+b,15 weeks left,-0.01,0.428209
+b,15 weeks left,0,0.416643
+b,15 weeks left,0.01,0.405283
+b,15 weeks left,0.02,0.394128
+b,15 weeks left,0.03,0.383175
+b,15 weeks left,0.04,0.372424
+b,15 weeks left,0.05,0.361871
+b,15 weeks left,0.06,0.351516
+b,15 weeks left,0.07,0.341357
+b,15 weeks left,0.08,0.331391
+b,15 weeks left,0.09,0.321617
+b,15 weeks left,0.1,0.312034
+b,15 weeks left,0.11,0.30264
+b,15 weeks left,0.12,0.293432
+b,15 weeks left,0.13,0.284409
+b,15 weeks left,0.14,0.275569
+b,15 weeks left,0.15,0.26691
+b,15 weeks left,0.16,0.258432
+b,15 weeks left,0.17,0.250131
+b,15 weeks left,0.18,0.242006
+b,15 weeks left,0.19,0.234055
+b,15 weeks left,0.2,0.226277
+b,15 weeks left,0.21,0.218669
+b,15 weeks left,0.22,0.21123
+b,15 weeks left,0.23,0.203959
+b,15 weeks left,0.24,0.196852
+b,15 weeks left,0.25,0.189909
+b,15 weeks left,0.26,0.183128
+b,15 weeks left,0.27,0.176507
+b,15 weeks left,0.28,0.170043
+b,15 weeks left,0.29,0.163736
+b,15 weeks left,0.3,0.157584
+b,15 weeks left,0.31,0.151583
+b,15 weeks left,0.32,0.145734
+b,15 weeks left,0.33,0.140034
+b,15 weeks left,0.34,0.134481
+b,15 weeks left,0.35,0.129074
+b,15 weeks left,0.36,0.123809
+b,15 weeks left,0.37,0.118687
+b,15 weeks left,0.38,0.113705
+b,15 weeks left,0.39,0.108861
+b,15 weeks left,0.4,0.104153
+b,15 weeks left,0.41,0.099579
+b,15 weeks left,0.42,0.095138
+b,15 weeks left,0.43,0.090828
+b,15 weeks left,0.44,0.086647
+b,15 weeks left,0.45,0.082593
+b,15 weeks left,0.46,0.078664
+b,15 weeks left,0.47,0.074858
+b,15 weeks left,0.48,0.071174
+b,15 weeks left,0.49,0.06761
+b,15 weeks left,0.5,0.064164
+b,15 weeks left,0.51,0.060834
+b,15 weeks left,0.52,0.057618
+b,15 weeks left,0.53,0.054514
+b,15 weeks left,0.54,0.051521
+b,15 weeks left,0.55,0.048636
+b,15 weeks left,0.56,0.045858
+b,15 weeks left,0.57,0.043185
+b,15 weeks left,0.58,0.040615
+b,15 weeks left,0.59,0.038146
+b,15 weeks left,0.6,0.035776
+b,15 weeks left,0.61,0.033503
+b,15 weeks left,0.62,0.031326
+b,15 weeks left,0.63,0.029243
+b,15 weeks left,0.64,0.027251
+b,15 weeks left,0.65,0.025348
+b,15 weeks left,0.66,0.023534
+b,15 weeks left,0.67,0.021805
+b,15 weeks left,0.68,0.020161
+b,15 weeks left,0.69,0.018598
+b,15 weeks left,0.7,0.017116
+b,15 weeks left,0.71,0.015712
+b,15 weeks left,0.72,0.014384
+b,15 weeks left,0.73,0.01313
+b,15 weeks left,0.74,0.011949
+b,15 weeks left,0.75,0.010838
+b,26 weeks left,-1,7.69793
+b,26 weeks left,-0.99,7.58435
+b,26 weeks left,-0.98,7.4719
+b,26 weeks left,-0.97,7.36057
+b,26 weeks left,-0.96,7.25035
+b,26 weeks left,-0.95,7.14125
+b,26 weeks left,-0.94,7.03324
+b,26 weeks left,-0.93,6.92633
+b,26 weeks left,-0.92,6.82052
+b,26 weeks left,-0.91,6.71579
+b,26 weeks left,-0.9,6.61214
+b,26 weeks left,-0.89,6.50957
+b,26 weeks left,-0.88,6.40807
+b,26 weeks left,-0.87,6.30763
+b,26 weeks left,-0.86,6.20824
+b,26 weeks left,-0.85,6.10991
+b,26 weeks left,-0.84,6.01263
+b,26 weeks left,-0.83,5.91639
+b,26 weeks left,-0.82,5.82118
+b,26 weeks left,-0.81,5.72701
+b,26 weeks left,-0.8,5.63385
+b,26 weeks left,-0.79,5.54172
+b,26 weeks left,-0.78,5.4506
+b,26 weeks left,-0.77,5.36048
+b,26 weeks left,-0.76,5.27137
+b,26 weeks left,-0.75,5.18325
+b,26 weeks left,-0.74,5.09612
+b,26 weeks left,-0.73,5.00998
+b,26 weeks left,-0.72,4.92482
+b,26 weeks left,-0.71,4.84063
+b,26 weeks left,-0.7,4.7574
+b,26 weeks left,-0.69,4.67514
+b,26 weeks left,-0.68,4.59384
+b,26 weeks left,-0.67,4.51348
+b,26 weeks left,-0.66,4.43407
+b,26 weeks left,-0.65,4.3556
+b,26 weeks left,-0.64,4.27806
+b,26 weeks left,-0.63,4.20145
+b,26 weeks left,-0.62,4.12577
+b,26 weeks left,-0.61,4.051
+b,26 weeks left,-0.6,3.97714
+b,26 weeks left,-0.59,3.90418
+b,26 weeks left,-0.58,3.83213
+b,26 weeks left,-0.57,3.76097
+b,26 weeks left,-0.56,3.6907
+b,26 weeks left,-0.55,3.62131
+b,26 weeks left,-0.54,3.5528
+b,26 weeks left,-0.53,3.48515
+b,26 weeks left,-0.52,3.41838
+b,26 weeks left,-0.51,3.35247
+b,26 weeks left,-0.5,3.28741
+b,26 weeks left,-0.49,3.2232
+b,26 weeks left,-0.48,3.15983
+b,26 weeks left,-0.47,3.0973
+b,26 weeks left,-0.46,3.03561
+b,26 weeks left,-0.45,2.97474
+b,26 weeks left,-0.44,2.91469
+b,26 weeks left,-0.43,2.85545
+b,26 weeks left,-0.42,2.79703
+b,26 weeks left,-0.41,2.73941
+b,26 weeks left,-0.4,2.68259
+b,26 weeks left,-0.39,2.62656
+b,26 weeks left,-0.38,2.57131
+b,26 weeks left,-0.37,2.51685
+b,26 weeks left,-0.36,2.46317
+b,26 weeks left,-0.35,2.41025
+b,26 weeks left,-0.34,2.35811
+b,26 weeks left,-0.33,2.30672
+b,26 weeks left,-0.32,2.25608
+b,26 weeks left,-0.31,2.20619
+b,26 weeks left,-0.3,2.15704
+b,26 weeks left,-0.29,2.10863
+b,26 weeks left,-0.28,2.06095
+b,26 weeks left,-0.27,2.014
+b,26 weeks left,-0.26,1.96777
+b,26 weeks left,-0.25,1.92225
+b,26 weeks left,-0.24,1.87743
+b,26 weeks left,-0.23,1.83333
+b,26 weeks left,-0.22,1.78992
+b,26 weeks left,-0.21,1.7472
+b,26 weeks left,-0.2,1.70517
+b,26 weeks left,-0.19,1.66381
+b,26 weeks left,-0.18,1.62314
+b,26 weeks left,-0.17,1.58313
+b,26 weeks left,-0.16,1.54378
+b,26 weeks left,-0.15,1.5051
+b,26 weeks left,-0.14,1.46707
+b,26 weeks left,-0.13,1.42968
+b,26 weeks left,-0.12,1.39294
+b,26 weeks left,-0.11,1.35683
+b,26 weeks left,-0.1,1.32135
+b,26 weeks left,-0.09,1.28649
+b,26 weeks left,-0.08,1.25226
+b,26 weeks left,-0.07,1.21864
+b,26 weeks left,-0.06,1.18563
+b,26 weeks left,-0.05,1.15322
+b,26 weeks left,-0.04,1.1214
+b,26 weeks left,-0.03,1.09018
+b,26 weeks left,-0.02,1.05954
+b,26 weeks left,-0.01,1.02948
+b,26 weeks left,0,1
+b,26 weeks left,0.01,0.971086
+b,26 weeks left,0.02,0.942735
+b,26 weeks left,0.03,0.914942
+b,26 weeks left,0.04,0.887701
+b,26 weeks left,0.05,0.861006
+b,26 weeks left,0.06,0.834853
+b,26 weeks left,0.07,0.809235
+b,26 weeks left,0.08,0.784147
+b,26 weeks left,0.09,0.759583
+b,26 weeks left,0.1,0.735538
+b,26 weeks left,0.11,0.712005
+b,26 weeks left,0.12,0.688981
+b,26 weeks left,0.13,0.666459
+b,26 weeks left,0.14,0.644433
+b,26 weeks left,0.15,0.622897
+b,26 weeks left,0.16,0.601848
+b,26 weeks left,0.17,0.581278
+b,26 weeks left,0.18,0.561182
+b,26 weeks left,0.19,0.541555
+b,26 weeks left,0.2,0.522391
+b,26 weeks left,0.21,0.503685
+b,26 weeks left,0.22,0.48543
+b,26 weeks left,0.23,0.467623
+b,26 weeks left,0.24,0.450256
+b,26 weeks left,0.25,0.433324
+b,26 weeks left,0.26,0.416822
+b,26 weeks left,0.27,0.400745
+b,26 weeks left,0.28,0.385086
+b,26 weeks left,0.29,0.369841
+b,26 weeks left,0.3,0.355003
+b,26 weeks left,0.31,0.340567
+b,26 weeks left,0.32,0.326528
+b,26 weeks left,0.33,0.31288
+b,26 weeks left,0.34,0.299617
+b,26 weeks left,0.35,0.286734
+b,26 weeks left,0.36,0.274226
+b,26 weeks left,0.37,0.262086
+b,26 weeks left,0.38,0.25031
+b,26 weeks left,0.39,0.238892
+b,26 weeks left,0.4,0.227826
+b,26 weeks left,0.41,0.217107
+b,26 weeks left,0.42,0.206729
+b,26 weeks left,0.43,0.196687
+b,26 weeks left,0.44,0.186975
+b,26 weeks left,0.45,0.177588
+b,26 weeks left,0.46,0.16852
+b,26 weeks left,0.47,0.159766
+b,26 weeks left,0.48,0.151319
+b,26 weeks left,0.49,0.143175
+b,26 weeks left,0.5,0.135329
+b,26 weeks left,0.51,0.127774
+b,26 weeks left,0.52,0.120504
+b,26 weeks left,0.53,0.113516
+b,26 weeks left,0.54,0.106802
+b,26 weeks left,0.55,0.100358
+b,26 weeks left,0.56,0.094178
+b,26 weeks left,0.57,0.088257
+b,26 weeks left,0.58,0.082588
+b,26 weeks left,0.59,0.077167
+b,26 weeks left,0.6,0.071988
+b,26 weeks left,0.61,0.067045
+b,26 weeks left,0.62,0.062333
+b,26 weeks left,0.63,0.057847
+b,26 weeks left,0.64,0.053581
+b,26 weeks left,0.65,0.049529
+b,26 weeks left,0.66,0.045686
+b,26 weeks left,0.67,0.042046
+b,26 weeks left,0.68,0.038604
+b,26 weeks left,0.69,0.035355
+b,26 weeks left,0.7,0.032293
+b,26 weeks left,0.71,0.029412
+b,26 weeks left,0.72,0.026707
+b,26 weeks left,0.73,0.024172
+b,26 weeks left,0.74,0.021802
+b,26 weeks left,0.75,0.019592

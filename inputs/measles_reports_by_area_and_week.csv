@@ -1,0 +1,2361 @@
+state,area,week_ending,new_reported_cases
+Alabama,North,2025-08-29,1
+Alabama,North,2026-10-16,1
+Alabama,North,2026-12-11,1
+Alaska,Anchorage Municipality,2025-01-17,1
+Alaska,Kenai Peninsula Borough,2025-01-24,1
+Alaska,Anchorage Municipality,2025-05-23,1
+Alaska,Anchorage Municipality,2025-10-17,1
+Alaska,Anchorage Municipality,2026-12-11,1
+Arizona,Navajo,2025-06-13,4
+Arizona,Mohave,2025-08-15,1
+Arizona,Mohave,2025-08-22,8
+Arizona,Mohave,2025-08-29,3
+Arizona,Mohave,2025-09-05,12
+Arizona,Mohave,2025-09-12,6
+Arizona,Mohave,2025-09-19,12
+Arizona,Mohave,2025-09-26,6
+Arizona,Mohave,2025-10-03,7
+Arizona,Mohave,2025-10-10,4
+Arizona,Mohave,2025-10-17,14
+Arizona,Mohave,2025-10-24,7
+Arizona,Mohave,2025-10-31,13
+Arizona,Mohave,2025-11-07,14
+Arizona,Mohave,2025-11-14,17
+Arizona,Mohave,2025-11-21,9
+Arizona,Mohave,2025-11-28,16
+Arizona,Mohave,2025-12-05,2
+Arizona,Mohave,2025-12-12,21
+Arizona,Mohave,2025-12-19,14
+Arizona,Mohave,2025-12-26,5
+Arizona,Coconino,2026-01-02,1
+Arizona,Mohave,2026-01-02,9
+Arizona,Mohave,2026-01-09,8
+Arizona,Pima,2026-01-09,1
+Arizona,Mohave,2026-01-16,9
+Arizona,Maricopa,2026-01-23,1
+Arizona,Mohave,2026-01-23,5
+Arizona,Pima,2026-01-23,1
+Arizona,Pinal,2026-01-23,2
+Arizona,Mohave,2026-01-30,9
+Arizona,Pinal,2026-01-30,1
+Arizona,Maricopa,2026-02-06,2
+Arizona,Mohave,2026-02-06,8
+Arizona,Pima,2026-02-06,1
+Arizona,Mohave,2026-02-13,10
+Arizona,Maricopa,2026-02-20,1
+Arizona,Mohave,2026-02-20,5
+Arizona,Mohave,2026-02-27,6
+Arizona,Mohave,2026-03-06,1
+Arizona,Mohave,2026-03-20,2
+Arizona,Coconino,2026-03-27,1
+Arizona,Mohave,2026-03-27,1
+Arizona,Coconino,2026-04-03,1
+Arizona,Mohave,2026-04-03,10
+Arizona,Mohave,2026-04-10,1
+Arizona,Maricopa,2026-04-17,1
+Arizona,Mohave,2026-04-17,6
+Arizona,Coconino,2026-04-24,2
+Arizona,Maricopa,2026-04-24,4
+Arizona,Mohave,2026-04-24,1
+Arizona,Maricopa,2026-05-01,1
+Arizona,Pinal,2026-05-01,1
+Arizona,Mohave,2026-05-08,3
+Arizona,Maricopa,2026-05-15,4
+Arizona,Maricopa,2026-05-22,1
+Arizona,Pinal,2026-05-29,1
+Arizona,Maricopa,2026-06-26,1
+Arizona,Pinal,2026-06-26,1
+Arizona,Pinal,2026-07-03,3
+Arizona,Maricopa,2026-07-10,1
+Arizona,Pinal,2026-07-10,7
+Arizona,Maricopa,2026-07-17,1
+Arizona,Pinal,2026-07-17,1
+Arizona,Maricopa,2026-07-24,7
+Arizona,Pima,2026-07-24,1
+Arizona,Yavapai,2026-07-24,1
+Arizona,Pinal,2026-07-31,1
+Arizona,Maricopa,2026-08-07,1
+Arizona,Maricopa,2026-08-14,1
+Arizona,Maricopa,2026-09-18,1
+Arkansas,Faulkner,2025-04-11,1
+Arkansas,Saline,2025-04-11,1
+Arkansas,Faulkner,2025-05-02,1
+Arkansas,Faulkner,2025-05-09,2
+Arkansas,Faulkner,2025-05-23,1
+Arkansas,Faulkner,2025-05-30,1
+Arkansas,Benton,2025-06-20,1
+California,Orange,2025-02-28,1
+California,Fresno,2025-03-14,1
+California,Los Angeles,2025-03-14,1
+California,Fresno,2025-03-21,1
+California,Tuolumne,2025-03-21,2
+California,Placer,2025-04-04,1
+California,Riverside,2025-04-04,1
+California,San Mateo,2025-04-04,1
+California,Los Angeles,2025-04-25,1
+California,Los Angeles,2025-05-09,1
+California,Santa Clara,2025-05-30,1
+California,Los Angeles,2025-06-06,1
+California,Yolo,2025-06-06,1
+California,Los Angeles,2025-06-13,1
+California,Los Angeles,2025-06-20,1
+California,Sacramento,2025-06-20,1
+California,Tulare,2025-07-25,2
+California,San Diego,2025-08-15,1
+California,Orange,2025-10-03,1
+California,Fresno,2025-10-17,1
+California,Orange,2025-12-12,1
+California,San Luis Obispo,2025-12-19,1
+California,Contra Costa,2025-12-26,1
+California,Napa,2026-01-23,1
+California,Orange,2026-01-30,1
+California,Los Angeles,2026-02-06,3
+California,Orange,2026-02-06,1
+California,San Mateo,2026-02-06,2
+California,Shasta,2026-02-06,1
+California,Shasta,2026-02-13,8
+California,Los Angeles,2026-02-20,1
+California,Riverside,2026-02-20,3
+California,Shasta,2026-02-20,1
+California,Placer,2026-03-13,4
+California,Sacramento,2026-03-13,2
+California,Santa Clara,2026-03-13,1
+California,Placer,2026-04-03,4
+California,Sacramento,2026-04-10,2
+California,Sacramento,2026-04-17,4
+California,Sacramento,2026-04-24,3
+California,San Francisco,2026-04-24,1
+California,Riverside,2026-05-01,2
+California,Sacramento,2026-05-01,1
+California,Orange,2026-05-08,1
+California,Sacramento,2026-05-08,1
+California,Los Angeles,2026-05-22,1
+California,Santa Clara,2026-06-19,1
+California,Los Angeles,2026-06-26,1
+California,Los Angeles,2026-07-17,1
+California,Orange,2026-07-31,1
+California,Orange,2026-08-07,1
+California,Kern,2026-08-14,2
+California,Ventura,2026-08-14,1
+California,Santa Barbara,2026-08-21,1
+California,Orange,2026-08-28,1
+California,San Luis Obispo,2026-10-16,1
+Colorado,Pueblo,2025-04-04,1
+Colorado,Archuleta,2025-04-11,1
+Colorado,Denver,2025-04-11,1
+Colorado,Denver,2025-04-25,2
+Colorado,Arapahoe,2025-05-16,1
+Colorado,Arapahoe,2025-05-30,2
+Colorado,Arapahoe,2025-06-06,1
+Colorado,Denver,2025-06-06,1
+Colorado,El Paso,2025-06-06,3
+Colorado,Arapahoe,2025-06-13,1
+Colorado,Boulder,2025-06-13,1
+Colorado,El Paso,2025-06-13,1
+Colorado,Adams,2025-08-15,3
+Colorado,Mesa,2025-08-15,1
+Colorado,Mesa,2025-08-22,1
+Colorado,Adams,2025-08-29,1
+Colorado,Mesa,2025-09-05,5
+Colorado,Mesa,2025-10-17,4
+Colorado,Montezuma,2025-11-14,1
+Colorado,Montezuma,2025-12-05,1
+Colorado,Montezuma,2025-12-19,2
+Colorado,Weld,2025-12-19,1
+Colorado,Arapahoe,2026-02-13,1
+Colorado,Adams,2026-03-06,5
+Colorado,Broomfield,2026-03-06,1
+Colorado,Weld,2026-03-06,1
+Colorado,Broomfield,2026-03-13,2
+Colorado,Broomfield,2026-03-20,1
+Colorado,Weld,2026-03-20,1
+Colorado,Saguache,2026-04-03,1
+Colorado,Weld,2026-04-10,2
+Colorado,Weld,2026-04-17,1
+Colorado,Lake,2026-04-24,1
+Colorado,Lake,2026-05-08,3
+Colorado,Lake,2026-05-22,2
+Colorado,Delta,2026-06-05,1
+Colorado,Larimer,2026-07-10,1
+Colorado,Broomfield,2026-09-18,1
+Colorado,Jefferson,2026-10-23,1
+Colorado,Weld,2026-11-06,1
+Delaware,Kent,2026-07-24,4
+Delaware,Kent,2026-07-31,4
+Delaware,Kent,2026-08-14,14
+Delaware,Kent,2026-09-04,1
+Delaware,Kent,2026-10-09,2
+Delaware,Kent,2026-11-27,1
+Florida,Miami-Dade,2025-03-07,1
+Florida,Broward,2025-04-25,1
+Florida,Leon,2025-06-13,1
+Florida,Leon,2025-07-04,1
+Florida,Broward,2025-08-22,1
+Florida,Duval,2025-08-22,1
+Florida,Okaloosa,2025-11-14,1
+Florida,Hillsborough,2026-01-16,1
+Florida,Manatee,2026-01-16,1
+Florida,St. Johns,2026-01-16,1
+Florida,Duval,2026-01-30,4
+Florida,Alachua,2026-02-06,1
+Florida,Broward,2026-02-06,1
+Florida,Collier,2026-02-06,4
+Florida,Duval,2026-02-06,2
+Florida,Lee,2026-02-06,1
+Florida,Miami-Dade,2026-02-06,1
+Florida,Alachua,2026-02-13,1
+Florida,Collier,2026-02-13,42
+Florida,Escambia,2026-02-13,3
+Florida,Hillsborough,2026-02-13,1
+Florida,Manatee,2026-02-13,2
+Florida,Pinellas,2026-02-13,1
+Florida,St. Johns,2026-02-13,1
+Florida,Collier,2026-02-20,20
+Florida,Escambia,2026-02-20,2
+Florida,Pinellas,2026-02-20,2
+Florida,Broward,2026-02-27,1
+Florida,Collier,2026-02-27,17
+Florida,Lee,2026-02-27,1
+Florida,Pinellas,2026-02-27,2
+Florida,Collier,2026-03-06,10
+Florida,St. Johns,2026-03-06,1
+Florida,Pasco,2026-03-13,1
+Florida,Pinellas,2026-03-13,1
+Florida,Broward,2026-03-20,1
+Florida,Lee,2026-03-20,1
+Florida,Osceola,2026-03-20,1
+Florida,Pasco,2026-03-27,2
+Florida,Broward,2026-05-01,2
+Florida,Hillsborough,2026-05-01,1
+Florida,Palm Beach,2026-05-01,1
+Florida,Palm Beach,2026-05-08,1
+Florida,Orange,2026-05-22,2
+Florida,Orange,2026-05-29,1
+Florida,Palm Beach,2026-05-29,1
+Florida,Polk,2026-06-12,1
+Florida,Collier,2026-08-28,1
+Florida,Collier,2026-09-04,2
+Florida,Collier,2026-09-18,3
+Florida,Duval,2026-09-25,1
+Florida,Broward,2026-11-13,1
+Florida,Palm Beach,2026-12-11,1
+Georgia,Fulton,2025-01-31,1
+Georgia,Fulton,2025-04-04,2
+Georgia,Fulton,2025-05-23,1
+Georgia,Fulton,2025-06-06,1
+Georgia,Fulton,2025-06-20,1
+Georgia,Fulton,2025-09-12,1
+Georgia,Fulton,2025-09-26,3
+Georgia,Coastal Health District,2026-01-30,1
+Georgia,Coastal Health District,2026-02-27,1
+Georgia,Fulton,2026-05-22,3
+Georgia,Fulton,2026-08-21,2
+Georgia,Fulton,2026-08-28,4
+Georgia,Fulton,2026-09-04,2
+Georgia,Fulton,2026-09-11,3
+Georgia,Jasper,2026-10-02,5
+Georgia,Macon,2026-10-16,1
+Georgia,Macon,2026-10-30,3
+Georgia,Macon,2026-11-13,3
+Georgia,Fulton,2026-12-11,1
+Hawaii,Honolulu,2025-04-11,1
+Hawaii,Honolulu,2025-04-18,1
+Hawaii,Honolulu,2026-04-10,1
+Idaho,Bonneville,2025-08-08,2
+Idaho,Kootenai,2025-08-15,1
+Idaho,Bonner,2025-08-22,1
+Idaho,Bonneville,2025-09-19,3
+Idaho,Boundary,2025-10-24,3
+Idaho,Boundary,2025-11-07,3
+Idaho,Madison,2026-01-02,1
+Idaho,Madison,2026-01-23,2
+Idaho,Kootenai,2026-03-27,1
+Idaho,Teton,2026-07-17,1
+Illinois,Cook,2025-04-25,1
+Illinois,Williamson,2025-04-25,1
+Illinois,Cook,2025-05-02,5
+Illinois,Williamson,2025-05-09,3
+Illinois,Cook,2025-09-19,1
+Illinois,Cook,2025-10-03,1
+Illinois,Cook,2025-10-24,1
+Illinois,Williamson,2025-10-24,1
+Illinois,Metro East,2026-02-20,2
+Illinois,Kane,2026-08-28,2
+Illinois,Douglas,2026-09-04,6
+Illinois,Douglas,2026-09-11,3
+Illinois,Metro East,2026-09-18,1
+Illinois,Douglas,2026-09-18,2
+Illinois,DuPage,2026-10-23,1
+Illinois,Coles,2026-11-13,2
+Illinois,Cook,2026-11-13,1
+Illinois,DeKalb,2026-11-13,1
+Illinois,Moultrie,2026-11-13,8
+Illinois,Douglas,2026-11-27,1
+Illinois,Douglas,2026-12-04,1
+Illinois,Saline,2026-12-11,1
+Illinois,Williamson,2026-12-18,1
+Indiana,Allen,2025-04-11,6
+Indiana,Allen,2025-04-25,2
+Indiana,Putnam,2025-07-11,1
+Indiana,Lake,2025-10-17,1
+Indiana,Lake,2025-10-31,1
+Indiana,Parke,2026-08-07,2
+Indiana,Parke,2026-08-28,1
+Indiana,Switzerland,2026-08-28,1
+Indiana,Switzerland,2026-09-04,2
+Indiana,Wayne,2026-09-04,2
+Indiana,Switzerland,2026-09-11,1
+Indiana,Wayne,2026-09-11,2
+Indiana,Switzerland,2026-09-18,2
+Indiana,Wayne,2026-09-18,2
+Indiana,Adams,2026-09-25,2
+Indiana,Allen,2026-09-25,1
+Indiana,Randolph,2026-09-25,1
+Indiana,Adams,2026-10-02,1
+Indiana,DeKalb,2026-10-02,1
+Indiana,LaGrange,2026-10-02,2
+Indiana,Ohio,2026-10-02,1
+Indiana,Parke,2026-10-02,1
+Indiana,Adams,2026-10-09,1
+Indiana,LaGrange,2026-10-09,1
+Indiana,Miami,2026-10-09,1
+Indiana,Wayne,2026-10-09,2
+Indiana,Adams,2026-10-16,4
+Indiana,Allen,2026-10-16,1
+Indiana,DeKalb,2026-10-16,1
+Indiana,LaGrange,2026-10-16,2
+Indiana,Parke,2026-10-16,1
+Indiana,Wayne,2026-10-16,6
+Indiana,Adams,2026-10-23,2
+Indiana,DeKalb,2026-10-23,1
+Indiana,LaGrange,2026-10-23,3
+Indiana,Miami,2026-10-23,9
+Indiana,Randolph,2026-10-23,1
+Indiana,Adams,2026-10-30,7
+Indiana,Allen,2026-10-30,3
+Indiana,DeKalb,2026-10-30,2
+Indiana,Elkhart,2026-10-30,3
+Indiana,Jay,2026-10-30,1
+Indiana,Jennings,2026-10-30,1
+Indiana,Kosciusko,2026-10-30,1
+Indiana,LaGrange,2026-10-30,14
+Indiana,Noble,2026-10-30,1
+Indiana,Parke,2026-10-30,1
+Indiana,Wayne,2026-10-30,2
+Indiana,Adams,2026-11-06,1
+Indiana,Allen,2026-11-06,3
+Indiana,Clark,2026-11-06,1
+Indiana,Henry,2026-11-06,1
+Indiana,Jay,2026-11-06,2
+Indiana,Jennings,2026-11-06,7
+Indiana,LaGrange,2026-11-06,9
+Indiana,Parke,2026-11-06,2
+Indiana,Ripley,2026-11-06,1
+Indiana,Steuben,2026-11-06,1
+Indiana,Wayne,2026-11-06,1
+Indiana,Adams,2026-11-13,2
+Indiana,Daviess,2026-11-13,1
+Indiana,Elkhart,2026-11-13,1
+Indiana,Fayette,2026-11-13,1
+Indiana,Jay,2026-11-13,1
+Indiana,Jennings,2026-11-13,2
+Indiana,Kosciusko,2026-11-13,1
+Indiana,LaGrange,2026-11-13,5
+Indiana,Noble,2026-11-13,1
+Indiana,Parke,2026-11-13,1
+Indiana,Randolph,2026-11-13,2
+Indiana,Steuben,2026-11-13,1
+Indiana,Wayne,2026-11-13,4
+Indiana,Clark,2026-11-20,2
+Indiana,Daviess,2026-11-20,3
+Indiana,Elkhart,2026-11-20,3
+Indiana,Fayette,2026-11-20,1
+Indiana,LaGrange,2026-11-20,2
+Indiana,Montgomery,2026-11-20,1
+Indiana,Parke,2026-11-20,1
+Indiana,Steuben,2026-11-20,1
+Indiana,Wayne,2026-11-20,2
+Indiana,Adams,2026-11-27,11
+Indiana,Allen,2026-11-27,11
+Indiana,DeKalb,2026-11-27,1
+Indiana,Elkhart,2026-11-27,2
+Indiana,Fayette,2026-11-27,2
+Indiana,Jay,2026-11-27,1
+Indiana,Jennings,2026-11-27,2
+Indiana,LaGrange,2026-11-27,6
+Indiana,Noble,2026-11-27,1
+Indiana,Ohio,2026-11-27,1
+Indiana,Parke,2026-11-27,1
+Indiana,Wayne,2026-11-27,1
+Indiana,Adams,2026-12-04,32
+Indiana,Allen,2026-12-04,38
+Indiana,DeKalb,2026-12-04,4
+Indiana,Fayette,2026-12-04,1
+Indiana,Fountain,2026-12-04,1
+Indiana,Franklin,2026-12-04,1
+Indiana,Henry,2026-12-04,1
+Indiana,Jay,2026-12-04,2
+Indiana,Jefferson,2026-12-04,3
+Indiana,Jennings,2026-12-04,1
+Indiana,Kosciusko,2026-12-04,3
+Indiana,LaGrange,2026-12-04,27
+Indiana,Parke,2026-12-04,14
+Indiana,Porter,2026-12-04,1
+Indiana,Putnam,2026-12-04,1
+Indiana,Starke,2026-12-04,1
+Indiana,Steuben,2026-12-04,1
+Indiana,Switzerland,2026-12-04,2
+Indiana,Wabash,2026-12-04,1
+Indiana,Washington,2026-12-04,2
+Indiana,Wayne,2026-12-04,6
+Indiana,Adams,2026-12-11,5
+Indiana,Allen,2026-12-11,10
+Indiana,Daviess,2026-12-11,2
+Indiana,DeKalb,2026-12-11,1
+Indiana,Elkhart,2026-12-11,2
+Indiana,Fayette,2026-12-11,2
+Indiana,Jay,2026-12-11,2
+Indiana,LaGrange,2026-12-11,15
+Indiana,Madison,2026-12-11,1
+Indiana,Parke,2026-12-11,14
+Indiana,Ripley,2026-12-11,1
+Indiana,Scott,2026-12-11,1
+Indiana,Steuben,2026-12-11,1
+Indiana,Switzerland,2026-12-11,2
+Indiana,Washington,2026-12-11,1
+Indiana,Wayne,2026-12-11,2
+Indiana,Whitley,2026-12-11,1
+Indiana,Adams,2026-12-18,16
+Indiana,Allen,2026-12-18,9
+Indiana,DeKalb,2026-12-18,1
+Indiana,Elkhart,2026-12-18,4
+Indiana,Jay,2026-12-18,5
+Indiana,Jefferson,2026-12-18,1
+Indiana,LaGrange,2026-12-18,10
+Indiana,Ohio,2026-12-18,1
+Indiana,Parke,2026-12-18,12
+Indiana,Switzerland,2026-12-18,6
+Indiana,Washington,2026-12-18,7
+Indiana,Wayne,2026-12-18,8
+Indiana,Whitley,2026-12-18,1
+Iowa,HHS District 5,2025-05-23,1
+Iowa,HHS District 5,2025-06-13,5
+Iowa,HHS District 5,2025-07-18,1
+Iowa,HHS District 5,2025-07-25,1
+Iowa,HHS District 5,2025-12-19,1
+Iowa,HHS District 5,2026-07-10,1
+Iowa,HHS District 4,2026-08-21,9
+Iowa,HHS District 5,2026-08-21,3
+Iowa,HHS District 6,2026-08-21,3
+Iowa,HHS District 3,2026-08-28,1
+Iowa,HHS District 6,2026-08-28,1
+Iowa,HHS District 4,2026-09-04,1
+Iowa,HHS District 5,2026-09-04,1
+Iowa,HHS District 3,2026-09-11,2
+Iowa,HHS District 3,2026-09-18,6
+Iowa,HHS District 4,2026-09-18,7
+Iowa,HHS District 5,2026-09-18,3
+Iowa,HHS District 4,2026-10-02,1
+Iowa,HHS District 3,2026-10-16,1
+Iowa,HHS District 3,2026-10-30,1
+Iowa,HHS District 7,2026-10-30,1
+Iowa,HHS District 3,2026-11-06,8
+Iowa,HHS District 3,2026-11-13,1
+Iowa,HHS District 5,2026-11-13,1
+Iowa,HHS District 6,2026-11-13,1
+Iowa,HHS District 3,2026-11-20,1
+Iowa,HHS District 6,2026-11-20,3
+Iowa,HHS District 7,2026-11-20,1
+Iowa,HHS District 5,2026-11-27,2
+Iowa,HHS District 7,2026-11-27,1
+Iowa,HHS District 5,2026-12-04,1
+Iowa,HHS District 6,2026-12-04,18
+Iowa,HHS District 7,2026-12-04,9
+Iowa,HHS District 7,2026-12-18,1
+Kansas,Kiowa,2025-04-04,7
+Kansas,Stevens,2025-04-04,9
+Kansas,Haskell,2025-04-11,11
+Kansas,Gray,2025-05-02,21
+Kansas,Gray,2025-05-16,7
+Kansas,Haskell,2025-05-23,2
+Kansas,Gray,2025-05-30,4
+Kansas,Haskell,2025-06-06,1
+Kansas,Pawnee,2025-06-06,9
+Kansas,Haskell,2025-06-13,5
+Kansas,Gray,2025-06-20,1
+Kansas,Haskell,2025-06-20,2
+Kansas,Gray,2025-07-04,2
+Kansas,Haskell,2025-07-04,2
+Kansas,Haskell,2025-07-11,1
+Kansas,Stevens,2025-07-11,2
+Kansas,Gray,2025-07-18,1
+Kansas,Stevens,2025-07-18,1
+Kansas,Gray,2025-11-07,1
+Kansas,Kiowa,2025-11-07,1
+Kansas,Stevens,2025-11-07,1
+Kansas,Osage,2026-11-13,14
+Kansas,Osage,2026-11-20,6
+Kansas,Dickinson,2026-11-27,1
+Kansas,Osage,2026-11-27,4
+Kansas,Dickinson,2026-12-04,5
+Kansas,Dickinson,2026-12-11,4
+Kansas,Osage,2026-12-11,6
+Kentucky,Franklin,2025-02-28,1
+Kentucky,Fayette,2025-07-04,1
+Kentucky,Todd,2025-07-04,1
+Kentucky,Woodford,2025-07-04,3
+Kentucky,Fayette,2025-07-11,6
+Kentucky,Jefferson,2025-07-18,1
+Kentucky,Jefferson,2025-08-01,1
+Kentucky,Jessamine,2026-01-16,1
+Kentucky,Jessamine,2026-01-30,3
+Kentucky,Christian,2026-08-14,1
+Kentucky,Caldwell,2026-08-21,1
+Kentucky,Christian,2026-08-21,9
+Kentucky,Owen,2026-08-21,1
+Kentucky,Todd,2026-08-21,1
+Kentucky,Trigg,2026-08-21,2
+Kentucky,Washington,2026-08-21,5
+Kentucky,Christian,2026-08-28,4
+Kentucky,Trigg,2026-08-28,1
+Kentucky,Barren,2026-09-04,5
+Kentucky,Caldwell,2026-09-04,1
+Kentucky,Owen,2026-09-04,1
+Kentucky,Trigg,2026-09-04,3
+Kentucky,Christian,2026-09-11,4
+Kentucky,Trigg,2026-09-11,2
+Kentucky,Christian,2026-09-18,2
+Kentucky,Lewis,2026-09-18,2
+Kentucky,Trigg,2026-09-18,1
+Kentucky,Trimble,2026-09-18,1
+Kentucky,Carroll,2026-09-25,5
+Kentucky,Christian,2026-09-25,7
+Kentucky,Trigg,2026-09-25,4
+Kentucky,Christian,2026-10-02,17
+Kentucky,Trigg,2026-10-02,10
+Kentucky,Caldwell,2026-10-09,1
+Kentucky,Laurel,2026-10-09,7
+Kentucky,Trigg,2026-10-09,2
+Kentucky,Bath,2026-10-16,1
+Kentucky,Caldwell,2026-10-16,3
+Kentucky,Christian,2026-10-16,7
+Kentucky,Laurel,2026-10-16,49
+Kentucky,Trigg,2026-10-16,5
+Kentucky,Bath,2026-10-23,13
+Kentucky,Caldwell,2026-10-23,1
+Kentucky,Christian,2026-10-23,12
+Kentucky,Trigg,2026-10-23,1
+Kentucky,Bath,2026-10-30,1
+Kentucky,Christian,2026-10-30,2
+Kentucky,Todd,2026-10-30,2
+Kentucky,Allen,2026-11-06,1
+Kentucky,Christian,2026-11-06,3
+Kentucky,Trigg,2026-11-06,1
+Kentucky,Allen,2026-11-13,1
+Kentucky,Bath,2026-11-13,5
+Kentucky,Henderson,2026-11-13,1
+Kentucky,Bath,2026-11-20,3
+Kentucky,Christian,2026-11-20,2
+Kentucky,Nicholas,2026-11-20,4
+Kentucky,Todd,2026-11-20,1
+Kentucky,Trigg,2026-11-20,1
+Kentucky,Christian,2026-11-27,1
+Kentucky,Trigg,2026-11-27,6
+Kentucky,Bath,2026-12-04,7
+Kentucky,Christian,2026-12-04,11
+Kentucky,Nicholas,2026-12-04,4
+Kentucky,Todd,2026-12-04,7
+Kentucky,Trigg,2026-12-04,3
+Kentucky,Bath,2026-12-11,11
+Kentucky,Christian,2026-12-11,1
+Kentucky,Logan,2026-12-11,28
+Kentucky,Barren,2026-12-18,1
+Kentucky,Bath,2026-12-18,3
+Kentucky,Christian,2026-12-18,6
+Kentucky,Cumberland,2026-12-18,3
+Kentucky,Logan,2026-12-18,1
+Kentucky,Nicholas,2026-12-18,2
+Kentucky,Todd,2026-12-18,1
+Louisiana,Region 1,2025-04-25,2
+Louisiana,Region 9,2025-11-14,1
+Louisiana,Region 1,2026-04-24,1
+Maine,Penobscot,2026-02-20,5
+Maine,Somerset,2026-09-18,1
+Maryland,Central Region,2025-03-14,1
+Maryland,National Capital Region,2025-03-14,2
+Maryland,Central Region,2026-04-24,1
+Maryland,Central Region,2026-05-01,2
+Maryland,National Capital Region,2026-06-26,1
+Maryland,Central Region,2026-07-17,5
+Maryland,Central Region,2026-07-24,1
+Maryland,Southern Maryland,2026-07-24,2
+Maryland,Central Region,2026-08-07,2
+Maryland,Southern Maryland,2026-08-07,1
+Maryland,Southern Maryland,2026-08-28,11
+Maryland,Cecil,2026-08-28,5
+Maryland,Central Region,2026-09-04,3
+Maryland,Southern Maryland,2026-09-04,4
+Maryland,Cecil,2026-09-04,2
+Maryland,Central Region,2026-09-18,1
+Maryland,Central Region,2026-09-25,3
+Maryland,National Capital Region,2026-09-25,1
+Maryland,Southern Maryland,2026-09-25,5
+Maryland,Cecil,2026-09-25,1
+Maryland,Central Region,2026-10-02,1
+Maryland,Southern Maryland,2026-10-02,2
+Maryland,Cecil,2026-10-02,1
+Maryland,Central Region,2026-10-09,1
+Maryland,Central Region,2026-10-16,2
+Maryland,Southern Maryland,2026-10-16,3
+Maryland,Cecil,2026-10-16,1
+Maryland,Southern Maryland,2026-10-23,1
+Maryland,Central Region,2026-10-30,1
+Maryland,Southern Maryland,2026-10-30,1
+Maryland,Cecil,2026-10-30,1
+Maryland,Southern Maryland,2026-12-04,34
+Maryland,Cecil,2026-12-04,8
+Maryland,Central Region,2026-12-11,1
+Maryland,Southern Maryland,2026-12-11,5
+Maryland,Cecil,2026-12-11,2
+Massachusetts,Greater Boston,2026-03-06,2
+Michigan,Oakland,2025-03-14,1
+Michigan,Kent,2025-04-04,1
+Michigan,Macomb,2025-04-04,1
+Michigan,Montcalm,2025-04-11,1
+Michigan,Ingham,2025-04-18,1
+Michigan,Montcalm,2025-04-18,2
+Michigan,Montcalm,2025-04-25,1
+Michigan,Marquette,2025-05-30,1
+Michigan,Allegan,2025-06-06,1
+Michigan,Marquette,2025-06-06,1
+Michigan,Macomb,2025-06-13,1
+Michigan,Grand Traverse,2025-06-20,2
+Michigan,Grand Traverse,2025-06-27,1
+Michigan,Muskegon,2025-06-27,1
+Michigan,Grand Traverse,2025-07-04,1
+Michigan,Kent,2025-07-04,1
+Michigan,Kent,2025-07-25,2
+Michigan,Osceola,2025-07-25,2
+Michigan,Osceola,2025-08-01,5
+Michigan,Muskegon,2025-10-10,1
+Michigan,Muskegon,2025-10-24,1
+Michigan,Oakland,2025-12-19,1
+Michigan,Washtenaw,2026-03-20,3
+Michigan,Washtenaw,2026-03-27,4
+Michigan,Monroe,2026-04-03,1
+Michigan,Macomb,2026-04-24,1
+Michigan,Ottawa,2026-04-24,1
+Michigan,Macomb,2026-05-08,1
+Michigan,Ottawa,2026-05-08,2
+Michigan,Ottawa,2026-05-22,1
+Michigan,Osceola,2026-08-07,1
+Michigan,Missaukee,2026-08-14,1
+Michigan,Tuscola,2026-09-25,1
+Michigan,Delta,2026-10-23,3
+Michigan,Hillsdale,2026-10-30,2
+Michigan,Sanilac,2026-10-30,1
+Michigan,Delta,2026-11-06,1
+Michigan,Delta,2026-11-13,1
+Michigan,Hillsdale,2026-11-13,2
+Michigan,St. Joseph,2026-11-13,4
+Michigan,Hillsdale,2026-11-20,2
+Michigan,St. Joseph,2026-11-20,2
+Michigan,Sanilac,2026-11-20,2
+Michigan,Calhoun,2026-11-27,2
+Michigan,St. Joseph,2026-11-27,1
+Michigan,Berrien,2026-12-04,2
+Michigan,Calhoun,2026-12-04,1
+Michigan,Hillsdale,2026-12-04,1
+Michigan,St. Joseph,2026-12-04,5
+Michigan,Hillsdale,2026-12-11,1
+Michigan,Mecosta,2026-12-11,3
+Michigan,St. Joseph,2026-12-11,1
+Michigan,Berrien,2026-12-18,1
+Michigan,Branch,2026-12-18,5
+Michigan,Hillsdale,2026-12-18,2
+Michigan,Mecosta,2026-12-18,3
+Michigan,St. Joseph,2026-12-18,12
+Michigan,Van Buren,2026-12-18,2
+Minnesota,Hennepin,2025-03-28,1
+Minnesota,Hennepin,2025-04-25,1
+Minnesota,Dakota,2025-06-06,1
+Minnesota,Washington,2025-06-06,1
+Minnesota,Hennepin,2025-06-13,1
+Minnesota,Dakota,2025-09-26,1
+Minnesota,Hennepin,2025-09-26,1
+Minnesota,Washington,2025-09-26,1
+Minnesota,Dakota,2025-10-03,2
+Minnesota,Hennepin,2025-10-03,5
+Minnesota,Washington,2025-10-03,2
+Minnesota,Olmsted,2025-10-17,4
+Minnesota,Dakota,2025-10-31,1
+Minnesota,Olmsted,2025-10-31,1
+Minnesota,Washington,2025-11-14,1
+Minnesota,Hennepin,2025-12-05,2
+Minnesota,Fillmore,2026-10-02,6
+Minnesota,Anoka,2026-10-16,6
+Minnesota,Dakota,2026-10-16,1
+Minnesota,Hennepin,2026-10-16,4
+Minnesota,Polk,2026-10-16,2
+Minnesota,Todd,2026-10-16,20
+Minnesota,Wright,2026-10-16,3
+Minnesota,Scott,2026-10-23,1
+Minnesota,Todd,2026-10-30,37
+Minnesota,Todd,2026-11-06,58
+Minnesota,Scott,2026-11-13,1
+Minnesota,Todd,2026-11-13,21
+Minnesota,Kanabec,2026-11-20,1
+Minnesota,Ramsey,2026-11-20,1
+Minnesota,Todd,2026-11-20,41
+Minnesota,Crow Wing,2026-11-27,1
+Minnesota,Todd,2026-11-27,24
+Minnesota,Clearwater,2026-12-04,1
+Minnesota,Crow Wing,2026-12-04,1
+Minnesota,Kanabec,2026-12-04,1
+Minnesota,Mille Lacs,2026-12-04,1
+Minnesota,Morrison,2026-12-04,1
+Minnesota,Ramsey,2026-12-04,1
+Minnesota,Todd,2026-12-04,10
+Minnesota,Winona,2026-12-04,1
+Minnesota,Crow Wing,2026-12-11,5
+Minnesota,Kittson,2026-12-11,1
+Minnesota,Mille Lacs,2026-12-11,1
+Minnesota,Morrison,2026-12-11,3
+Minnesota,Ramsey,2026-12-11,2
+Minnesota,Todd,2026-12-11,49
+Minnesota,Winona,2026-12-11,3
+Minnesota,Dakota,2026-12-18,1
+Minnesota,Kanabec,2026-12-18,3
+Minnesota,Mille Lacs,2026-12-18,4
+Minnesota,Morrison,2026-12-18,6
+Minnesota,Todd,2026-12-18,7
+Missouri,Taney,2025-04-18,1
+Missouri,New Madrid,2025-05-09,1
+Missouri,Cedar,2025-06-27,1
+Missouri,Cedar,2025-07-04,4
+Missouri,Kansas City,2026-03-13,1
+Missouri,St. Louis,2026-09-25,1
+Missouri,Kansas City,2026-10-16,1
+Missouri,Benton,2026-10-16,3
+Missouri,Boone,2026-10-16,1
+Missouri,Franklin,2026-10-16,1
+Missouri,Greene,2026-10-16,3
+Missouri,Wright,2026-10-16,3
+Missouri,Benton,2026-10-30,4
+Missouri,Christian,2026-11-06,1
+Missouri,Wright,2026-11-06,2
+Missouri,Adair,2026-11-20,1
+Missouri,Wright,2026-11-20,3
+Missouri,Adair,2026-12-04,1
+Missouri,Pettis,2026-12-04,1
+Missouri,Schuyler,2026-12-04,2
+Missouri,Texas,2026-12-04,1
+Missouri,Webster,2026-12-04,3
+Missouri,Lewis,2026-12-11,6
+Missouri,Macon,2026-12-11,3
+Missouri,Texas,2026-12-11,1
+Missouri,Wright,2026-12-11,1
+Missouri,Greene,2026-12-18,1
+Missouri,Harrison,2026-12-18,3
+Missouri,Jasper,2026-12-18,1
+Missouri,Lewis,2026-12-18,3
+Missouri,Macon,2026-12-18,1
+Missouri,Schuyler,2026-12-18,5
+Montana,Gallatin,2025-04-18,5
+Montana,Gallatin,2025-05-02,2
+Montana,Gallatin,2025-05-09,1
+Montana,Flathead,2025-05-23,1
+Montana,Gallatin,2025-05-23,1
+Montana,Hill,2025-05-23,1
+Montana,Flathead,2025-05-30,1
+Montana,Gallatin,2025-05-30,1
+Montana,Gallatin,2025-06-06,1
+Montana,Hill,2025-06-06,3
+Montana,Yellowstone,2025-06-06,2
+Montana,Gallatin,2025-06-13,2
+Montana,Gallatin,2025-06-20,3
+Montana,Gallatin,2025-06-27,1
+Montana,Cascade,2025-07-18,1
+Montana,Yellowstone,2025-07-18,1
+Montana,Gallatin,2025-07-25,2
+Montana,Yellowstone,2025-07-25,1
+Montana,Lewis and Clark,2025-08-15,1
+Montana,Lewis and Clark,2025-08-29,1
+Montana,Gallatin,2025-11-28,1
+Montana,Gallatin,2025-12-05,2
+Montana,Gallatin,2025-12-12,1
+Montana,Lewis and Clark,2026-04-03,5
+Montana,Fergus,2026-10-02,1
+Montana,Carbon,2026-11-13,2
+Montana,Golden Valley,2026-12-04,3
+Montana,Golden Valley,2026-12-18,1
+Nebraska,Sheridan,2025-05-30,1
+Nebraska,Platte,2026-01-02,2
+Nebraska,Lancaster,2026-01-30,3
+Nevada,Clark,2025-11-07,1
+Nevada,Washoe,2026-01-02,1
+New Jersey,Bergen,2025-02-14,1
+New Jersey,Bergen,2025-02-21,2
+New Jersey,Hudson,2025-07-04,1
+New Jersey,Ocean,2025-07-11,1
+New Jersey,Passaic,2025-08-08,1
+New Jersey,Hudson,2025-08-22,1
+New Jersey,Bergen,2025-08-29,1
+New Jersey,Hudson,2025-08-29,1
+New Jersey,Bergen,2025-09-05,1
+New Jersey,Bergen,2025-10-31,1
+New Jersey,Hudson,2026-04-24,1
+New Jersey,Hudson,2026-10-09,1
+New Mexico,Lea,2025-02-14,3
+New Mexico,Lea,2025-03-07,27
+New Mexico,Lea,2025-03-14,2
+New Mexico,Eddy,2025-04-04,2
+New Mexico,Lea,2025-04-04,20
+New Mexico,Chaves,2025-04-11,1
+New Mexico,Lea,2025-04-11,3
+New Mexico,Doña Ana,2025-04-18,1
+New Mexico,Lea,2025-04-18,4
+New Mexico,Eddy,2025-04-25,1
+New Mexico,Lea,2025-04-25,2
+New Mexico,Doña Ana,2025-05-02,1
+New Mexico,Curry,2025-05-09,1
+New Mexico,Lea,2025-05-09,3
+New Mexico,Lea,2025-05-16,1
+New Mexico,Sandoval,2025-05-16,2
+New Mexico,Sandoval,2025-05-23,4
+New Mexico,Lea,2025-05-30,1
+New Mexico,Lea,2025-06-06,1
+New Mexico,San Juan,2025-06-06,1
+New Mexico,Luna,2025-06-27,5
+New Mexico,Luna,2025-07-04,9
+New Mexico,Santa Fe,2025-07-25,1
+New Mexico,Santa Fe,2025-08-01,1
+New Mexico,Santa Fe,2025-08-15,3
+New Mexico,Hidalgo,2026-02-27,2
+New Mexico,Doña Ana,2026-03-06,2
+New Mexico,Luna,2026-03-06,2
+New Mexico,Luna,2026-03-13,3
+New Mexico,Doña Ana,2026-03-20,1
+New Mexico,Luna,2026-03-20,3
+New Mexico,Luna,2026-03-27,3
+New Mexico,Luna,2026-06-05,1
+New Mexico,Eddy,2026-08-14,1
+New York,New York City,2025-01-31,1
+New York,New York City,2025-02-28,1
+New York,Suffolk,2025-03-14,1
+New York,New York City,2025-03-21,1
+New York,New York City,2025-05-16,3
+New York,Orange,2025-05-16,3
+New York,Ontario,2025-05-30,1
+New York,Orange,2025-05-30,1
+New York,Putnam,2025-06-06,1
+New York,New York City,2025-07-11,1
+New York,New York City,2025-08-01,1
+New York,New York City,2025-08-22,1
+New York,Rockland,2025-08-29,1
+New York,New York City,2025-09-12,4
+New York,New York City,2025-09-19,2
+New York,New York City,2025-09-26,1
+New York,New York City,2025-10-17,2
+New York,Rockland,2025-10-24,1
+New York,Rockland,2025-11-07,1
+New York,Rockland,2025-11-14,2
+New York,Rockland,2025-11-21,3
+New York,New York City,2025-11-28,1
+New York,Rockland,2025-11-28,1
+New York,New York City,2025-12-05,1
+New York,Rockland,2025-12-05,4
+New York,Rockland,2025-12-12,4
+New York,Rockland,2025-12-19,4
+New York,New York City,2026-02-13,1
+New York,Rockland,2026-03-06,3
+New York,New York City,2026-03-20,2
+New York,Rockland,2026-03-20,1
+New York,New York City,2026-03-27,1
+New York,New York City,2026-05-08,3
+New York,Erie,2026-06-05,1
+New York,Erie,2026-06-12,1
+New York,Allegany,2026-08-14,3
+New York,Otsego,2026-08-21,2
+New York,Steuben,2026-08-21,3
+New York,Tioga,2026-08-21,1
+New York,Allegany,2026-08-28,2
+New York,Allegany,2026-09-04,1
+New York,Chautauqua,2026-09-04,2
+New York,Steuben,2026-09-04,7
+New York,Cayuga,2026-09-11,1
+New York,Chemung,2026-09-25,1
+New York,Chenango,2026-09-25,1
+New York,Cortland,2026-09-25,2
+New York,Essex,2026-09-25,1
+New York,Madison,2026-09-25,1
+New York,Montgomery,2026-09-25,2
+New York,Nassau,2026-09-25,1
+New York,Ontario,2026-09-25,3
+New York,Otsego,2026-09-25,6
+New York,Seneca,2026-09-25,10
+New York,Wayne,2026-09-25,5
+New York,Yates,2026-09-25,1
+New York,Chautauqua,2026-10-02,1
+New York,Herkimer,2026-10-02,1
+New York,Otsego,2026-10-02,9
+New York,Seneca,2026-10-02,6
+New York,Steuben,2026-10-02,2
+New York,Wayne,2026-10-02,1
+New York,Yates,2026-10-02,2
+New York,Chenango,2026-10-09,2
+New York,Cortland,2026-10-09,2
+New York,Lewis,2026-10-09,2
+New York,Madison,2026-10-09,2
+New York,Oswego,2026-10-09,1
+New York,Otsego,2026-10-09,3
+New York,Seneca,2026-10-09,2
+New York,Steuben,2026-10-09,2
+New York,Wayne,2026-10-09,2
+New York,Lewis,2026-10-16,11
+New York,Oneida,2026-10-16,2
+New York,Ontario,2026-10-16,1
+New York,Oswego,2026-10-16,1
+New York,Otsego,2026-10-16,1
+New York,Seneca,2026-10-16,4
+New York,Steuben,2026-10-16,4
+New York,Cayuga,2026-10-23,1
+New York,Chautauqua,2026-10-23,1
+New York,Jefferson,2026-10-23,1
+New York,Lewis,2026-10-23,2
+New York,Madison,2026-10-23,7
+New York,Nassau,2026-10-23,1
+New York,Ontario,2026-10-23,3
+New York,Oswego,2026-10-23,9
+New York,St. Lawrence,2026-10-23,1
+New York,Seneca,2026-10-23,8
+New York,Steuben,2026-10-23,1
+New York,Wayne,2026-10-23,1
+New York,New York City,2026-10-30,1
+New York,Cayuga,2026-10-30,1
+New York,Chautauqua,2026-10-30,2
+New York,Montgomery,2026-10-30,4
+New York,Oswego,2026-10-30,1
+New York,Cattaraugus,2026-11-06,2
+New York,Chautauqua,2026-11-06,1
+New York,Montgomery,2026-11-06,1
+New York,Oswego,2026-11-06,10
+New York,Otsego,2026-11-06,7
+New York,Seneca,2026-11-06,18
+New York,Steuben,2026-11-06,1
+New York,Cayuga,2026-11-13,2
+New York,Chautauqua,2026-11-13,1
+New York,Lewis,2026-11-13,1
+New York,Montgomery,2026-11-13,4
+New York,Oswego,2026-11-13,1
+New York,St. Lawrence,2026-11-13,5
+New York,Seneca,2026-11-13,22
+New York,Wayne,2026-11-13,1
+New York,Cattaraugus,2026-11-20,3
+New York,Cayuga,2026-11-20,1
+New York,Chautauqua,2026-11-20,2
+New York,Otsego,2026-11-20,8
+New York,Schuyler,2026-11-20,1
+New York,Seneca,2026-11-20,11
+New York,Cayuga,2026-11-27,1
+New York,Chautauqua,2026-11-27,2
+New York,Cortland,2026-11-27,1
+New York,Seneca,2026-11-27,32
+New York,Steuben,2026-11-27,1
+New York,Schuyler,2026-12-04,1
+New York,Seneca,2026-12-04,32
+New York,Steuben,2026-12-04,1
+New York,Cattaraugus,2026-12-11,1
+New York,Herkimer,2026-12-11,1
+New York,Jefferson,2026-12-11,1
+New York,Seneca,2026-12-11,15
+New York,Steuben,2026-12-11,1
+New York,Yates,2026-12-11,2
+New York,Allegany,2026-12-18,1
+New York,Erie,2026-12-18,2
+New York,Montgomery,2026-12-18,1
+New York,Ontario,2026-12-18,18
+New York,Seneca,2026-12-18,35
+New York,Steuben,2026-12-18,14
+New York,Yates,2026-12-18,13
+North Carolina,Guilford,2025-06-27,1
+North Carolina,Polk,2026-01-02,1
+North Carolina,Buncombe,2026-01-09,3
+North Carolina,Buncombe,2026-01-16,2
+North Carolina,Rutherford,2026-01-16,1
+North Carolina,Buncombe,2026-01-23,1
+North Carolina,Cabarrus,2026-01-23,2
+North Carolina,Mecklenburg,2026-01-23,2
+North Carolina,Polk,2026-01-23,1
+North Carolina,Mecklenburg,2026-01-30,1
+North Carolina,Nash,2026-01-30,1
+North Carolina,Lincoln,2026-02-06,1
+North Carolina,Polk,2026-02-06,1
+North Carolina,Buncombe,2026-02-13,1
+North Carolina,Johnston,2026-02-13,1
+North Carolina,Polk,2026-02-13,1
+North Carolina,Union,2026-02-13,1
+North Carolina,Polk,2026-02-20,1
+North Carolina,Burke,2026-03-06,1
+North Carolina,Union,2026-03-13,1
+North Dakota,Cass,2025-05-02,1
+North Dakota,Williams,2025-05-02,3
+North Dakota,Cass,2025-05-09,2
+North Dakota,Williams,2025-05-09,8
+North Dakota,Cass,2025-05-16,3
+North Dakota,Grand Forks,2025-05-16,1
+North Dakota,Williams,2025-05-16,3
+North Dakota,Cass,2025-05-23,1
+North Dakota,Grand Forks,2025-05-23,3
+North Dakota,Williams,2025-05-23,1
+North Dakota,Burke,2025-05-30,1
+North Dakota,Grand Forks,2025-05-30,6
+North Dakota,Williams,2025-05-30,1
+North Dakota,Williams,2025-07-04,1
+North Dakota,Williams,2025-07-18,1
+North Dakota,Williams,2026-02-06,1
+North Dakota,Pembina,2026-02-13,2
+North Dakota,Pembina,2026-02-20,7
+North Dakota,Walsh,2026-02-20,1
+North Dakota,Pembina,2026-02-27,10
+North Dakota,Pembina,2026-03-06,1
+North Dakota,Traill,2026-03-06,1
+North Dakota,Pembina,2026-03-13,1
+North Dakota,Pembina,2026-03-20,2
+North Dakota,Ransom,2026-04-03,5
+North Dakota,Ransom,2026-04-10,1
+North Dakota,Grand Forks,2026-04-17,1
+North Dakota,Grand Forks,2026-04-24,1
+North Dakota,Dunn,2026-05-01,1
+North Dakota,Grand Forks,2026-05-01,1
+North Dakota,Cass,2026-05-15,1
+North Dakota,Grand Forks,2026-05-15,1
+Ohio,Ashtabula,2025-02-28,2
+Ohio,Ashtabula,2025-03-07,1
+Ohio,Allen,2025-03-14,1
+Ohio,Ashtabula,2025-03-14,7
+Ohio,Ashtabula,2025-04-04,1
+Ohio,Holmes,2025-04-04,1
+Ohio,Knox,2025-04-04,7
+Ohio,Ashtabula,2025-04-11,3
+Ohio,Knox,2025-04-11,7
+Ohio,Ashtabula,2025-04-18,2
+Ohio,Defiance,2025-04-18,1
+Ohio,Cuyahoga,2025-05-02,1
+Ohio,Franklin,2025-05-23,1
+Ohio,Muskingum,2025-08-29,3
+Ohio,Franklin,2025-09-19,1
+Ohio,Franklin,2025-09-26,1
+Ohio,Franklin,2025-10-03,2
+Ohio,Franklin,2025-10-10,1
+Ohio,Franklin,2025-10-24,1
+Ohio,Cuyahoga,2026-01-02,1
+Ohio,Cuyahoga,2026-01-09,2
+Ohio,Cuyahoga,2026-01-16,1
+Ohio,Franklin,2026-02-20,2
+Ohio,Franklin,2026-02-27,4
+Ohio,Ottawa,2026-03-20,1
+Ohio,Franklin,2026-03-27,1
+Ohio,Ashtabula,2026-07-24,2
+Ohio,Ashtabula,2026-07-31,1
+Ohio,Ashtabula,2026-08-07,4
+Ohio,Geauga,2026-08-07,13
+Ohio,Holmes,2026-08-07,1
+Ohio,Knox,2026-08-07,1
+Ohio,Trumbull,2026-08-07,2
+Ohio,Tuscarawas,2026-08-07,8
+Ohio,Wayne,2026-08-07,2
+Ohio,Ashtabula,2026-08-14,12
+Ohio,Geauga,2026-08-14,5
+Ohio,Harrison,2026-08-14,3
+Ohio,Holmes,2026-08-14,1
+Ohio,Tuscarawas,2026-08-14,1
+Ohio,Ashtabula,2026-08-21,5
+Ohio,Geauga,2026-08-21,6
+Ohio,Harrison,2026-08-21,7
+Ohio,Holmes,2026-08-21,2
+Ohio,Knox,2026-08-21,1
+Ohio,Meigs,2026-08-21,4
+Ohio,Trumbull,2026-08-21,1
+Ohio,Tuscarawas,2026-08-21,3
+Ohio,Wayne,2026-08-21,3
+Ohio,Geauga,2026-08-28,4
+Ohio,Holmes,2026-08-28,1
+Ohio,Knox,2026-08-28,2
+Ohio,Wayne,2026-08-28,1
+Ohio,Ashtabula,2026-09-04,3
+Ohio,Gallia,2026-09-04,1
+Ohio,Geauga,2026-09-04,4
+Ohio,Holmes,2026-09-04,1
+Ohio,Morgan,2026-09-04,1
+Ohio,Trumbull,2026-09-04,2
+Ohio,Wayne,2026-09-04,3
+Ohio,Ashtabula,2026-09-11,3
+Ohio,Gallia,2026-09-11,2
+Ohio,Geauga,2026-09-11,1
+Ohio,Harrison,2026-09-11,1
+Ohio,Holmes,2026-09-11,1
+Ohio,Knox,2026-09-11,1
+Ohio,Portage,2026-09-11,1
+Ohio,Trumbull,2026-09-11,1
+Ohio,Ashtabula,2026-09-18,2
+Ohio,Geauga,2026-09-18,5
+Ohio,Holmes,2026-09-18,2
+Ohio,Morgan,2026-09-18,2
+Ohio,Trumbull,2026-09-18,1
+Ohio,Tuscarawas,2026-09-18,1
+Ohio,Wayne,2026-09-18,34
+Ohio,Geauga,2026-09-25,7
+Ohio,Morrow,2026-09-25,8
+Ohio,Trumbull,2026-09-25,1
+Ohio,Wayne,2026-09-25,1
+Ohio,Ashland,2026-10-02,1
+Ohio,Geauga,2026-10-02,5
+Ohio,Morrow,2026-10-02,1
+Ohio,Stark,2026-10-02,1
+Ohio,Vinton,2026-10-02,1
+Ohio,Wood,2026-10-02,1
+Ohio,Ashtabula,2026-10-09,10
+Ohio,Geauga,2026-10-09,2
+Ohio,Hancock,2026-10-09,1
+Ohio,Harrison,2026-10-09,3
+Ohio,Morrow,2026-10-09,3
+Ohio,Wayne,2026-10-09,1
+Ohio,Ashtabula,2026-10-16,2
+Ohio,Franklin,2026-10-16,1
+Ohio,Geauga,2026-10-16,1
+Ohio,Harrison,2026-10-16,4
+Ohio,Medina,2026-10-16,16
+Ohio,Morrow,2026-10-16,1
+Ohio,Pike,2026-10-16,1
+Ohio,Trumbull,2026-10-16,1
+Ohio,Geauga,2026-10-23,1
+Ohio,Medina,2026-10-23,2
+Ohio,Pike,2026-10-23,1
+Ohio,Trumbull,2026-10-23,1
+Ohio,Van Wert,2026-10-23,1
+Ohio,Ashtabula,2026-10-30,3
+Ohio,Holmes,2026-10-30,1
+Ohio,Medina,2026-10-30,9
+Ohio,Pike,2026-10-30,20
+Ohio,Trumbull,2026-10-30,1
+Ohio,Van Wert,2026-10-30,2
+Ohio,Ashland,2026-11-06,7
+Ohio,Mercer,2026-11-06,4
+Ohio,Pike,2026-11-06,1
+Ohio,Trumbull,2026-11-06,2
+Ohio,Ashtabula,2026-11-13,6
+Ohio,Geauga,2026-11-13,3
+Ohio,Mahoning,2026-11-13,1
+Ohio,Medina,2026-11-13,1
+Ohio,Pike,2026-11-13,1
+Ohio,Trumbull,2026-11-13,2
+Ohio,Tuscarawas,2026-11-13,2
+Ohio,Wayne,2026-11-13,1
+Ohio,Ashtabula,2026-11-20,5
+Ohio,Geauga,2026-11-20,9
+Ohio,Holmes,2026-11-20,4
+Ohio,Jackson,2026-11-20,1
+Ohio,Mahoning,2026-11-20,1
+Ohio,Paulding,2026-11-20,1
+Ohio,Pike,2026-11-20,2
+Ohio,Trumbull,2026-11-20,1
+Ohio,Wayne,2026-11-20,8
+Ohio,Ashland,2026-11-27,5
+Ohio,Coshocton,2026-11-27,3
+Ohio,Gallia,2026-11-27,4
+Ohio,Geauga,2026-11-27,4
+Ohio,Holmes,2026-11-27,1
+Ohio,Medina,2026-11-27,12
+Ohio,Mercer,2026-11-27,4
+Ohio,Monroe,2026-11-27,1
+Ohio,Pike,2026-11-27,1
+Ohio,Trumbull,2026-11-27,3
+Ohio,Wayne,2026-11-27,5
+Ohio,Ashland,2026-12-04,2
+Ohio,Ashtabula,2026-12-04,8
+Ohio,Coshocton,2026-12-04,2
+Ohio,Defiance,2026-12-04,1
+Ohio,Gallia,2026-12-04,20
+Ohio,Geauga,2026-12-04,4
+Ohio,Holmes,2026-12-04,1
+Ohio,Jackson,2026-12-04,1
+Ohio,Medina,2026-12-04,13
+Ohio,Mercer,2026-12-04,2
+Ohio,Trumbull,2026-12-04,1
+Ohio,Wayne,2026-12-04,1
+Ohio,Allen,2026-12-11,1
+Ohio,Ashland,2026-12-11,1
+Ohio,Coshocton,2026-12-11,4
+Ohio,Defiance,2026-12-11,1
+Ohio,Gallia,2026-12-11,11
+Ohio,Geauga,2026-12-11,3
+Ohio,Medina,2026-12-11,1
+Ohio,Mercer,2026-12-11,1
+Ohio,Pike,2026-12-11,1
+Ohio,Putnam,2026-12-11,1
+Ohio,Trumbull,2026-12-11,1
+Ohio,Van Wert,2026-12-11,1
+Ohio,Wayne,2026-12-11,7
+Ohio,Williams,2026-12-11,1
+Ohio,Ashtabula,2026-12-18,12
+Ohio,Coshocton,2026-12-18,1
+Ohio,Gallia,2026-12-18,1
+Ohio,Geauga,2026-12-18,1
+Ohio,Hardin,2026-12-18,1
+Ohio,Holmes,2026-12-18,2
+Ohio,Logan,2026-12-18,1
+Ohio,Medina,2026-12-18,20
+Ohio,Mercer,2026-12-18,5
+Ohio,Noble,2026-12-18,1
+Ohio,Richland,2026-12-18,1
+Ohio,Trumbull,2026-12-18,1
+Ohio,Wayne,2026-12-18,20
+Oklahoma,Oklahoma,2025-03-28,7
+Oklahoma,Oklahoma,2025-04-04,1
+Oklahoma,Oklahoma,2025-04-18,1
+Oklahoma,Oklahoma,2025-04-25,3
+Oklahoma,Oklahoma,2025-05-02,1
+Oklahoma,Oklahoma,2025-05-09,1
+Oklahoma,Oklahoma,2025-06-06,2
+Oklahoma,Oklahoma,2025-06-13,1
+Oklahoma,Oklahoma,2026-02-06,1
+Oregon,Multnomah,2025-06-27,1
+Oregon,Clackamas,2026-01-30,2
+Oregon,Linn,2026-01-30,3
+Oregon,Clackamas,2026-02-27,1
+Oregon,Clackamas,2026-03-20,2
+Oregon,Linn,2026-03-20,2
+Oregon,Clackamas,2026-03-27,1
+Oregon,Clackamas,2026-04-03,1
+Oregon,Linn,2026-04-03,1
+Oregon,Linn,2026-04-10,1
+Oregon,Clackamas,2026-04-17,3
+Oregon,Linn,2026-04-17,3
+Oregon,Clackamas,2026-05-01,1
+Oregon,Linn,2026-05-01,1
+Oregon,Clackamas,2026-05-22,1
+Oregon,Linn,2026-06-26,1
+Oregon,Clackamas,2026-07-17,3
+Oregon,Linn,2026-07-17,3
+Oregon,Clackamas,2026-07-24,1
+Oregon,Clackamas,2026-08-07,4
+Oregon,Linn,2026-08-07,4
+Oregon,Clackamas,2026-08-14,3
+Oregon,Linn,2026-08-14,3
+Oregon,Linn,2026-08-21,1
+Oregon,Clackamas,2026-08-28,2
+Oregon,Linn,2026-08-28,2
+Oregon,Clackamas,2026-09-04,2
+Oregon,Linn,2026-09-04,2
+Oregon,Clackamas,2026-09-11,2
+Oregon,Linn,2026-09-11,1
+Oregon,Linn,2026-09-18,1
+Oregon,Clackamas,2026-10-02,1
+Oregon,Linn,2026-10-02,1
+Pennsylvania,Montgomery,2025-03-07,1
+Pennsylvania,Bucks,2025-03-28,1
+Pennsylvania,Erie,2025-03-28,2
+Pennsylvania,Erie,2025-04-04,1
+Pennsylvania,Philadelphia,2025-04-04,1
+Pennsylvania,Philadelphia,2025-04-11,1
+Pennsylvania,Erie,2025-04-18,2
+Pennsylvania,Lancaster,2025-04-18,1
+Pennsylvania,Erie,2025-05-09,3
+Pennsylvania,Erie,2025-08-22,1
+Pennsylvania,Cumberland,2025-12-19,2
+Pennsylvania,Lancaster,2026-02-06,5
+Pennsylvania,Chester,2026-02-27,1
+Pennsylvania,Lancaster,2026-02-27,2
+Pennsylvania,Montgomery,2026-02-27,3
+Pennsylvania,Lancaster,2026-03-06,1
+Pennsylvania,Lebanon,2026-05-08,11
+Pennsylvania,Dauphin,2026-05-29,1
+Pennsylvania,Lancaster,2026-05-29,10
+Pennsylvania,Lebanon,2026-05-29,3
+Pennsylvania,Berks,2026-06-05,1
+Pennsylvania,Dauphin,2026-06-05,1
+Pennsylvania,Lancaster,2026-06-05,16
+Pennsylvania,Lebanon,2026-06-05,5
+Pennsylvania,Lancaster,2026-06-12,4
+Pennsylvania,Lancaster,2026-06-19,2
+Pennsylvania,Lebanon,2026-06-19,1
+Pennsylvania,Berks,2026-06-26,1
+Pennsylvania,Lancaster,2026-06-26,9
+Pennsylvania,Northumberland,2026-06-26,6
+Pennsylvania,York,2026-06-26,1
+Pennsylvania,Chester,2026-07-03,2
+Pennsylvania,Lancaster,2026-07-03,2
+Pennsylvania,York,2026-07-03,1
+Pennsylvania,Berks,2026-07-10,1
+Pennsylvania,Chester,2026-07-10,2
+Pennsylvania,Lancaster,2026-07-10,12
+Pennsylvania,Chester,2026-07-17,2
+Pennsylvania,Lancaster,2026-07-17,5
+Pennsylvania,Berks,2026-07-24,1
+Pennsylvania,Chester,2026-07-24,4
+Pennsylvania,Indiana,2026-07-24,1
+Pennsylvania,Lancaster,2026-07-24,11
+Pennsylvania,Mifflin,2026-07-24,1
+Pennsylvania,Snyder,2026-07-24,1
+Pennsylvania,York,2026-07-24,1
+Pennsylvania,Bedford,2026-07-31,1
+Pennsylvania,Chester,2026-07-31,8
+Pennsylvania,Indiana,2026-07-31,2
+Pennsylvania,Lancaster,2026-07-31,19
+Pennsylvania,Northumberland,2026-07-31,1
+Pennsylvania,Perry,2026-07-31,1
+Pennsylvania,York,2026-07-31,4
+Pennsylvania,Centre,2026-08-07,2
+Pennsylvania,Chester,2026-08-07,3
+Pennsylvania,Clarion,2026-08-07,1
+Pennsylvania,Jefferson,2026-08-07,3
+Pennsylvania,Lancaster,2026-08-07,34
+Pennsylvania,Lehigh,2026-08-07,2
+Pennsylvania,Mifflin,2026-08-07,5
+Pennsylvania,Perry,2026-08-07,3
+Pennsylvania,Snyder,2026-08-07,1
+Pennsylvania,York,2026-08-07,5
+Pennsylvania,Centre,2026-08-14,4
+Pennsylvania,Chester,2026-08-14,15
+Pennsylvania,Clarion,2026-08-14,1
+Pennsylvania,Clearfield,2026-08-14,4
+Pennsylvania,Dauphin,2026-08-14,1
+Pennsylvania,Huntingdon,2026-08-14,1
+Pennsylvania,Indiana,2026-08-14,1
+Pennsylvania,Jefferson,2026-08-14,1
+Pennsylvania,Lancaster,2026-08-14,28
+Pennsylvania,Mifflin,2026-08-14,8
+Pennsylvania,Snyder,2026-08-14,2
+Pennsylvania,York,2026-08-14,3
+Pennsylvania,Bedford,2026-08-21,1
+Pennsylvania,Centre,2026-08-21,7
+Pennsylvania,Chester,2026-08-21,4
+Pennsylvania,Clearfield,2026-08-21,4
+Pennsylvania,Clinton,2026-08-21,1
+Pennsylvania,Columbia,2026-08-21,1
+Pennsylvania,Elk,2026-08-21,4
+Pennsylvania,Indiana,2026-08-21,4
+Pennsylvania,Jefferson,2026-08-21,7
+Pennsylvania,Lancaster,2026-08-21,20
+Pennsylvania,Lebanon,2026-08-21,1
+Pennsylvania,Lycoming,2026-08-21,1
+Pennsylvania,Mercer,2026-08-21,1
+Pennsylvania,Mifflin,2026-08-21,11
+Pennsylvania,Snyder,2026-08-21,9
+Pennsylvania,Somerset,2026-08-21,3
+Pennsylvania,Union,2026-08-21,1
+Pennsylvania,Venango,2026-08-21,1
+Pennsylvania,Warren,2026-08-21,2
+Pennsylvania,Centre,2026-08-28,2
+Pennsylvania,Chester,2026-08-28,2
+Pennsylvania,Clearfield,2026-08-28,1
+Pennsylvania,Clinton,2026-08-28,1
+Pennsylvania,Franklin,2026-08-28,1
+Pennsylvania,Jefferson,2026-08-28,5
+Pennsylvania,Lancaster,2026-08-28,30
+Pennsylvania,Lycoming,2026-08-28,2
+Pennsylvania,Mercer,2026-08-28,2
+Pennsylvania,Mifflin,2026-08-28,18
+Pennsylvania,Potter,2026-08-28,4
+Pennsylvania,Snyder,2026-08-28,8
+Pennsylvania,Somerset,2026-08-28,1
+Pennsylvania,Union,2026-08-28,1
+Pennsylvania,Warren,2026-08-28,1
+Pennsylvania,Westmoreland,2026-08-28,1
+Pennsylvania,York,2026-08-28,2
+Pennsylvania,Adams,2026-09-04,1
+Pennsylvania,Armstrong,2026-09-04,1
+Pennsylvania,Cambria,2026-09-04,1
+Pennsylvania,Centre,2026-09-04,2
+Pennsylvania,Chester,2026-09-04,13
+Pennsylvania,Clarion,2026-09-04,3
+Pennsylvania,Clearfield,2026-09-04,3
+Pennsylvania,Clinton,2026-09-04,2
+Pennsylvania,Cumberland,2026-09-04,1
+Pennsylvania,Dauphin,2026-09-04,1
+Pennsylvania,Franklin,2026-09-04,1
+Pennsylvania,Indiana,2026-09-04,2
+Pennsylvania,Jefferson,2026-09-04,8
+Pennsylvania,Lancaster,2026-09-04,36
+Pennsylvania,McKean,2026-09-04,3
+Pennsylvania,Mercer,2026-09-04,1
+Pennsylvania,Mifflin,2026-09-04,14
+Pennsylvania,Montour,2026-09-04,1
+Pennsylvania,Potter,2026-09-04,2
+Pennsylvania,Snyder,2026-09-04,3
+Pennsylvania,Somerset,2026-09-04,8
+Pennsylvania,Union,2026-09-04,2
+Pennsylvania,Warren,2026-09-04,3
+Pennsylvania,York,2026-09-04,5
+Pennsylvania,Centre,2026-09-11,1
+Pennsylvania,Chester,2026-09-11,9
+Pennsylvania,Clearfield,2026-09-11,4
+Pennsylvania,Indiana,2026-09-11,1
+Pennsylvania,Jefferson,2026-09-11,2
+Pennsylvania,Lancaster,2026-09-11,49
+Pennsylvania,McKean,2026-09-11,5
+Pennsylvania,Mifflin,2026-09-11,17
+Pennsylvania,Northumberland,2026-09-11,1
+Pennsylvania,Snyder,2026-09-11,3
+Pennsylvania,Somerset,2026-09-11,1
+Pennsylvania,Union,2026-09-11,3
+Pennsylvania,Warren,2026-09-11,1
+Pennsylvania,York,2026-09-11,2
+Pennsylvania,Bradford,2026-09-18,1
+Pennsylvania,Centre,2026-09-18,1
+Pennsylvania,Chester,2026-09-18,7
+Pennsylvania,Clarion,2026-09-18,1
+Pennsylvania,Clearfield,2026-09-18,3
+Pennsylvania,Clinton,2026-09-18,1
+Pennsylvania,Columbia,2026-09-18,1
+Pennsylvania,Dauphin,2026-09-18,3
+Pennsylvania,Franklin,2026-09-18,1
+Pennsylvania,Huntingdon,2026-09-18,1
+Pennsylvania,Indiana,2026-09-18,3
+Pennsylvania,Jefferson,2026-09-18,6
+Pennsylvania,Lancaster,2026-09-18,29
+Pennsylvania,McKean,2026-09-18,1
+Pennsylvania,Mercer,2026-09-18,3
+Pennsylvania,Mifflin,2026-09-18,19
+Pennsylvania,Montour,2026-09-18,1
+Pennsylvania,Snyder,2026-09-18,8
+Pennsylvania,York,2026-09-18,1
+Pennsylvania,Armstrong,2026-09-25,1
+Pennsylvania,Berks,2026-09-25,1
+Pennsylvania,Chester,2026-09-25,10
+Pennsylvania,Clarion,2026-09-25,2
+Pennsylvania,Clearfield,2026-09-25,7
+Pennsylvania,Clinton,2026-09-25,1
+Pennsylvania,Columbia,2026-09-25,2
+Pennsylvania,Elk,2026-09-25,2
+Pennsylvania,Franklin,2026-09-25,1
+Pennsylvania,Huntingdon,2026-09-25,1
+Pennsylvania,Jefferson,2026-09-25,9
+Pennsylvania,Lancaster,2026-09-25,35
+Pennsylvania,Lycoming,2026-09-25,1
+Pennsylvania,Mercer,2026-09-25,11
+Pennsylvania,Mifflin,2026-09-25,9
+Pennsylvania,Montour,2026-09-25,1
+Pennsylvania,Northumberland,2026-09-25,1
+Pennsylvania,Schuylkill,2026-09-25,1
+Pennsylvania,Snyder,2026-09-25,6
+Pennsylvania,Somerset,2026-09-25,1
+Pennsylvania,Union,2026-09-25,10
+Pennsylvania,Warren,2026-09-25,1
+Pennsylvania,Westmoreland,2026-09-25,1
+Pennsylvania,York,2026-09-25,7
+Pennsylvania,Berks,2026-10-02,1
+Pennsylvania,Centre,2026-10-02,2
+Pennsylvania,Chester,2026-10-02,1
+Pennsylvania,Clarion,2026-10-02,1
+Pennsylvania,Clearfield,2026-10-02,7
+Pennsylvania,Clinton,2026-10-02,10
+Pennsylvania,Columbia,2026-10-02,1
+Pennsylvania,Franklin,2026-10-02,1
+Pennsylvania,Huntingdon,2026-10-02,2
+Pennsylvania,Indiana,2026-10-02,4
+Pennsylvania,Jefferson,2026-10-02,3
+Pennsylvania,Lancaster,2026-10-02,32
+Pennsylvania,McKean,2026-10-02,2
+Pennsylvania,Mercer,2026-10-02,2
+Pennsylvania,Mifflin,2026-10-02,15
+Pennsylvania,Union,2026-10-02,1
+Pennsylvania,Warren,2026-10-02,2
+Pennsylvania,York,2026-10-02,1
+Pennsylvania,Allegheny,2026-10-09,2
+Pennsylvania,Centre,2026-10-09,7
+Pennsylvania,Chester,2026-10-09,4
+Pennsylvania,Clarion,2026-10-09,1
+Pennsylvania,Clearfield,2026-10-09,13
+Pennsylvania,Clinton,2026-10-09,16
+Pennsylvania,Franklin,2026-10-09,2
+Pennsylvania,Huntingdon,2026-10-09,2
+Pennsylvania,Indiana,2026-10-09,6
+Pennsylvania,Jefferson,2026-10-09,19
+Pennsylvania,Juniata,2026-10-09,1
+Pennsylvania,Lancaster,2026-10-09,24
+Pennsylvania,McKean,2026-10-09,1
+Pennsylvania,Mercer,2026-10-09,5
+Pennsylvania,Mifflin,2026-10-09,50
+Pennsylvania,Montour,2026-10-09,1
+Pennsylvania,Schuylkill,2026-10-09,1
+Pennsylvania,Snyder,2026-10-09,6
+Pennsylvania,Armstrong,2026-10-16,1
+Pennsylvania,Berks,2026-10-16,1
+Pennsylvania,Blair,2026-10-16,1
+Pennsylvania,Cambria,2026-10-16,1
+Pennsylvania,Centre,2026-10-16,4
+Pennsylvania,Chester,2026-10-16,4
+Pennsylvania,Clarion,2026-10-16,2
+Pennsylvania,Clearfield,2026-10-16,1
+Pennsylvania,Clinton,2026-10-16,3
+Pennsylvania,Dauphin,2026-10-16,3
+Pennsylvania,Elk,2026-10-16,1
+Pennsylvania,Franklin,2026-10-16,2
+Pennsylvania,Indiana,2026-10-16,14
+Pennsylvania,Jefferson,2026-10-16,2
+Pennsylvania,Juniata,2026-10-16,11
+Pennsylvania,Lancaster,2026-10-16,37
+Pennsylvania,Lycoming,2026-10-16,1
+Pennsylvania,Mercer,2026-10-16,1
+Pennsylvania,Mifflin,2026-10-16,26
+Pennsylvania,Schuylkill,2026-10-16,1
+Pennsylvania,Snyder,2026-10-16,3
+Pennsylvania,Warren,2026-10-16,2
+Pennsylvania,Centre,2026-10-23,5
+Pennsylvania,Chester,2026-10-23,1
+Pennsylvania,Clarion,2026-10-23,4
+Pennsylvania,Clearfield,2026-10-23,1
+Pennsylvania,Clinton,2026-10-23,1
+Pennsylvania,Crawford,2026-10-23,1
+Pennsylvania,Elk,2026-10-23,1
+Pennsylvania,Indiana,2026-10-23,4
+Pennsylvania,Jefferson,2026-10-23,13
+Pennsylvania,Lancaster,2026-10-23,15
+Pennsylvania,McKean,2026-10-23,5
+Pennsylvania,Northumberland,2026-10-23,1
+Pennsylvania,Schuylkill,2026-10-23,4
+Pennsylvania,Warren,2026-10-23,1
+Pennsylvania,York,2026-10-23,1
+Pennsylvania,Blair,2026-10-30,1
+Pennsylvania,Cambria,2026-10-30,4
+Pennsylvania,Centre,2026-10-30,4
+Pennsylvania,Chester,2026-10-30,1
+Pennsylvania,Clarion,2026-10-30,6
+Pennsylvania,Clearfield,2026-10-30,1
+Pennsylvania,Clinton,2026-10-30,5
+Pennsylvania,Cumberland,2026-10-30,1
+Pennsylvania,Dauphin,2026-10-30,1
+Pennsylvania,Elk,2026-10-30,1
+Pennsylvania,Franklin,2026-10-30,3
+Pennsylvania,Huntingdon,2026-10-30,1
+Pennsylvania,Indiana,2026-10-30,6
+Pennsylvania,Jefferson,2026-10-30,9
+Pennsylvania,Lancaster,2026-10-30,20
+Pennsylvania,Lebanon,2026-10-30,1
+Pennsylvania,Lycoming,2026-10-30,1
+Pennsylvania,Mercer,2026-10-30,3
+Pennsylvania,Mifflin,2026-10-30,5
+Pennsylvania,Northumberland,2026-10-30,3
+Pennsylvania,Snyder,2026-10-30,2
+Pennsylvania,Union,2026-10-30,1
+Pennsylvania,Washington,2026-10-30,1
+Pennsylvania,York,2026-10-30,1
+Pennsylvania,Armstrong,2026-11-06,1
+Pennsylvania,Blair,2026-11-06,1
+Pennsylvania,Butler,2026-11-06,5
+Pennsylvania,Chester,2026-11-06,1
+Pennsylvania,Clarion,2026-11-06,3
+Pennsylvania,Clearfield,2026-11-06,2
+Pennsylvania,Clinton,2026-11-06,5
+Pennsylvania,Cumberland,2026-11-06,1
+Pennsylvania,Dauphin,2026-11-06,5
+Pennsylvania,Elk,2026-11-06,1
+Pennsylvania,Franklin,2026-11-06,1
+Pennsylvania,Huntingdon,2026-11-06,1
+Pennsylvania,Indiana,2026-11-06,13
+Pennsylvania,Jefferson,2026-11-06,7
+Pennsylvania,Lancaster,2026-11-06,21
+Pennsylvania,Lycoming,2026-11-06,2
+Pennsylvania,McKean,2026-11-06,2
+Pennsylvania,Mercer,2026-11-06,2
+Pennsylvania,Mifflin,2026-11-06,7
+Pennsylvania,Northumberland,2026-11-06,1
+Pennsylvania,Warren,2026-11-06,6
+Pennsylvania,York,2026-11-06,1
+Pennsylvania,Berks,2026-11-13,1
+Pennsylvania,Centre,2026-11-13,2
+Pennsylvania,Chester,2026-11-13,2
+Pennsylvania,Clarion,2026-11-13,1
+Pennsylvania,Clinton,2026-11-13,8
+Pennsylvania,Crawford,2026-11-13,1
+Pennsylvania,Dauphin,2026-11-13,1
+Pennsylvania,Indiana,2026-11-13,4
+Pennsylvania,Jefferson,2026-11-13,7
+Pennsylvania,Lancaster,2026-11-13,20
+Pennsylvania,Mercer,2026-11-13,1
+Pennsylvania,Perry,2026-11-13,1
+Pennsylvania,Union,2026-11-13,1
+Pennsylvania,Warren,2026-11-13,2
+Pennsylvania,York,2026-11-13,2
+Pennsylvania,Berks,2026-11-20,2
+Pennsylvania,Bucks,2026-11-20,1
+Pennsylvania,Centre,2026-11-20,7
+Pennsylvania,Chester,2026-11-20,4
+Pennsylvania,Clarion,2026-11-20,1
+Pennsylvania,Clinton,2026-11-20,5
+Pennsylvania,Crawford,2026-11-20,8
+Pennsylvania,Dauphin,2026-11-20,4
+Pennsylvania,Franklin,2026-11-20,2
+Pennsylvania,Indiana,2026-11-20,2
+Pennsylvania,Jefferson,2026-11-20,11
+Pennsylvania,Lancaster,2026-11-20,29
+Pennsylvania,Lebanon,2026-11-20,1
+Pennsylvania,Lycoming,2026-11-20,5
+Pennsylvania,Mercer,2026-11-20,2
+Pennsylvania,Northumberland,2026-11-20,1
+Pennsylvania,Schuylkill,2026-11-20,1
+Pennsylvania,Warren,2026-11-20,1
+Pennsylvania,York,2026-11-20,3
+Pennsylvania,Blair,2026-11-27,3
+Pennsylvania,Chester,2026-11-27,2
+Pennsylvania,Crawford,2026-11-27,6
+Pennsylvania,Dauphin,2026-11-27,8
+Pennsylvania,Indiana,2026-11-27,2
+Pennsylvania,Jefferson,2026-11-27,2
+Pennsylvania,Lancaster,2026-11-27,14
+Pennsylvania,Lycoming,2026-11-27,3
+Pennsylvania,Mifflin,2026-11-27,4
+Pennsylvania,Snyder,2026-11-27,1
+Pennsylvania,York,2026-11-27,3
+Pennsylvania,Blair,2026-12-04,4
+Pennsylvania,Centre,2026-12-04,9
+Pennsylvania,Chester,2026-12-04,13
+Pennsylvania,Clinton,2026-12-04,9
+Pennsylvania,Crawford,2026-12-04,2
+Pennsylvania,Dauphin,2026-12-04,5
+Pennsylvania,Franklin,2026-12-04,3
+Pennsylvania,Indiana,2026-12-04,4
+Pennsylvania,Jefferson,2026-12-04,8
+Pennsylvania,Juniata,2026-12-04,6
+Pennsylvania,Lancaster,2026-12-04,53
+Pennsylvania,Mifflin,2026-12-04,3
+Pennsylvania,Montour,2026-12-04,1
+Pennsylvania,Perry,2026-12-04,1
+Pennsylvania,Union,2026-12-04,1
+Pennsylvania,Warren,2026-12-04,1
+Pennsylvania,York,2026-12-04,1
+Pennsylvania,Armstrong,2026-12-11,2
+Pennsylvania,Berks,2026-12-11,1
+Pennsylvania,Blair,2026-12-11,2
+Pennsylvania,Centre,2026-12-11,2
+Pennsylvania,Clinton,2026-12-11,5
+Pennsylvania,Crawford,2026-12-11,2
+Pennsylvania,Dauphin,2026-12-11,2
+Pennsylvania,Indiana,2026-12-11,4
+Pennsylvania,Jefferson,2026-12-11,1
+Pennsylvania,Juniata,2026-12-11,19
+Pennsylvania,Lancaster,2026-12-11,42
+Pennsylvania,Lebanon,2026-12-11,1
+Pennsylvania,Lycoming,2026-12-11,1
+Pennsylvania,Mercer,2026-12-11,2
+Pennsylvania,Mifflin,2026-12-11,4
+Pennsylvania,Northumberland,2026-12-11,1
+Pennsylvania,Snyder,2026-12-11,2
+Pennsylvania,York,2026-12-11,2
+Pennsylvania,Adams,2026-12-18,2
+Pennsylvania,Bedford,2026-12-18,1
+Pennsylvania,Centre,2026-12-18,8
+Pennsylvania,Chester,2026-12-18,13
+Pennsylvania,Clinton,2026-12-18,3
+Pennsylvania,Dauphin,2026-12-18,1
+Pennsylvania,Indiana,2026-12-18,3
+Pennsylvania,Jefferson,2026-12-18,4
+Pennsylvania,Juniata,2026-12-18,5
+Pennsylvania,Lancaster,2026-12-18,34
+Pennsylvania,Lycoming,2026-12-18,2
+Pennsylvania,Mifflin,2026-12-18,1
+Pennsylvania,York,2026-12-18,2
+Rhode Island,Providence,2025-01-24,1
+Rhode Island,Providence,2026-05-01,2
+South Carolina,Spartanburg,2025-09-12,1
+South Carolina,Spartanburg,2025-09-26,1
+South Carolina,Spartanburg,2025-10-03,4
+South Carolina,Spartanburg,2025-10-10,2
+South Carolina,Spartanburg,2025-10-17,7
+South Carolina,Spartanburg,2025-10-24,6
+South Carolina,Spartanburg,2025-10-31,12
+South Carolina,Spartanburg,2025-11-07,1
+South Carolina,Spartanburg,2025-11-14,10
+South Carolina,Spartanburg,2025-11-21,8
+South Carolina,Spartanburg,2025-11-28,13
+South Carolina,Spartanburg,2025-12-05,22
+South Carolina,Spartanburg,2025-12-12,42
+South Carolina,Spartanburg,2025-12-19,18
+South Carolina,Spartanburg,2025-12-26,12
+South Carolina,Spartanburg,2026-01-02,29
+South Carolina,Spartanburg,2026-01-09,125
+South Carolina,Spartanburg,2026-01-16,248
+South Carolina,Spartanburg,2026-01-23,142
+South Carolina,Spartanburg,2026-01-30,147
+South Carolina,Spartanburg,2026-02-06,70
+South Carolina,Sumter,2026-02-06,3
+South Carolina,Spartanburg,2026-02-13,30
+South Carolina,Spartanburg,2026-02-20,23
+South Carolina,Spartanburg,2026-02-27,12
+South Carolina,Spartanburg,2026-03-06,6
+South Carolina,Spartanburg,2026-03-13,5
+South Carolina,Spartanburg,2026-03-20,1
+South Carolina,Saluda,2026-04-17,1
+South Dakota,Meade,2025-06-06,1
+South Dakota,Pennington,2025-06-06,1
+South Dakota,Pennington,2025-06-13,1
+South Dakota,Meade,2025-06-20,1
+South Dakota,Lincoln,2025-06-27,2
+South Dakota,Lincoln,2025-07-04,6
+South Dakota,Butte,2025-12-05,1
+South Dakota,Butte,2025-12-19,2
+South Dakota,Butte,2025-12-26,1
+South Dakota,Grant,2026-01-30,5
+South Dakota,Grant,2026-02-06,1
+South Dakota,Brookings,2026-02-27,1
+South Dakota,Brown,2026-03-27,1
+South Dakota,Brookings,2026-06-12,2
+South Dakota,Edmunds,2026-07-10,1
+Tennessee,Mid-Cumberland Region,2025-03-21,1
+Tennessee,Mid-Cumberland Region,2025-03-28,1
+Tennessee,Upper Cumberland Region,2025-04-04,2
+Tennessee,Upper Cumberland Region,2025-04-18,2
+Tennessee,Mid-Cumberland Region,2025-09-12,1
+Tennessee,Nashville-Davidson County Region,2025-11-07,1
+Tennessee,Mid-Cumberland Region,2026-07-10,1
+Tennessee,Nashville-Davidson County Region,2026-07-10,1
+Tennessee,Memphis-Shelby County Region,2026-07-24,1
+Tennessee,East Tennessee Region,2026-08-28,1
+Tennessee,East Tennessee Region,2026-09-04,2
+Tennessee,East Tennessee Region,2026-09-11,3
+Tennessee,East Tennessee Region,2026-11-06,1
+Tennessee,Nashville-Davidson County Region,2026-11-06,1
+Texas,Harris,2025-01-24,2
+Texas,Gaines,2025-02-07,6
+Texas,Gaines,2025-02-14,36
+Texas,Lynn,2025-02-14,1
+Texas,Terry,2025-02-14,3
+Texas,Yoakum,2025-02-14,2
+Texas,Dawson,2025-02-21,6
+Texas,Ector,2025-02-21,1
+Texas,Gaines,2025-02-21,15
+Texas,Lubbock,2025-02-21,1
+Texas,Terry,2025-02-21,17
+Texas,Yoakum,2025-02-21,2
+Texas,Dallam,2025-02-28,4
+Texas,Dawson,2025-02-28,2
+Texas,Ector,2025-02-28,1
+Texas,Gaines,2025-02-28,41
+Texas,Lubbock,2025-02-28,1
+Texas,Martin,2025-02-28,3
+Texas,Terry,2025-02-28,1
+Texas,Yoakum,2025-02-28,2
+Texas,Dallam,2025-03-07,1
+Texas,Dawson,2025-03-07,1
+Texas,Gaines,2025-03-07,39
+Texas,Lubbock,2025-03-07,1
+Texas,Rockwall,2025-03-07,1
+Texas,Terry,2025-03-07,8
+Texas,Travis,2025-03-07,1
+Texas,Yoakum,2025-03-07,2
+Texas,Cochran,2025-03-14,6
+Texas,Dallam,2025-03-14,1
+Texas,Dawson,2025-03-14,2
+Texas,Gaines,2025-03-14,37
+Texas,Lamar,2025-03-14,4
+Texas,Lubbock,2025-03-14,1
+Texas,Terry,2025-03-14,7
+Texas,Yoakum,2025-03-14,3
+Texas,Cochran,2025-03-21,1
+Texas,Dawson,2025-03-21,2
+Texas,Gaines,2025-03-21,37
+Texas,Garza,2025-03-21,1
+Texas,Hale,2025-03-21,1
+Texas,Harris,2025-03-21,1
+Texas,Hockley,2025-03-21,1
+Texas,Lamar,2025-03-21,3
+Texas,Lubbock,2025-03-21,4
+Texas,Midland,2025-03-21,1
+Texas,Terry,2025-03-21,1
+Texas,Yoakum,2025-03-21,1
+Texas,Andrews,2025-03-28,1
+Texas,Cochran,2025-03-28,1
+Texas,Dallam,2025-03-28,1
+Texas,Dawson,2025-03-28,1
+Texas,Ector,2025-03-28,2
+Texas,Erath,2025-03-28,1
+Texas,Gaines,2025-03-28,59
+Texas,Hockley,2025-03-28,1
+Texas,Lamar,2025-03-28,3
+Texas,Lamb,2025-03-28,1
+Texas,Lubbock,2025-03-28,15
+Texas,Terry,2025-03-28,1
+Texas,Yoakum,2025-03-28,3
+Texas,Brown,2025-04-04,1
+Texas,Cochran,2025-04-04,1
+Texas,Dawson,2025-04-04,6
+Texas,Ector,2025-04-04,4
+Texas,Fort Bend,2025-04-04,1
+Texas,Gaines,2025-04-04,45
+Texas,Garza,2025-04-04,1
+Texas,Hale,2025-04-04,2
+Texas,Hockley,2025-04-04,1
+Texas,Lamar,2025-04-04,1
+Texas,Lubbock,2025-04-04,10
+Texas,Lynn,2025-04-04,1
+Texas,Terry,2025-04-04,5
+Texas,Yoakum,2025-04-04,2
+Texas,Borden,2025-04-11,1
+Texas,Cochran,2025-04-11,2
+Texas,Dawson,2025-04-11,1
+Texas,El Paso,2025-04-11,3
+Texas,Gaines,2025-04-11,40
+Texas,Hale,2025-04-11,2
+Texas,Lubbock,2025-04-11,5
+Texas,Randall,2025-04-11,1
+Texas,Terry,2025-04-11,4
+Texas,Yoakum,2025-04-11,1
+Texas,Andrews,2025-04-18,1
+Texas,Brazoria,2025-04-18,1
+Texas,Cochran,2025-04-18,1
+Texas,Dawson,2025-04-18,3
+Texas,Ector,2025-04-18,1
+Texas,El Paso,2025-04-18,15
+Texas,Gaines,2025-04-18,16
+Texas,Hockley,2025-04-18,2
+Texas,Lubbock,2025-04-18,4
+Texas,Midland,2025-04-18,1
+Texas,Parmer,2025-04-18,4
+Texas,Potter,2025-04-18,1
+Texas,Reeves,2025-04-18,1
+Texas,Terry,2025-04-18,5
+Texas,Upshur,2025-04-18,1
+Texas,Yoakum,2025-04-18,1
+Texas,Andrews,2025-04-25,1
+Texas,Atascosa,2025-04-25,1
+Texas,Bailey,2025-04-25,2
+Texas,Cochran,2025-04-25,2
+Texas,Collin,2025-04-25,1
+Texas,Dawson,2025-04-25,1
+Texas,Ector,2025-04-25,1
+Texas,El Paso,2025-04-25,4
+Texas,Gaines,2025-04-25,22
+Texas,Lamar,2025-04-25,3
+Texas,Lubbock,2025-04-25,5
+Texas,Midland,2025-04-25,1
+Texas,Rockwall,2025-04-25,1
+Texas,Terry,2025-04-25,7
+Texas,Upshur,2025-04-25,1
+Texas,Dawson,2025-05-02,1
+Texas,Denton,2025-05-02,1
+Texas,Eastland,2025-05-02,2
+Texas,Ector,2025-05-02,1
+Texas,El Paso,2025-05-02,16
+Texas,Gaines,2025-05-02,3
+Texas,Hardeman,2025-05-02,1
+Texas,Hockley,2025-05-02,1
+Texas,Lamar,2025-05-02,3
+Texas,Lubbock,2025-05-02,3
+Texas,Shackelford,2025-05-02,1
+Texas,Travis,2025-05-02,1
+Texas,Upshur,2025-05-02,3
+Texas,El Paso,2025-05-09,12
+Texas,Gaines,2025-05-09,7
+Texas,Lamar,2025-05-09,2
+Texas,Lubbock,2025-05-09,1
+Texas,Parmer,2025-05-09,1
+Texas,Tarrant,2025-05-09,2
+Texas,Terry,2025-05-09,1
+Texas,Yoakum,2025-05-09,1
+Texas,Carson,2025-05-16,1
+Texas,Collin,2025-05-16,1
+Texas,El Paso,2025-05-16,2
+Texas,Gaines,2025-05-16,3
+Texas,Lubbock,2025-05-16,1
+Texas,Brewster,2025-05-23,1
+Texas,Denton,2025-05-23,1
+Texas,El Paso,2025-05-23,4
+Texas,Gaines,2025-05-23,2
+Texas,Harrison,2025-05-23,1
+Texas,Hays,2025-05-23,1
+Texas,Lamar,2025-05-23,1
+Texas,McLennan,2025-05-23,1
+Texas,Midland,2025-05-23,2
+Texas,Randall,2025-05-23,2
+Texas,Scurry,2025-05-23,1
+Texas,Ector,2025-05-30,1
+Texas,El Paso,2025-05-30,3
+Texas,Gaines,2025-05-30,1
+Texas,McLennan,2025-05-30,7
+Texas,Reeves,2025-05-30,1
+Texas,Tarrant,2025-05-30,2
+Texas,Williamson,2025-05-30,6
+Texas,Collin,2025-06-06,2
+Texas,Gaines,2025-06-06,2
+Texas,Lamar,2025-06-06,1
+Texas,El Paso,2025-06-13,1
+Texas,Midland,2025-06-13,1
+Texas,Bell,2025-06-20,1
+Texas,Gaines,2025-06-20,2
+Texas,Lamar,2025-06-20,2
+Texas,McLennan,2025-06-20,1
+Texas,Dallas,2025-06-27,1
+Texas,Bexar,2025-07-04,1
+Texas,El Paso,2025-07-04,1
+Texas,Gaines,2025-07-04,1
+Texas,Lamar,2025-07-04,3
+Texas,Lamar,2025-07-11,2
+Texas,Fannin,2025-07-18,4
+Texas,Harris,2025-07-18,1
+Texas,Harris,2025-08-08,1
+Texas,Hockley,2025-08-08,1
+Texas,Midland,2025-08-08,1
+Texas,Williamson,2025-08-08,2
+Texas,Bexar,2025-08-15,1
+Texas,Rains,2025-09-05,1
+Texas,Gaines,2025-10-31,1
+Texas,El Paso,2026-03-06,21
+Texas,Rockwall,2026-03-06,6
+Texas,Bandera,2026-03-13,5
+Texas,El Paso,2026-03-13,2
+Texas,Frio,2026-03-13,2
+Texas,Hudspeth,2026-03-13,99
+Texas,Kendall,2026-03-13,1
+Texas,Lubbock,2026-03-13,1
+Texas,Hudspeth,2026-03-20,9
+Texas,El Paso,2026-03-27,1
+Texas,Hudspeth,2026-03-27,22
+Texas,Hudspeth,2026-04-03,5
+Texas,Hudspeth,2026-04-10,1
+Texas,Harris,2026-04-17,4
+Texas,Bexar,2026-04-24,1
+Texas,Harris,2026-05-08,1
+Texas,Travis,2026-05-22,1
+Texas,Montgomery,2026-07-24,3
+Texas,Randall,2026-07-24,1
+Texas,Harris,2026-07-31,2
+Texas,Montgomery,2026-08-07,1
+Texas,Potter,2026-08-07,1
+Texas,Upshur,2026-08-07,1
+Texas,Dallas,2026-08-28,1
+Texas,Travis,2026-12-04,1
+Utah,Utah,2025-06-20,1
+Utah,Southwest Health District,2025-06-27,2
+Utah,Utah,2025-06-27,4
+Utah,Utah,2025-07-04,2
+Utah,Southwest Health District,2025-07-18,1
+Utah,Southwest Health District,2025-07-25,1
+Utah,Southwest Health District,2025-08-22,2
+Utah,Southwest Health District,2025-08-29,1
+Utah,Southwest Health District,2025-09-05,3
+Utah,Southeast Health District,2025-09-12,3
+Utah,Southwest Health District,2025-09-12,10
+Utah,Southwest Health District,2025-09-19,1
+Utah,Bear River,2025-09-26,4
+Utah,Southwest Health District,2025-09-26,9
+Utah,Southwest Health District,2025-10-03,3
+Utah,Southwest Health District,2025-10-10,10
+Utah,Southwest Health District,2025-10-24,4
+Utah,Southwest Health District,2025-10-31,5
+Utah,Utah,2025-10-31,1
+Utah,Southwest Health District,2025-11-07,2
+Utah,Utah,2025-11-07,1
+Utah,Southwest Health District,2025-11-14,7
+Utah,Central,2025-11-21,2
+Utah,Southwest Health District,2025-11-21,10
+Utah,Salt Lake,2025-11-21,1
+Utah,Southwest Health District,2025-11-28,6
+Utah,Salt Lake,2025-11-28,1
+Utah,Wasatch,2025-11-28,8
+Utah,Southwest Health District,2025-12-05,2
+Utah,Davis,2025-12-05,1
+Utah,Southwest Health District,2025-12-12,6
+Utah,Davis,2025-12-12,1
+Utah,Salt Lake,2025-12-12,1
+Utah,Utah,2025-12-12,1
+Utah,Wasatch,2025-12-12,1
+Utah,Central,2025-12-19,1
+Utah,Southwest Health District,2025-12-19,9
+Utah,Southwest Health District,2025-12-26,10
+Utah,Salt Lake,2025-12-26,1
+Utah,Utah,2025-12-26,6
+Utah,Southwest Health District,2026-01-02,13
+Utah,Salt Lake,2026-01-02,1
+Utah,Central,2026-01-09,2
+Utah,Southwest Health District,2026-01-09,15
+Utah,Utah,2026-01-09,3
+Utah,Southwest Health District,2026-01-16,18
+Utah,Salt Lake,2026-01-16,1
+Utah,Summit,2026-01-16,1
+Utah,Utah,2026-01-16,9
+Utah,Southwest Health District,2026-01-23,7
+Utah,Weber-Morgan,2026-01-23,2
+Utah,Salt Lake,2026-01-23,2
+Utah,Southwest Health District,2026-01-30,1
+Utah,Salt Lake,2026-01-30,10
+Utah,Utah,2026-01-30,7
+Utah,Southwest Health District,2026-02-06,5
+Utah,Salt Lake,2026-02-06,6
+Utah,San Juan,2026-02-06,3
+Utah,Southwest Health District,2026-02-13,15
+Utah,Davis,2026-02-13,1
+Utah,Salt Lake,2026-02-13,2
+Utah,Utah,2026-02-13,3
+Utah,Central,2026-02-20,1
+Utah,Southwest Health District,2026-02-20,16
+Utah,Salt Lake,2026-02-20,6
+Utah,Tooele,2026-02-20,2
+Utah,Utah,2026-02-20,3
+Utah,Bear River,2026-02-27,1
+Utah,Central,2026-02-27,3
+Utah,Southwest Health District,2026-02-27,3
+Utah,Davis,2026-02-27,1
+Utah,Salt Lake,2026-02-27,2
+Utah,Tooele,2026-02-27,4
+Utah,Utah,2026-02-27,5
+Utah,Bear River,2026-03-06,2
+Utah,Central,2026-03-06,14
+Utah,Southwest Health District,2026-03-06,6
+Utah,Tricounty,2026-03-06,2
+Utah,Davis,2026-03-06,1
+Utah,Salt Lake,2026-03-06,10
+Utah,Utah,2026-03-06,4
+Utah,Bear River,2026-03-13,3
+Utah,Central,2026-03-13,5
+Utah,Southeast Health District,2026-03-13,1
+Utah,Southwest Health District,2026-03-13,5
+Utah,Tricounty,2026-03-13,3
+Utah,Davis,2026-03-13,4
+Utah,Salt Lake,2026-03-13,4
+Utah,Tooele,2026-03-13,5
+Utah,Utah,2026-03-13,17
+Utah,Bear River,2026-03-20,1
+Utah,Central,2026-03-20,1
+Utah,Southwest Health District,2026-03-20,11
+Utah,Tricounty,2026-03-20,8
+Utah,Davis,2026-03-20,3
+Utah,Salt Lake,2026-03-20,4
+Utah,Summit,2026-03-20,2
+Utah,Utah,2026-03-20,8
+Utah,Bear River,2026-03-27,1
+Utah,Central,2026-03-27,7
+Utah,Southeast Health District,2026-03-27,1
+Utah,Southwest Health District,2026-03-27,14
+Utah,Tricounty,2026-03-27,10
+Utah,Davis,2026-03-27,1
+Utah,Salt Lake,2026-03-27,1
+Utah,Tooele,2026-03-27,5
+Utah,Utah,2026-03-27,3
+Utah,Bear River,2026-04-03,1
+Utah,Central,2026-04-03,10
+Utah,Southwest Health District,2026-04-03,9
+Utah,Tricounty,2026-04-03,33
+Utah,Davis,2026-04-03,2
+Utah,Salt Lake,2026-04-03,7
+Utah,Summit,2026-04-03,2
+Utah,Utah,2026-04-03,9
+Utah,Central,2026-04-10,4
+Utah,Southwest Health District,2026-04-10,7
+Utah,Tricounty,2026-04-10,3
+Utah,Salt Lake,2026-04-10,2
+Utah,Tooele,2026-04-10,2
+Utah,Utah,2026-04-10,6
+Utah,Southwest Health District,2026-04-17,7
+Utah,Tricounty,2026-04-17,10
+Utah,Utah,2026-04-17,2
+Utah,Central,2026-04-24,2
+Utah,Southwest Health District,2026-04-24,2
+Utah,Tricounty,2026-04-24,1
+Utah,Central,2026-05-01,13
+Utah,Southwest Health District,2026-05-01,2
+Utah,Tricounty,2026-05-01,1
+Utah,Utah,2026-05-01,2
+Utah,Central,2026-05-08,5
+Utah,Southwest Health District,2026-05-08,2
+Utah,Tricounty,2026-05-08,2
+Utah,Tooele,2026-05-08,1
+Utah,Utah,2026-05-08,2
+Utah,Central,2026-05-15,13
+Utah,Southwest Health District,2026-05-15,1
+Utah,Utah,2026-05-15,10
+Utah,Wasatch,2026-05-15,1
+Utah,Bear River,2026-05-22,1
+Utah,Central,2026-05-22,4
+Utah,Southwest Health District,2026-05-22,1
+Utah,Utah,2026-05-22,1
+Utah,Wasatch,2026-05-22,1
+Utah,Southwest Health District,2026-05-29,1
+Utah,Utah,2026-05-29,1
+Utah,Wasatch,2026-05-29,1
+Utah,Central,2026-06-05,1
+Utah,Tricounty,2026-06-05,1
+Utah,Central,2026-06-12,1
+Utah,Utah,2026-06-12,3
+Utah,Central,2026-06-19,8
+Utah,Central,2026-06-26,8
+Utah,Southwest Health District,2026-06-26,1
+Utah,Central,2026-07-03,1
+Utah,Southwest Health District,2026-07-03,1
+Utah,Salt Lake,2026-07-03,1
+Utah,Tricounty,2026-07-10,4
+Utah,Salt Lake,2026-07-10,1
+Utah,Salt Lake,2026-07-17,1
+Utah,Utah,2026-07-17,2
+Utah,Central,2026-07-24,2
+Utah,Tricounty,2026-07-24,2
+Utah,Salt Lake,2026-07-24,1
+Utah,Central,2026-08-07,2
+Utah,Central,2026-08-14,1
+Utah,Central,2026-09-25,9
+Utah,Central,2026-11-06,1
+Vermont,Lamoille,2025-03-14,1
+Vermont,Lamoille,2025-08-29,1
+Vermont,Washington,2026-03-06,1
+Vermont,Orleans,2026-12-04,15
+Virginia,Northwest Region,2025-04-18,1
+Virginia,Northwest Region,2025-06-06,2
+Virginia,Eastern Region,2025-09-05,1
+Virginia,Central Region,2025-12-26,1
+Virginia,Central Region,2026-01-09,1
+Virginia,Northern Region,2026-01-16,1
+Virginia,Northern Region,2026-01-23,2
+Virginia,Northern Region,2026-02-06,2
+Virginia,Northern Region,2026-02-13,1
+Virginia,Northern Region,2026-02-20,3
+Virginia,Southwest Region,2026-03-06,3
+Virginia,Southwest Region,2026-03-13,1
+Virginia,Eastern Region,2026-03-27,1
+Virginia,Southwest Region,2026-03-27,2
+Virginia,Northwest Region,2026-04-24,2
+Virginia,Northwest Region,2026-05-01,2
+Virginia,Northwest Region,2026-05-08,2
+Virginia,Central Region,2026-05-15,12
+Virginia,Central Region,2026-05-22,5
+Virginia,Central Region,2026-05-29,24
+Virginia,Central Region,2026-06-05,27
+Virginia,Central Region,2026-06-12,20
+Virginia,Central Region,2026-06-19,18
+Virginia,Central Region,2026-07-03,16
+Virginia,Central Region,2026-07-10,32
+Virginia,Southwest Region,2026-08-28,2
+Virginia,Northwest Region,2026-10-23,1
+Virginia,Central Region,2026-11-06,3
+Virginia,Central Region,2026-11-13,2
+Virginia,Central Region,2026-11-20,35
+Virginia,Central Region,2026-11-27,8
+Virginia,Southwest Region,2026-11-27,2
+Virginia,Central Region,2026-12-04,2
+Virginia,Central Region,2026-12-11,7
+Virginia,Southwest Region,2026-12-11,1
+Virginia,Central Region,2026-12-18,2
+Virginia,Eastern Region,2026-12-18,1
+Virginia,Northwest Region,2026-12-18,3
+Virginia,Southwest Region,2026-12-18,2
+Washington,King,2025-02-28,1
+Washington,Snohomish,2025-03-21,1
+Washington,Snohomish,2025-04-04,1
+Washington,King,2025-04-11,1
+Washington,King,2025-04-25,1
+Washington,King,2025-05-23,1
+Washington,Whatcom,2025-06-20,1
+Washington,King,2025-06-27,2
+Washington,Whatcom,2025-06-27,1
+Washington,Spokane,2025-08-29,1
+Washington,King,2025-10-31,1
+Washington,Kittitas,2026-01-16,1
+Washington,Snohomish,2026-01-16,3
+Washington,Snohomish,2026-01-23,2
+Washington,Clark,2026-01-30,1
+Washington,Snohomish,2026-01-30,1
+Washington,Clark,2026-02-06,7
+Washington,Snohomish,2026-02-06,3
+Washington,Stevens,2026-02-06,1
+Washington,Snohomish,2026-02-13,3
+Washington,Stevens,2026-02-13,2
+Washington,Snohomish,2026-02-27,2
+Washington,Grant,2026-03-20,2
+Washington,Spokane,2026-03-27,1
+Washington,King,2026-04-03,2
+Washington,Kittitas,2026-04-10,1
+Washington,Walla Walla,2026-04-10,1
+Washington,King,2026-04-17,1
+Washington,Kittitas,2026-04-17,3
+Washington,Kittitas,2026-05-01,2
+Washington,Walla Walla,2026-05-01,1
+Washington,Walla Walla,2026-05-08,3
+Washington,Walla Walla,2026-05-15,1
+Washington,Walla Walla,2026-05-22,1
+Washington,Clark,2026-07-24,1
+Washington,Clark,2026-07-31,7
+Washington,Clark,2026-08-14,2
+Washington,Clark,2026-08-28,1
+Washington,Clark,2026-09-25,2
+West Virginia,Barbour,2026-08-07,1
+West Virginia,Hampshire,2026-12-04,4
+Wisconsin,Oconto,2025-07-18,1
+Wisconsin,Oconto,2025-07-25,4
+Wisconsin,Oconto,2025-08-01,4
+Wisconsin,Oconto,2025-08-15,2
+Wisconsin,Oconto,2025-08-22,13
+Wisconsin,Oconto,2025-08-29,3
+Wisconsin,Oconto,2025-09-05,8
+Wisconsin,Oconto,2025-09-12,1
+Wisconsin,Waukesha,2026-01-30,1
+Wisconsin,Dane,2026-02-06,1
+Wisconsin,Iowa,2026-08-14,20
+Wisconsin,Lafayette,2026-08-14,1
+Wisconsin,Iowa,2026-08-21,11
+Wisconsin,Lafayette,2026-08-21,9
+Wisconsin,Grant,2026-08-28,3
+Wisconsin,Iowa,2026-08-28,18
+Wisconsin,Lafayette,2026-08-28,30
+Wisconsin,Grant,2026-09-04,12
+Wisconsin,Iowa,2026-09-04,10
+Wisconsin,Lafayette,2026-09-04,22
+Wisconsin,Grant,2026-09-11,5
+Wisconsin,Lafayette,2026-09-11,14
+Wisconsin,Marathon,2026-09-18,1
+Wisconsin,Chippewa,2026-09-25,1
+Wisconsin,Grant,2026-09-25,1
+Wisconsin,Lafayette,2026-09-25,3
+Wisconsin,Vernon,2026-09-25,2
+Wisconsin,Chippewa,2026-10-02,9
+Wisconsin,Grant,2026-10-02,35
+Wisconsin,Iowa,2026-10-02,12
+Wisconsin,Lafayette,2026-10-02,1
+Wisconsin,Marathon,2026-10-02,4
+Wisconsin,Vernon,2026-10-02,8
+Wisconsin,Chippewa,2026-10-09,1
+Wisconsin,Grant,2026-10-09,2
+Wisconsin,Lafayette,2026-10-09,19
+Wisconsin,Marathon,2026-10-09,1
+Wisconsin,Grant,2026-10-16,7
+Wisconsin,Vernon,2026-10-16,1
+Wisconsin,Grant,2026-10-23,6
+Wisconsin,Richland,2026-10-23,1
+Wisconsin,Rock,2026-10-23,5
+Wisconsin,Vernon,2026-10-23,1
+Wisconsin,Chippewa,2026-10-30,22
+Wisconsin,Grant,2026-10-30,63
+Wisconsin,Jackson,2026-10-30,2
+Wisconsin,Lafayette,2026-10-30,13
+Wisconsin,Marquette,2026-10-30,1
+Wisconsin,Vernon,2026-10-30,2
+Wisconsin,Buffalo,2026-11-06,1
+Wisconsin,Chippewa,2026-11-06,11
+Wisconsin,Columbia,2026-11-06,33
+Wisconsin,Grant,2026-11-06,3
+Wisconsin,Green Lake,2026-11-06,5
+Wisconsin,Iowa,2026-11-06,21
+Wisconsin,Lafayette,2026-11-06,10
+Wisconsin,Marquette,2026-11-06,1
+Wisconsin,Barron,2026-11-13,1
+Wisconsin,Chippewa,2026-11-13,1
+Wisconsin,Clark,2026-11-13,4
+Wisconsin,Columbia,2026-11-13,14
+Wisconsin,Crawford,2026-11-13,1
+Wisconsin,Dunn,2026-11-13,1
+Wisconsin,Grant,2026-11-13,47
+Wisconsin,Green Lake,2026-11-13,9
+Wisconsin,Iowa,2026-11-13,5
+Wisconsin,Jackson,2026-11-13,43
+Wisconsin,Marquette,2026-11-13,8
+Wisconsin,Monroe,2026-11-13,1
+Wisconsin,Sauk,2026-11-13,11
+Wisconsin,Shawano,2026-11-13,1
+Wisconsin,Buffalo,2026-11-20,1
+Wisconsin,Clark,2026-11-20,1
+Wisconsin,Grant,2026-11-20,49
+Wisconsin,Jackson,2026-11-20,4
+Wisconsin,Lafayette,2026-11-20,2
+Wisconsin,Marquette,2026-11-20,20
+Wisconsin,Sauk,2026-11-20,5
+Wisconsin,Chippewa,2026-11-27,2
+Wisconsin,Clark,2026-11-27,6
+Wisconsin,Columbia,2026-11-27,54
+Wisconsin,Crawford,2026-11-27,12
+Wisconsin,Eau Claire,2026-11-27,2
+Wisconsin,Grant,2026-11-27,1
+Wisconsin,Green Lake,2026-11-27,21
+Wisconsin,Jackson,2026-11-27,34
+Wisconsin,Lafayette,2026-11-27,12
+Wisconsin,Marathon,2026-11-27,2
+Wisconsin,Marquette,2026-11-27,40
+Wisconsin,Monroe,2026-11-27,5
+Wisconsin,Pepin,2026-11-27,2
+Wisconsin,Price,2026-11-27,21
+Wisconsin,Sauk,2026-11-27,1
+Wisconsin,Shawano,2026-11-27,5
+Wisconsin,Waupaca,2026-11-27,5
+Wisconsin,Barron,2026-12-04,19
+Wisconsin,Chippewa,2026-12-04,5
+Wisconsin,Clark,2026-12-04,14
+Wisconsin,Columbia,2026-12-04,33
+Wisconsin,Crawford,2026-12-04,8
+Wisconsin,Dunn,2026-12-04,7
+Wisconsin,Eau Claire,2026-12-04,4
+Wisconsin,Grant,2026-12-04,17
+Wisconsin,Green Lake,2026-12-04,41
+Wisconsin,Iowa,2026-12-04,1
+Wisconsin,Jackson,2026-12-04,101
+Wisconsin,Jefferson,2026-12-04,1
+Wisconsin,Lafayette,2026-12-04,39
+Wisconsin,Langlade,2026-12-04,1
+Wisconsin,Marathon,2026-12-04,2
+Wisconsin,Marquette,2026-12-04,28
+Wisconsin,Monroe,2026-12-04,70
+Wisconsin,Pepin,2026-12-04,5
+Wisconsin,Portage,2026-12-04,2
+Wisconsin,Price,2026-12-04,6
+Wisconsin,St. Croix,2026-12-04,8
+Wisconsin,Shawano,2026-12-04,14
+Wisconsin,Taylor,2026-12-04,18
+Wisconsin,Trempealeau,2026-12-04,1
+Wisconsin,Vernon,2026-12-04,36
+Wisconsin,Waupaca,2026-12-04,60
+Wisconsin,Wood,2026-12-04,1
+Wisconsin,Barron,2026-12-11,2
+Wisconsin,Burnett,2026-12-11,2
+Wisconsin,Chippewa,2026-12-11,5
+Wisconsin,Clark,2026-12-11,37
+Wisconsin,Eau Claire,2026-12-11,13
+Wisconsin,Grant,2026-12-11,252
+Wisconsin,Green Lake,2026-12-11,6
+Wisconsin,Iowa,2026-12-11,2
+Wisconsin,Jackson,2026-12-11,14
+Wisconsin,Lafayette,2026-12-11,282
+Wisconsin,Langlade,2026-12-11,10
+Wisconsin,Marathon,2026-12-11,3
+Wisconsin,Marquette,2026-12-11,5
+Wisconsin,Monroe,2026-12-11,185
+Wisconsin,Pepin,2026-12-11,11
+Wisconsin,Portage,2026-12-11,1
+Wisconsin,Price,2026-12-11,4
+Wisconsin,St. Croix,2026-12-11,37
+Wisconsin,Shawano,2026-12-11,6
+Wisconsin,Taylor,2026-12-11,6
+Wisconsin,Trempealeau,2026-12-11,5
+Wisconsin,Vernon,2026-12-11,9
+Wisconsin,Washburn,2026-12-11,1
+Wisconsin,Waupaca,2026-12-11,24
+Wisconsin,Waushara,2026-12-11,1
+Wisconsin,Wood,2026-12-11,2
+Wisconsin,Barron,2026-12-18,16
+Wisconsin,Burnett,2026-12-18,6
+Wisconsin,Chippewa,2026-12-18,1
+Wisconsin,Clark,2026-12-18,7
+Wisconsin,Crawford,2026-12-18,1
+Wisconsin,Eau Claire,2026-12-18,13
+Wisconsin,Green Lake,2026-12-18,22
+Wisconsin,Jackson,2026-12-18,15
+Wisconsin,Marathon,2026-12-18,6
+Wisconsin,Marquette,2026-12-18,12
+Wisconsin,Monroe,2026-12-18,188
+Wisconsin,Pepin,2026-12-18,11
+Wisconsin,Richland,2026-12-18,1
+Wisconsin,St. Croix,2026-12-18,11
+Wisconsin,Shawano,2026-12-18,8
+Wisconsin,Taylor,2026-12-18,3
+Wisconsin,Vernon,2026-12-18,2
+Wisconsin,Washburn,2026-12-18,11
+Wisconsin,Waupaca,2026-12-18,2
+Wisconsin,Wood,2026-12-18,2
+Wyoming,Natrona,2025-07-04,1
+Wyoming,Niobrara,2025-07-11,1
+Wyoming,Carbon,2025-07-25,1
+Wyoming,Carbon,2025-08-08,4
+Wyoming,Carbon,2025-08-15,1
+Wyoming,Carbon,2025-08-29,1
+Wyoming,Fremont,2025-12-19,5
+Wyoming,Park,2025-12-19,1
+Wyoming,Fremont,2026-05-01,1
+Wyoming,Teton,2026-07-03,1
+Wyoming,Weston,2026-12-18,46
