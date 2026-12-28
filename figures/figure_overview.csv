@@ -1,0 +1,337 @@
+part,item,value
+draws of the phase,0.84 to 0.85,0
+draws of the phase,0.82 to 0.84,0
+draws of the phase,0.81 to 0.82,0
+draws of the phase,0.79 to 0.81,0
+draws of the phase,0.77 to 0.79,0
+draws of the phase,0.75 to 0.77,0
+draws of the phase,0.73 to 0.75,0
+draws of the phase,0.70 to 0.73,0
+draws of the phase,0.68 to 0.70,0
+draws of the phase,0.65 to 0.68,0
+draws of the phase,0.61 to 0.65,0
+draws of the phase,0.58 to 0.61,0
+draws of the phase,0.54 to 0.58,2
+draws of the phase,0.50 to 0.54,2
+draws of the phase,0.45 to 0.50,3
+draws of the phase,0.41 to 0.45,16
+draws of the phase,0.35 to 0.41,44
+draws of the phase,0.29 to 0.35,53
+draws of the phase,0.23 to 0.29,93
+draws of the phase,0.16 to 0.23,121
+draws of the phase,0.08 to 0.16,138
+draws of the phase,0.00 to 0.08,193
+draws of the phase,-0.09 to 0.00,223
+draws of the phase,-0.19 to -0.09,276
+draws of the phase,-0.30 to -0.19,289
+draws of the phase,-0.41 to -0.30,270
+draws of the phase,-0.54 to -0.41,284
+draws of the phase,-0.68 to -0.54,240
+draws of the phase,-0.83 to -0.68,265
+draws of the phase,-1.00 to -0.83,249
+draws of the phase,-1.18 to -1.00,225
+draws of the phase,-1.38 to -1.18,210
+draws of the phase,-1.59 to -1.38,187
+draws of the phase,-1.83 to -1.59,125
+draws of the phase,-2.08 to -1.83,96
+draws of the phase,-2.36 to -2.08,105
+draws of the phase,-2.67 to -2.36,90
+draws of the phase,-3.00 to -2.67,58
+draws of the phase,-3.36 to -3.00,50
+draws of the phase,-3.76 to -3.36,30
+draws of the phase,-4.19 to -3.76,30
+draws of the phase,-4.66 to -4.19,16
+draws of the phase,-5.17 to -4.66,11
+draws of the phase,-5.73 to -5.17,6
+"reported cases, five weeks",Adams,15
+"reported cases, five weeks",Allen,4
+"reported cases, five weeks",Bartholomew,0
+"reported cases, five weeks",Benton,0
+"reported cases, five weeks",Blackford,0
+"reported cases, five weeks",Boone,0
+"reported cases, five weeks",Brown,0
+"reported cases, five weeks",Carroll,0
+"reported cases, five weeks",Cass,0
+"reported cases, five weeks",Clark,0
+"reported cases, five weeks",Clay,0
+"reported cases, five weeks",Clinton,0
+"reported cases, five weeks",Crawford,0
+"reported cases, five weeks",Daviess,0
+"reported cases, five weeks",Dearborn,0
+"reported cases, five weeks",Decatur,0
+"reported cases, five weeks",DeKalb,5
+"reported cases, five weeks",Delaware,0
+"reported cases, five weeks",Dubois,0
+"reported cases, five weeks",Elkhart,3
+"reported cases, five weeks",Fayette,0
+"reported cases, five weeks",Floyd,0
+"reported cases, five weeks",Fountain,0
+"reported cases, five weeks",Franklin,0
+"reported cases, five weeks",Fulton,0
+"reported cases, five weeks",Gibson,0
+"reported cases, five weeks",Grant,0
+"reported cases, five weeks",Greene,0
+"reported cases, five weeks",Hamilton,0
+"reported cases, five weeks",Hancock,0
+"reported cases, five weeks",Harrison,0
+"reported cases, five weeks",Hendricks,0
+"reported cases, five weeks",Henry,0
+"reported cases, five weeks",Howard,0
+"reported cases, five weeks",Huntington,0
+"reported cases, five weeks",Jackson,0
+"reported cases, five weeks",Jasper,0
+"reported cases, five weeks",Jay,1
+"reported cases, five weeks",Jefferson,0
+"reported cases, five weeks",Jennings,1
+"reported cases, five weeks",Johnson,0
+"reported cases, five weeks",Knox,0
+"reported cases, five weeks",Kosciusko,1
+"reported cases, five weeks",LaGrange,22
+"reported cases, five weeks",Lake,0
+"reported cases, five weeks",LaPorte,0
+"reported cases, five weeks",Lawrence,0
+"reported cases, five weeks",Madison,0
+"reported cases, five weeks",Marion,0
+"reported cases, five weeks",Marshall,0
+"reported cases, five weeks",Martin,0
+"reported cases, five weeks",Miami,10
+"reported cases, five weeks",Monroe,0
+"reported cases, five weeks",Montgomery,0
+"reported cases, five weeks",Morgan,0
+"reported cases, five weeks",Newton,0
+"reported cases, five weeks",Noble,1
+"reported cases, five weeks",Ohio,1
+"reported cases, five weeks",Orange,0
+"reported cases, five weeks",Owen,0
+"reported cases, five weeks",Parke,3
+"reported cases, five weeks",Perry,0
+"reported cases, five weeks",Pike,0
+"reported cases, five weeks",Porter,0
+"reported cases, five weeks",Posey,0
+"reported cases, five weeks",Pulaski,0
+"reported cases, five weeks",Putnam,0
+"reported cases, five weeks",Randolph,1
+"reported cases, five weeks",Ripley,0
+"reported cases, five weeks",Rush,0
+"reported cases, five weeks",St. Joseph,0
+"reported cases, five weeks",Scott,0
+"reported cases, five weeks",Shelby,0
+"reported cases, five weeks",Spencer,0
+"reported cases, five weeks",Starke,0
+"reported cases, five weeks",Steuben,0
+"reported cases, five weeks",Sullivan,0
+"reported cases, five weeks",Switzerland,0
+"reported cases, five weeks",Tippecanoe,0
+"reported cases, five weeks",Tipton,0
+"reported cases, five weeks",Union,0
+"reported cases, five weeks",Vanderburgh,0
+"reported cases, five weeks",Vermillion,0
+"reported cases, five weeks",Vigo,0
+"reported cases, five weeks",Wabash,0
+"reported cases, five weeks",Warren,0
+"reported cases, five weeks",Warrick,0
+"reported cases, five weeks",Washington,0
+"reported cases, five weeks",Wayne,10
+"reported cases, five weeks",Wells,0
+"reported cases, five weeks",White,0
+"reported cases, five weeks",Whitley,0
+"phase, estimate",Indiana,-0.787
+"recent cases in the futures, 5%",week 0,23.81
+"recent cases in the futures, 5%",week 1,21.42
+"recent cases in the futures, 5%",week 2,17.89
+"recent cases in the futures, 5%",week 3,15.88
+"recent cases in the futures, 5%",week 4,14.16
+"recent cases in the futures, 5%",week 5,11.3
+"recent cases in the futures, 5%",week 6,8.45
+"recent cases in the futures, 5%",week 7,7.22
+"recent cases in the futures, 5%",week 8,7.25
+"recent cases in the futures, 5%",week 9,6.5
+"recent cases in the futures, 5%",week 10,4.84
+"recent cases in the futures, 5%",week 11,4.3
+"recent cases in the futures, 5%",week 12,3.14
+"recent cases in the futures, 5%",week 13,2.34
+"recent cases in the futures, median",week 0,23.81
+"recent cases in the futures, median",week 1,32.07
+"recent cases in the futures, median",week 2,38.38
+"recent cases in the futures, median",week 3,42.16
+"recent cases in the futures, median",week 4,49.03
+"recent cases in the futures, median",week 5,50.52
+"recent cases in the futures, median",week 6,47.3
+"recent cases in the futures, median",week 7,46.26
+"recent cases in the futures, median",week 8,47.72
+"recent cases in the futures, median",week 9,44.19
+"recent cases in the futures, median",week 10,45.03
+"recent cases in the futures, median",week 11,51.49
+"recent cases in the futures, median",week 12,50.28
+"recent cases in the futures, median",week 13,48.09
+"recent cases in the futures, mean",week 0,23.81
+"recent cases in the futures, mean",week 1,35.27
+"recent cases in the futures, mean",week 2,45.15
+"recent cases in the futures, mean",week 3,57.23
+"recent cases in the futures, mean",week 4,70.42
+"recent cases in the futures, mean",week 5,80.47
+"recent cases in the futures, mean",week 6,87.72
+"recent cases in the futures, mean",week 7,96.47
+"recent cases in the futures, mean",week 8,104.27
+"recent cases in the futures, mean",week 9,110.44
+"recent cases in the futures, mean",week 10,120.54
+"recent cases in the futures, mean",week 11,128.5
+"recent cases in the futures, mean",week 12,125.93
+"recent cases in the futures, mean",week 13,120.35
+"recent cases in the futures, 95%",week 0,23.81
+"recent cases in the futures, 95%",week 1,58.59
+"recent cases in the futures, 95%",week 2,93.4
+"recent cases in the futures, 95%",week 3,152.38
+"recent cases in the futures, 95%",week 4,214.31
+"recent cases in the futures, 95%",week 5,256.12
+"recent cases in the futures, 95%",week 6,293.64
+"recent cases in the futures, 95%",week 7,326.73
+"recent cases in the futures, 95%",week 8,407.06
+"recent cases in the futures, 95%",week 9,468.78
+"recent cases in the futures, 95%",week 10,536.3
+"recent cases in the futures, 95%",week 11,583.7
+"recent cases in the futures, 95%",week 12,549.13
+"recent cases in the futures, 95%",week 13,528.77
+waiting ratio,Nevada,0.7558
+waiting ratio,Georgia,0.7716
+waiting ratio,Ohio,0.7915
+waiting ratio,Utah,0.8052
+waiting ratio,Missouri,0.8318
+waiting ratio,Wisconsin,0.8357
+waiting ratio,Rhode Island,0.8457
+waiting ratio,Minnesota,0.8486
+waiting ratio,Iowa,0.8532
+waiting ratio,Pennsylvania,0.8916
+waiting ratio,New York,0.8982
+waiting ratio,Virginia,0.918
+waiting ratio,Kentucky,0.9186
+waiting ratio,Hawaii,0.924
+waiting ratio,Indiana,0.9359
+waiting ratio,Delaware,0.9473
+waiting ratio,North Dakota,0.9688
+waiting ratio,New Mexico,1.0442
+waiting ratio,Arizona,1.0614
+waiting ratio,New Hampshire,1.1638
+waiting ratio,Massachusetts,1.189
+waiting ratio,Alaska,1.1916
+waiting ratio,Maryland,1.2088
+waiting ratio,Vermont,1.2503
+waiting ratio,Colorado,1.3147
+waiting ratio,Wyoming,1.3223
+waiting ratio,Michigan,1.5019
+waiting ratio,Maine,1.6244
+waiting ratio,Oregon,1.6496
+waiting ratio,Montana,1.7477
+waiting ratio,New Jersey,1.8381
+waiting ratio,North Carolina,2.0923
+waiting ratio,Alabama,2.2538
+waiting ratio,Louisiana,2.4038
+waiting ratio,Washington,2.4522
+waiting ratio,Nebraska,2.4645
+waiting ratio,California,2.6436
+waiting ratio,Florida,2.7004
+waiting ratio,South Dakota,3.239
+waiting ratio,Tennessee,3.3205
+waiting ratio,West Virginia,3.3968
+waiting ratio,Illinois,3.575
+waiting ratio,Arkansas,3.656
+waiting ratio,Texas,3.6928
+waiting ratio,Idaho,3.8207
+waiting ratio,Mississippi,4.1195
+waiting ratio,Kansas,4.4533
+waiting ratio,Oklahoma,8.3669
+"value of a protected person, class",Adams,3
+"value of a protected person, class",Allen,0
+"value of a protected person, class",Bartholomew,0
+"value of a protected person, class",Benton,1
+"value of a protected person, class",Blackford,3
+"value of a protected person, class",Boone,0
+"value of a protected person, class",Brown,1
+"value of a protected person, class",Carroll,1
+"value of a protected person, class",Cass,2
+"value of a protected person, class",Clark,0
+"value of a protected person, class",Clay,1
+"value of a protected person, class",Clinton,1
+"value of a protected person, class",Crawford,1
+"value of a protected person, class",Daviess,0
+"value of a protected person, class",Dearborn,0
+"value of a protected person, class",Decatur,0
+"value of a protected person, class",DeKalb,3
+"value of a protected person, class",Delaware,0
+"value of a protected person, class",Dubois,0
+"value of a protected person, class",Elkhart,0
+"value of a protected person, class",Fayette,2
+"value of a protected person, class",Floyd,0
+"value of a protected person, class",Fountain,0
+"value of a protected person, class",Franklin,0
+"value of a protected person, class",Fulton,3
+"value of a protected person, class",Gibson,1
+"value of a protected person, class",Grant,1
+"value of a protected person, class",Greene,1
+"value of a protected person, class",Hamilton,0
+"value of a protected person, class",Hancock,0
+"value of a protected person, class",Harrison,0
+"value of a protected person, class",Hendricks,0
+"value of a protected person, class",Henry,0
+"value of a protected person, class",Howard,0
+"value of a protected person, class",Huntington,2
+"value of a protected person, class",Jackson,0
+"value of a protected person, class",Jasper,0
+"value of a protected person, class",Jay,3
+"value of a protected person, class",Jefferson,0
+"value of a protected person, class",Jennings,2
+"value of a protected person, class",Johnson,0
+"value of a protected person, class",Knox,0
+"value of a protected person, class",Kosciusko,1
+"value of a protected person, class",LaGrange,2
+"value of a protected person, class",Lake,0
+"value of a protected person, class",LaPorte,0
+"value of a protected person, class",Lawrence,0
+"value of a protected person, class",Madison,0
+"value of a protected person, class",Marion,0
+"value of a protected person, class",Marshall,0
+"value of a protected person, class",Martin,0
+"value of a protected person, class",Miami,1
+"value of a protected person, class",Monroe,0
+"value of a protected person, class",Montgomery,0
+"value of a protected person, class",Morgan,0
+"value of a protected person, class",Newton,1
+"value of a protected person, class",Noble,2
+"value of a protected person, class",Ohio,1
+"value of a protected person, class",Orange,0
+"value of a protected person, class",Owen,1
+"value of a protected person, class",Parke,3
+"value of a protected person, class",Perry,1
+"value of a protected person, class",Pike,1
+"value of a protected person, class",Porter,0
+"value of a protected person, class",Posey,0
+"value of a protected person, class",Pulaski,1
+"value of a protected person, class",Putnam,0
+"value of a protected person, class",Randolph,1
+"value of a protected person, class",Ripley,0
+"value of a protected person, class",Rush,2
+"value of a protected person, class",St. Joseph,0
+"value of a protected person, class",Scott,0
+"value of a protected person, class",Shelby,0
+"value of a protected person, class",Spencer,0
+"value of a protected person, class",Starke,0
+"value of a protected person, class",Steuben,1
+"value of a protected person, class",Sullivan,0
+"value of a protected person, class",Switzerland,3
+"value of a protected person, class",Tippecanoe,0
+"value of a protected person, class",Tipton,1
+"value of a protected person, class",Union,3
+"value of a protected person, class",Vanderburgh,0
+"value of a protected person, class",Vermillion,2
+"value of a protected person, class",Vigo,0
+"value of a protected person, class",Wabash,1
+"value of a protected person, class",Warren,2
+"value of a protected person, class",Warrick,0
+"value of a protected person, class",Washington,0
+"value of a protected person, class",Wayne,1
+"value of a protected person, class",Wells,1
+"value of a protected person, class",White,1
+"value of a protected person, class",Whitley,2
+team,Jay,1
+team,Jay,1
+team,Adams,1

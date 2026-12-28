@@ -16,23 +16,25 @@ All seasons in `results/` are simulated. Only the reported cases are real. The p
 | `inputs/counties.csv` | Counties of the 49 states: FIPS code, people in 2025, and center of population in 2020. `area` is the unit of the case reports: the county, or a group of counties in states that report groups. An area name can occur in several states, so use `state` and `area` together. |
 | `inputs/indiana_neighborhoods.csv` | The 1,689 census tracts of Indiana that the paper calls neighborhoods: people in 2020 and their center. |
 | `inputs/indiana_school_sites.csv` | Places of the 1,821 candidate sites that are schools. |
-| `inputs/fitted_numbers.csv` | Table S11: fitted numbers of the weekly law, with 95% intervals, for three versions of the law. |
+| `inputs/fitted_numbers.csv` | Table S13: fitted numbers of the weekly law, with 95% intervals, for three versions of the law. |
 
 ### Results
 
 | File | Content |
 |---|---|
-| `results/artificial_problems.csv` | Figure 2 and Table S4: the 75 artificial problems, with the waiting ratio and the averted cases of the policies. |
-| `results/states_one_team_week.csv` | Figure 3, Tables S5 and S6: 48 states and three start dates with one team-week left, with the waiting ratio, its side, and the averted cases of the policies. |
-| `results/four_states_more_team_weeks.csv` | Table S7: four states with 6 and 24 team-weeks, with the waiting ratio of the last one, and the averted cases of the act-now plan (1,024 futures), the improved plan, and both agents. |
-| `results/indiana_policies.csv` | Tables 5, S8, and S14: net averted share of every policy in Indiana, and the lead of phase-aware planning over it. |
-| `results/indiana_other_settings.csv` | Table S9: net averted share of phase-aware planning in Indiana with 120 people per team, and its lead over three policies, if one assumption changes. It uses the first 400 seasons of each start, so the main case is 4.8% here and 5.0% in `indiana_policies.csv`. |
+| `results/artificial_problems.csv` | Figure 4 and Table S5: the 75 artificial problems, with the waiting ratio and the averted cases of the policies. |
+| `results/states_one_team_week.csv` | Figure 5, Tables S6 and S7: 48 states and three start dates with one team-week left, with the waiting ratio, its side, and the averted cases of the policies. |
+| `results/four_states_more_team_weeks.csv` | Table S8: four states with 6 and 24 team-weeks, with the waiting ratio of the last one, and the averted cases of the act-now plan (1,024 futures), the improved plan, and both agents. |
+| `results/indiana_policies.csv` | Tables 5, S9, and S16: net averted share of every policy in Indiana, and the lead of phase-aware planning over it. |
+| `results/indiana_other_settings.csv` | Table S10: net averted share of phase-aware planning in Indiana with 120 people per team, and its lead over three policies, if one assumption changes. It uses the first 400 seasons of each start, so the main case is 4.8% here and 5.0% in `indiana_policies.csv`. |
 
 ### Figures
 
 | File | Content |
 |---|---|
-| `figures/figure_propositions.csv` | Figure 1. Panel a: averted share in percent by protected week. Panel b: value of a protected person by phase, relative to the value at the threshold with 26 weeks left. |
+| `figures/figure_overview.csv` | Figure 1: the plotted numbers of each part, for Indiana on October 30, 2026. The column `part` names the part of the figure. The `draws of the phase` count the draws of the estimate in each range; the two ranges at the ends also hold all draws beyond them. The `recent cases` are a weighted mean of five weekly counts, in 256 simulated futures. The value of a protected person is given in classes: 0 is under 3, 1 is 3 to 6, 2 is 6 to 10, and 3 is over 10 averted cases for each 100 people at risk whom a clinic reaches. |
+| `figures/figure_phase.csv` | Figure 2. Panel a: expected weekly cases and phase of one area with 20 recent cases at a constant spread. Panel b: reported cases in Texas in 2025, with the phase estimated from the reports of earlier weeks. |
+| `figures/figure_propositions.csv` | Figure 3. Panel a: averted share in percent by protected week. Panel b: value of a protected person by phase, relative to the value at the threshold with 26 weeks left. |
 | `figures/figure_training.csv` | Figure S1: lead of an agent over the expected-cases rule in the check seasons, in points, by training round. |
 | `figures/figure_teams.csv` | Figure S2(a): pooled net averted share in percent by number of teams (120 people per team, first 400 seasons of each start). |
 | `figures/figure_worth_of_the_phase.csv` | Figure S2(b): lead of phase-aware planning over plain planning by start, in points, with 95% intervals. |
