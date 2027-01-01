@@ -36,9 +36,9 @@ All seasons in `results/` are simulated. Only the reported cases are real. The p
 | `figures/figure_phase.csv` | Figure 2. Panel a: expected weekly cases and phase of one area with 20 recent cases at a constant spread. Panel b: reported cases in Texas in 2025, with the phase estimated from the reports of earlier weeks. |
 | `figures/figure_propositions.csv` | Figure 3. Panel a: averted share in percent by protected week. Panel b: value of a protected person by phase, relative to the value at the threshold with 26 weeks left. |
 | `figures/figure_training.csv` | Figure S1: lead of an agent over the expected-cases rule in the check seasons, in points, by training round. |
-| `figures/figure_teams.csv` | Figure S2(a): pooled net averted share in percent by number of teams (120 people per team, first 400 seasons of each start). |
-| `figures/figure_worth_of_the_phase.csv` | Figure S2(b): lead of phase-aware planning over plain planning by start, in points, with 95% intervals. |
-| `figures/figure_model_fit.csv` | Figure S5: reported cases, with the middle value and the 90% range of the model for one week, in the weeks with an open outbreak. |
+| `figures/figure_teams.csv` | Figure 6(a): pooled net averted share in percent by number of teams (120 people per team, first 400 seasons of each start). |
+| `figures/figure_worth_of_the_phase.csv` | Figure 6(b): lead of phase-aware planning over plain planning by start, in points, with 95% intervals. |
+| `figures/figure_model_fit.csv` | Figure S4: reported cases, with the middle value and the 90% range of the model for one week, in the weeks with an open outbreak. |
 
 ## Columns
 
